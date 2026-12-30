@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="T" format="2">
+  <advance width="380"/>
+  <unicode hex="0054"/>
+  <unicode hex="0074"/>
+  <outline>
+    <contour>
+      <point x="106" y="0" type="line"/>
+      <point x="274" y="0" type="line"/>
+      <point x="258" y="46" type="line"/>
+      <point x="258" y="570" type="line"/>
+      <point x="320" y="570" type="line"/>
+      <point x="360" y="547" type="line"/>
+      <point x="360" y="700" type="line"/>
+      <point x="20" y="700" type="line"/>
+      <point x="20" y="547" type="line"/>
+      <point x="60" y="570" type="line"/>
+      <point x="122" y="570" type="line"/>
+      <point x="122" y="46" type="line"/>
+    </contour>
+  </outline>
+</glyph>

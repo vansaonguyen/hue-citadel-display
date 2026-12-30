@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookcomb" format="2">
+  <outline>
+    <contour>
+      <point x="-38" y="800" type="curve" smooth="yes"/>
+      <point x="-38" y="735" type="line"/>
+      <point x="22" y="735" type="line"/>
+      <point x="22" y="755" type="line"/>
+      <point x="40" y="755"/>
+      <point x="58" y="770"/>
+      <point x="58" y="797" type="curve" smooth="yes"/>
+      <point x="58" y="867" type="line"/>
+      <point x="57" y="876" type="line"/>
+      <point x="53" y="894"/>
+      <point x="34" y="909"/>
+      <point x="14" y="909" type="curve" smooth="yes"/>
+      <point x="-22" y="909" type="line" smooth="yes"/>
+      <point x="-42" y="909"/>
+      <point x="-58" y="893"/>
+      <point x="-58" y="873" type="curve" smooth="yes"/>
+      <point x="-58" y="837" type="line"/>
+      <point x="2" y="837" type="line"/>
+      <point x="2" y="841" type="line" smooth="yes"/>
+      <point x="2" y="846"/>
+      <point x="5" y="849"/>
+      <point x="10" y="849" type="curve"/>
+      <point x="-10" y="849" type="line"/>
+      <point x="-5" y="849"/>
+      <point x="-2" y="846"/>
+      <point x="-2" y="841" type="curve" smooth="yes"/>
+      <point x="-2" y="823" type="line" smooth="yes"/>
+      <point x="-2" y="818"/>
+      <point x="-5" y="815"/>
+      <point x="-10" y="815" type="curve" smooth="yes"/>
+      <point x="-23" y="815" type="line" smooth="yes"/>
+      <point x="-32" y="815"/>
+      <point x="-38" y="809"/>
+    </contour>
+  </outline>
+</glyph>

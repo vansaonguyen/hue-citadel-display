@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="300" maximum="700" default="300">
+      <map input="300" output="80"/>
+      <map input="400" output="104"/>
+      <map input="700" output="136"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="HueCitadelDisplay-Light.ufo" name="Light" familyname="Hue Citadel Display" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="80"/>
+      </location>
+    </source>
+    <source filename="HueCitadelDisplay-Bold.ufo" name="Bold" familyname="Hue Citadel Display" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="136"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Light" familyname="Hue Citadel Display" stylename="Light" filename="instances/HueCitadelDisplay-Light.ufo" postscriptfontname="HueCitadelDisplay-Light" stylemapfamilyname="Hue Citadel Display Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="80"/>
+      </location>
+    </instance>
+    <instance name="Regular" familyname="Hue Citadel Display" stylename="Regular" filename="instances/HueCitadelDisplay-Regular.ufo" postscriptfontname="HueCitadelDisplay-Regular" stylemapfamilyname="Hue Citadel Display" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="104"/>
+      </location>
+    </instance>
+    <instance name="Bold" familyname="Hue Citadel Display" stylename="Bold" filename="instances/HueCitadelDisplay-Bold.ufo" postscriptfontname="HueCitadelDisplay-Bold" stylemapfamilyname="Hue Citadel Display" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="136"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>
