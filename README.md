@@ -4,7 +4,7 @@
 
 Display capitals drawn for Huế, its festivals and its large public moments. Stems flare at head and foot like the column bases of the Đại Nội halls. Round letters turn on a lacquer-panel corner, and the circumflex is a roof with upturned eaves.
 
-**[Download the fonts](https://github.com/vansaonguyen/hue-citadel-display/releases/latest/download/HueCitadelDisplay.zip)** · [See the typeface in use](https://hue-citadel-type.vercel.app)
+**[Download the fonts](https://github.com/vansaonguyen/hue-citadel-display/raw/main/fonts/HueCitadelDisplay.zip)** · [See the typeface in use](https://hue-citadel-type.vercel.app)
 
 ## What is in the fonts
 
@@ -17,7 +17,7 @@ Display capitals drawn for Huế, its festivals and its large public moments. St
 
 ## Install
 
-1. [Download the zip](https://github.com/vansaonguyen/hue-citadel-display/releases/latest/download/HueCitadelDisplay.zip) and open it.
+1. [Download the zip](https://github.com/vansaonguyen/hue-citadel-display/raw/main/fonts/HueCitadelDisplay.zip) and open it.
 2. Select the three `.otf` files.
 3. On macOS, open them and choose Install in Font Book. On Windows, right-click them and choose Install.
 
