@@ -15,7 +15,7 @@ Display capitals drawn for Huế, its festivals and its large public moments. St
 - Figures, punctuation, & @ % $ € ₫ * and eight arrows for signs
 - Capitals only: small letters you type appear as capitals
 
-![Character specimen from the earlier release](images/characters.png)
+![Version 1.015 character repertoire in Bold](images/characters.png)
 
 ## Install
 
