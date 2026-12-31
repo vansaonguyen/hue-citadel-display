@@ -5,6 +5,7 @@ from pathlib import Path
 import zipfile
 
 from fontTools.ttLib import TTFont
+from fontTools.pens.recordingPen import DecomposingRecordingPen
 
 root = Path(__file__).resolve().parents[1]
 manifest = json.loads((root / "fonts/release.json").read_text())
@@ -18,6 +19,16 @@ with zipfile.ZipFile(root / "fonts/HueCitadelDisplay.zip") as archive:
         assert font["name"].getDebugName(5) == "Version " + manifest["version"], path
         assert len(font.getBestCmap()) == manifest["encoded_characters"], path
         assert font["maxp"].numGlyphs == manifest["glyphs"], path
+        if manifest["version"] == "1.016":
+            glyphs = font.getGlyphSet()
+            for name in ("one", "four"):
+                default = DecomposingRecordingPen(glyphs)
+                alternate = DecomposingRecordingPen(glyphs)
+                glyphs[name].draw(default)
+                glyphs[name + ".tf"].draw(alternate)
+                assert default.value == alternate.value, (path, name)
+                assert font["hmtx"][name] == font["hmtx"][name + ".tf"], (path, name)
+            assert len({glyphs[n + ".tf"].width for n in ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine")}) == 1, path
         if "fvar" in font:
             axis = font["fvar"].axes[0]
             assert (axis.axisTag, axis.minValue, axis.maxValue) == ("wght", 300, 700)

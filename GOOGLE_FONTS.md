@@ -1,6 +1,6 @@
 # Google Fonts submission preparation
 
-**Status: repository preparation is in place; version 1.015 is not yet submission-ready.** No submission or acceptance is implied.
+**Status: repository preparation is in place; version 1.016 is not yet submission-ready.** No submission or acceptance is implied.
 
 ## Included
 
@@ -43,3 +43,5 @@ Read the [current onboarding requirements](https://googlefonts.github.io/gf-guid
 Family name: **Hue Citadel Display**. Designer: **Sao Nguyen**. Website: https://hue-citadel-type.vercel.app/.
 
 Catalog-specific METADATA.pb should be generated and validated against the final accepted TTFs during onboarding; it is not fabricated here for the current CFF-only exports.
+
+Version 1.016 is a reproducible binary patch of 1.015; see [release notes](RELEASE_NOTES.md) and [source status](sources/README.md). The original-source and TTF requirements above remain unresolved.

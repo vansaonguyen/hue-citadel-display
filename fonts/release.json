@@ -1,5 +1,5 @@
 {
-  "version": "1.015",
+  "version": "1.016",
   "glyphs": 289,
   "encoded_characters": 434,
   "weights": {
@@ -16,31 +16,31 @@
   "files": [
     {
       "path": "fonts/otf/HueCitadelDisplay-Bold.otf",
-      "sha256": "7fc014e37d1f4d5612200299869da10ddd8ee48ebb02c7892abfa8a1a34e6078"
+      "sha256": "601d98c27922d01bf69977761fa368f876e37e91982f81f50e62a386484420f8"
     },
     {
       "path": "fonts/otf/HueCitadelDisplay-Light.otf",
-      "sha256": "48ca183ccf75426a991d60fa1ee250b4a1d5c36c592e53ae7c85ce61b902d8e1"
+      "sha256": "b5f533f3cbb3ec921e720d91250a1dbdc46f984379f4dc0fc40beba31ea3b4aa"
     },
     {
       "path": "fonts/otf/HueCitadelDisplay-Regular.otf",
-      "sha256": "889f0463307bd2d05f7368932c6904e75c4e27fedf5959eca2e90fb8761d4ec9"
+      "sha256": "38a69b8153f7ca0803cb577c8398853f6c59aa7e705ea68e886b643fe5136804"
     },
     {
       "path": "fonts/webfonts/HueCitadelDisplay-Bold.woff2",
-      "sha256": "5a9a4f628199e1dc5579db2fbd50ceae5c26b7798ce3bdb8d5caf7701b239b3a"
+      "sha256": "140f58655bb44b7aed552deaa87ae9be38d5aec4e0c36f0fe007cb263dd787cd"
     },
     {
       "path": "fonts/webfonts/HueCitadelDisplay-Light.woff2",
-      "sha256": "882779e246c6cdf348fa0e74ab979ba0eb971916a7c1181c0e1630388711d3e1"
+      "sha256": "e5739b21ec6b83c30266ff1dc207658ec2ba8289cacbe5e955385c9840639c7e"
     },
     {
       "path": "fonts/webfonts/HueCitadelDisplay-Regular.woff2",
-      "sha256": "dab6354399fb7d42188cc4c9a8f613bf9e09c7bfb64bc3a283fff076f4652da6"
+      "sha256": "01101bb1c0486f08fdfb668e79f03d4bbcd35e793f0c2bce06e8008295aae9c1"
     },
     {
       "path": "fonts/variable/HueCitadelDisplay[wght].woff2",
-      "sha256": "8b0a0aa7896b6ba88fd2fb961cd3a728e9db8f431088b62c9f4f8d419af04e6e"
+      "sha256": "5acfd888b8d8aae7e46b8798b53afa5d5b2c8d3f3e8ee05630e967abea8c770a"
     }
   ]
 }

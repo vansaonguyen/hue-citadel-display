@@ -1,9 +1,10 @@
-"""Render README specimens directly from the released 1.015 OTFs.
+"""Render README specimens directly from the released OTFs.
 
 Requires Pillow 11.3.0 and tools/requirements.txt.
 """
 from pathlib import Path
 import unicodedata
+import json
 
 from PIL import Image, ImageDraw, ImageFont
 from fontTools.ttLib import TTFont
@@ -11,6 +12,7 @@ from fontTools.ttLib import TTFont
 root = Path(__file__).resolve().parents[1]
 BG, FG, ACCENT, LINE = "#121418", "#f0e5cb", "#e8ad30", "#343940"
 WIDTH, PAD = 1760, 88
+VERSION = json.loads((root / "fonts/release.json").read_text())["version"]
 
 
 def font(size, weight="Bold"):
@@ -32,7 +34,7 @@ draw.line((PAD, 535, WIDTH - PAD, 535), fill=LINE, width=2)
 for x, weight in zip((PAD, 730, 1380), ("Light", "Regular", "Bold")):
     draw.text((x, 594), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
     draw.text((x, 650), "NGỌ MÔN", font=fit("NGỌ MÔN", 94, WIDTH - PAD - x, weight), fill=FG, anchor="lt")
-draw.text((PAD, 790), "VERSION 1.015", font=font(22, "Light"), fill=ACCENT, anchor="lt")
+draw.text((PAD, 790), f"VERSION {VERSION}", font=font(22, "Light"), fill=ACCENT, anchor="lt")
 hero.save(root / "images/hue-citadel-display.png", optimize=True)
 
 bold = TTFont(root / "fonts/otf/HueCitadelDisplay-Bold.otf")
@@ -55,7 +57,7 @@ columns = int((right - left) // cell)
 height = 180 + sum(((len(chars) + columns - 1) // columns) * row + 64 for chars in groups.values() if chars) + 90
 sheet = Image.new("RGB", (WIDTH, height), BG)
 draw = ImageDraw.Draw(sheet)
-draw.text((PAD, 60), "HUE CITADEL DISPLAY · 1.015", font=font(36), fill=FG, anchor="lt")
+draw.text((PAD, 60), f"HUE CITADEL DISPLAY · {VERSION}", font=font(36), fill=FG, anchor="lt")
 draw.text((WIDTH - PAD, 66), "289 GLYPHS · 434 ENCODED CHARACTERS", font=font(24, "Light"), fill=ACCENT, anchor="rt")
 y = 180
 for name, chars in groups.items():
@@ -73,4 +75,28 @@ for name, chars in groups.items():
     draw.line((PAD, y - 34, WIDTH - PAD, y - 34), fill=LINE, width=2)
 draw.text((PAD, height - 60), "LOWERCASE INPUT USES CAPITAL FORMS", font=font(24, "Light"), fill=ACCENT, anchor="lt")
 sheet.save(root / "images/characters.png", optimize=True)
-print("Rendered both README specimens from version 1.015.")
+
+# Render the real tabular substitutions through temporary cmap-mapped copies.
+figures = Image.new("RGB", (WIDTH, 1500), BG)
+draw = ImageDraw.Draw(figures)
+draw.text((PAD, 60), f"FIGURES · VERSION {VERSION}", font=font(36), fill=FG, anchor="lt")
+for index, weight in enumerate(("Light", "Regular", "Bold")):
+    y = 160 + index * 430
+    draw.text((PAD, y), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
+    base_font = TTFont(root / f"fonts/otf/HueCitadelDisplay-{weight}.otf")
+    digit_names = {cp: base_font.getBestCmap()[cp] for cp in range(48, 58)}
+    for table in base_font["cmap"].tables:
+        if table.isUnicode():
+            for codepoint in range(48, 58):
+                name = digit_names[codepoint]
+                table.cmap[codepoint] = name + ".tf"
+    temporary = root / f"build/preview-{weight}-tabular.otf"
+    temporary.parent.mkdir(parents=True, exist_ok=True)
+    base_font.save(temporary)
+    for label, offset, path in (("DEFAULT", 65, root / f"fonts/otf/HueCitadelDisplay-{weight}.otf"), ("TABULAR", 235, temporary)):
+        number_font = ImageFont.truetype(str(path), 190)
+        draw.text((PAD, y + offset + 40), label, font=font(26, "Light"), fill=ACCENT, anchor="lt")
+        draw.text((376, y + offset), "0123456789", font=number_font, fill=FG, anchor="lt")
+    draw.line((PAD, y + 400, WIDTH - PAD, y + 400), fill=LINE, width=2)
+figures.save(root / "images/figures.png", optimize=True)
+print(f"Rendered README specimens and figures from version {VERSION}.")
