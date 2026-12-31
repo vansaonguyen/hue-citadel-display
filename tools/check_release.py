@@ -19,7 +19,7 @@ with zipfile.ZipFile(root / "fonts/HueCitadelDisplay.zip") as archive:
         assert font["name"].getDebugName(5) == "Version " + manifest["version"], path
         assert len(font.getBestCmap()) == manifest["encoded_characters"], path
         assert font["maxp"].numGlyphs == manifest["glyphs"], path
-        if manifest["version"] == "1.016":
+        if manifest["version"] in ("1.016", "1.017"):
             glyphs = font.getGlyphSet()
             for name in ("one", "four"):
                 default = DecomposingRecordingPen(glyphs)

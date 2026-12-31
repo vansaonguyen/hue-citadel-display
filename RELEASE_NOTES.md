@@ -1,3 +1,12 @@
+# Version 1.017
+
+- Replaces the sharp V cut in the registered sign’s inner R with two rounded shoulders and a short waist bridge based on the 8 notch.
+- Preserves the registered sign’s outer frame, counter, advance width and bearings.
+- Preserves every other glyph, including the approved default 1 and 4 from 1.016.
+- Updates OTFs, static and variable webfonts, the download, recovered SVGs, repository specimens and the website.
+
+The reproducible patch is [`tools/update_registered.py`](tools/update_registered.py), based on the immutable 1.016 exports in Git commit `da5330e`. Validation checks all static weights and variable weights 300, 350, 400, 500, 600 and 700; only the registered sign’s inner notch changes. Replace older installed font files and restart design apps to use version 1.017.
+
 # Version 1.016
 
 - The footed 1 previously available through tabular figures (`tnum`) is now the default 1 as well.

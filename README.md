@@ -1,6 +1,6 @@
 # Hue Citadel Display
 
-Version **1.016**. See [Google Fonts preparation](GOOGLE_FONTS.md) for submission status.
+Version **1.017**. See [Google Fonts preparation](GOOGLE_FONTS.md) for submission status.
 
 ![HUẾ THƯƠNG in Bold, and NGỌ MÔN in Light, Regular and Bold](images/hue-citadel-display.png)
 
@@ -15,11 +15,13 @@ Display capitals drawn for Huế, its festivals and its large public moments. St
 - Figures, punctuation, & @ % $ € ₫ * and eight arrows for signs
 - Capitals only: small letters you type appear as capitals
 
-![Version 1.016 character repertoire in Bold](images/characters.png)
+![Version 1.017 character repertoire in Bold](images/characters.png)
 
-Version 1.016 makes the footed **1** the default and gives **4** the same longer crossbar in both default and tabular figures. See [release notes](RELEASE_NOTES.md).
+Version 1.017 gives the registered sign’s R a rounded notch based on 8. It retains the footed **1** and long-terminal **4** as defaults. See [release notes](RELEASE_NOTES.md).
 
-![Default and tabular figures in Light, Regular and Bold, version 1.016](images/figures.png)
+![Rounded registered-sign notch alongside 8 in Light, Regular and Bold](images/registered.png)
+
+![Default and tabular figures in Light, Regular and Bold, version 1.017](images/figures.png)
 
 ## Install
 
@@ -51,13 +53,13 @@ Missing a character, or found something to improve? [Open an issue](https://gith
 
 ## Build from source
 
-The [`sources`](sources) folder contains historical **1.012** UFO masters. They do not reproduce the published **1.016** exports. The original generating code for 1.015 is still needed; 1.016 is a documented patch of those exports; see [source status](sources/README.md).
+The [`sources`](sources) folder contains historical **1.012** UFO masters. They do not reproduce the published **1.017** exports. The original generating code for 1.015 is still needed; 1.016 is a documented patch of those exports; see [source status](sources/README.md).
 
-[Recovered SVG outlines](fonts/HueCitadelDisplay-1.016-svg.zip) contain all 289 glyphs at Light, Regular and Bold (867 SVGs), with advance widths and Unicode mappings. These are extracted from the released binaries, not the original development sources. Regenerate them with `python3 tools/export_svg.py`.
+[Recovered SVG outlines](fonts/HueCitadelDisplay-1.017-svg.zip) contain all 289 glyphs at Light, Regular and Bold (867 SVGs), with advance widths and Unicode mappings. These are extracted from the released binaries, not the original development sources. Regenerate them with `python3 tools/export_svg.py`.
 
 ## Website
 
-The [`website`](website) directory preserves the existing specimen site, updated to use the 1.016 variable font and character metrics. Deploy this directory as a static site. No build command is required.
+The [`website`](website) directory preserves the existing specimen site, updated to use the 1.017 variable font and character metrics. Deploy this directory as a static site. No build command is required.
 
 ## Validation
 

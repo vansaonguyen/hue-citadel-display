@@ -99,4 +99,10 @@ for index, weight in enumerate(("Light", "Regular", "Bold")):
         draw.text((376, y + offset), "0123456789", font=number_font, fill=FG, anchor="lt")
     draw.line((PAD, y + 400, WIDTH - PAD, y + 400), fill=LINE, width=2)
 figures.save(root / "images/figures.png", optimize=True)
+registered = Image.new("RGB", (1500, 650), BG)
+draw = ImageDraw.Draw(registered)
+for index, weight in enumerate(("Light", "Regular", "Bold")):
+    draw.text((60 + index * 490, 60), weight.upper(), font=font(36, "Regular"), fill=ACCENT, anchor="lt")
+    draw.text((50 + index * 490, 210), "8®", font=font(420, weight), fill=FG, anchor="lt")
+registered.save(root / "images/registered.png", optimize=True)
 print(f"Rendered README specimens and figures from version {VERSION}.")
