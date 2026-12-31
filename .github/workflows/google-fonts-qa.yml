@@ -1,0 +1,38 @@
+name: Google Fonts QA
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: fonttools/setup-fontspector@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          version: 1.9.3
+      - name: Run Google Fonts profile
+        shell: bash
+        run: |
+          mkdir -p reports
+          shopt -s nullglob
+          fonts=(fonts/ttf/*.ttf)
+          if (( ${#fonts[@]} == 0 )); then
+            fonts=(fonts/otf/*.otf 'fonts/variable/HueCitadelDisplay[wght].woff2')
+          fi
+          fontspector --profile googlefonts --json reports/fontspector.json --html reports/fontspector.html "${fonts[@]}"
+      - name: Require TrueType deliverables
+        if: always()
+        shell: bash
+        run: |
+          if ! compgen -G 'fonts/ttf/*.ttf' > /dev/null; then
+            echo 'Google Fonts submission is blocked: no TTF deliverables. See GOOGLE_FONTS.md.'
+            exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: google-fonts-qa
+          path: reports/
