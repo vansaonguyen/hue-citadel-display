@@ -1,3 +1,12 @@
+# Version 1.018
+
+- Makes the registered sign’s R notch 25% shallower, with slightly flatter shoulders, following the approved review proof.
+- Uses the same small radius in the upper counter and the top two corners of the lower opening (6, 8 and 10 font units in Light, Regular and Bold).
+- Keeps the R’s outer upper-left corner sharp. Preserves the symbol’s frame, spacing and every other glyph.
+- Updates all seven font exports, download and SVG archives, website font and repository previews.
+
+The reproducible patch is [`tools/refine_registered.py`](tools/refine_registered.py), based on the 1.017 exports in Git commit `8eafdfe`. Validation compares all other glyphs, the outer frame and metrics, and samples variable weights 300, 350, 400, 500, 600 and 700. Replace older installed fonts and restart design apps to use version 1.018.
+
 # Version 1.017
 
 - Replaces the sharp V cut in the registered sign’s inner R with two rounded shoulders and a short waist bridge based on the 8 notch.

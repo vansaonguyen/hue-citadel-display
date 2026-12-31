@@ -1,6 +1,6 @@
 # Source status
 
-The UFO masters and designspace in this directory belong to **version 1.012** (146 glyphs). The published **1.015 / 1.016 / 1.017** exports contain 289 glyphs. These masters do not reproduce the current release.
+The UFO masters and designspace in this directory belong to **version 1.012** (146 glyphs). The published **1.015 / 1.016 / 1.017 / 1.018** exports contain 289 glyphs. These masters do not reproduce the current release.
 
 `build.sh` builds the historical masters into `build/`; its output must not replace the current release.
 
@@ -15,3 +15,7 @@ The generating code for the 1.016 figure changes is [`tools/update_figures.py`](
 ## Version 1.017 patch
 
 [`tools/update_registered.py`](../tools/update_registered.py) replaces the registered sign’s inner V notch with rounded shoulders and a short bridge derived from 8’s waist. It reads the immutable 1.016 exports from Git commit `da5330e`, and preserves all other glyphs and the symbol’s outer frame and metrics. This patch does not recover the full-family original development sources.
+
+## Version 1.018 refinement
+
+[`tools/refine_registered.py`](../tools/refine_registered.py) applies the approved 25% shallower registered-sign notch and matching small radii in both inner openings. It reads 1.017 exports from Git commit `8eafdfe` and preserves the outer frame, sharp outer upper-left R corner, metrics and every other glyph.
