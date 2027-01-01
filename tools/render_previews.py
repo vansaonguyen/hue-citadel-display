@@ -113,4 +113,12 @@ for index, weight in enumerate(("Light", "Regular", "Bold")):
     draw.text((PAD, y + 50), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
     draw.text((376, y), "¥YAMWV", font=font(240, weight), fill=FG, anchor="lt")
 crotches.save(root / "images/crotches.png", optimize=True)
+symbols = Image.new("RGB", (WIDTH, 1260), BG)
+draw = ImageDraw.Draw(symbols)
+draw.text((PAD, 55), f"INNER RADII · VERSION {VERSION}", font=font(34), fill=FG, anchor="lt")
+for index, weight in enumerate(("Light", "Regular", "Bold")):
+    y = 180 + index * 350
+    draw.text((PAD, y + 100), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
+    draw.text((376, y), "@©®", font=font(400, weight), fill=FG, anchor="lt")
+symbols.save(root / "images/symbols.png", optimize=True)
 print(f"Rendered README specimens and figures from version {VERSION}.")

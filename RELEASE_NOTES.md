@@ -1,3 +1,12 @@
+# Version 1.020
+
+- Matches the inner counter radii of @ and © to ®: 6, 8 and 10 units in Light, Regular and Bold, with matching variable interpolation.
+- Preserves the outer @ silhouette, copyright frame and outer C contour, diagonal C mouth, inner-opening bounds, advance widths and bearings.
+- Preserves every other glyph and the refinements from earlier releases.
+- Updates all font exports, download/SVG archives, website font and repository previews.
+
+The reproducible patch is [`tools/refine_symbol_radii.py`](tools/refine_symbol_radii.py), based on 1.019 exports in Git commit `96d4f6f`. Validation compares all glyphs and metrics in static exports and variable weights 300, 350, 400, 500, 600 and 700, and verifies that all three symbols have matching inner radii. Replace older installed font files and restart design apps to use 1.020.
+
 # Version 1.019
 
 - Refines Y, M, W and V crotches using the supplied white-letter reference. A remains unchanged as the alignment reference.

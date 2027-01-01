@@ -1,6 +1,6 @@
 # Source status
 
-The UFO masters and designspace in this directory belong to **version 1.012** (146 glyphs). The published **1.015 / 1.016 / 1.017 / 1.018 / 1.019** exports contain 289 glyphs. These masters do not reproduce the current release.
+The UFO masters and designspace in this directory belong to **version 1.012** (146 glyphs). The published **1.015 / 1.016 / 1.017 / 1.018 / 1.019 / 1.020** exports contain 289 glyphs. These masters do not reproduce the current release.
 
 `build.sh` builds the historical masters into `build/`; its output must not replace the current release.
 
@@ -23,3 +23,7 @@ The generating code for the 1.016 figure changes is [`tools/update_figures.py`](
 ## Version 1.019 crotches
 
 [`tools/refine_crotches.py`](../tools/refine_crotches.py) adjusts Y/M/W/V crotch depths to the supplied white-letter reference while preserving A. Changes propagate to accented Y/W glyphs and both yen forms; spacing and all unrelated outlines remain unchanged. The patch reads immutable 1.018 binaries from Git commit `7a06b8b`.
+
+## Version 1.020 symbol radii
+
+[`tools/refine_symbol_radii.py`](../tools/refine_symbol_radii.py) matches the inner openings of @ and © to the small radii in ®. It reads 1.019 binaries from Git commit `96d4f6f`, preserving outer contours, opening bounds, metrics and all unrelated glyphs.
