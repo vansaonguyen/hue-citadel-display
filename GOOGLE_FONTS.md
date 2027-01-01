@@ -1,6 +1,6 @@
 # Google Fonts submission preparation
 
-**Status: repository preparation is in place; version 1.018 is not yet submission-ready.** No submission or acceptance is implied.
+**Status: repository preparation is in place; version 1.019 is not yet submission-ready.** No submission or acceptance is implied.
 
 ## Included
 

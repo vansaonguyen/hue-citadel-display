@@ -105,4 +105,12 @@ for index, weight in enumerate(("Light", "Regular", "Bold")):
     draw.text((60 + index * 490, 60), weight.upper(), font=font(36, "Regular"), fill=ACCENT, anchor="lt")
     draw.text((50 + index * 490, 210), "8®", font=font(420, weight), fill=FG, anchor="lt")
 registered.save(root / "images/registered.png", optimize=True)
+crotches = Image.new("RGB", (WIDTH, 1000), BG)
+draw = ImageDraw.Draw(crotches)
+draw.text((PAD, 55), f"CROTCHES · VERSION {VERSION}", font=font(34), fill=FG, anchor="lt")
+for index, weight in enumerate(("Light", "Regular", "Bold")):
+    y = 180 + index * 265
+    draw.text((PAD, y + 50), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
+    draw.text((376, y), "¥YAMWV", font=font(240, weight), fill=FG, anchor="lt")
+crotches.save(root / "images/crotches.png", optimize=True)
 print(f"Rendered README specimens and figures from version {VERSION}.")

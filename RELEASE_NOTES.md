@@ -1,3 +1,13 @@
+# Version 1.019
+
+- Refines Y, M, W and V crotches using the supplied white-letter reference. A remains unchanged as the alignment reference.
+- In Bold, the inner Y cut reaches y=464, M’s central notch reaches y=416, and the W/V inner cuts reach y=252, matching A’s inner counter floor.
+- Lighter-weight corrections scale with actual Y stem thickness, retaining each weight’s proportions. The variable font interpolates the revised masters.
+- Propagates changes to accented Y/W letters and proportional/tabular yen: 17 glyphs total. Accent outlines, advance widths, bearings and every unrelated glyph remain unchanged.
+- Updates all font exports, archives, website font and preview images. The 1.018 registered-sign refinements are preserved.
+
+The reproducible patch is [`tools/refine_crotches.py`](tools/refine_crotches.py), based on 1.018 exports in Git commit `7a06b8b`. Validation compares all glyphs and metrics at static weights and variable weights 300, 350, 400, 500, 600 and 700: exactly two vertical coordinates change in each of the 17 intended glyphs. Replace older installed fonts and restart design apps to use 1.019.
+
 # Version 1.018
 
 - Makes the registered sign’s R notch 25% shallower, with slightly flatter shoulders, following the approved review proof.
