@@ -1,6 +1,6 @@
 # Google Fonts submission preparation
 
-**Status: version 1.023 has five named weights, complete sources, a reproducible build and TrueType files. The steps under "Before submission" are open.** No submission or acceptance is implied.
+**Status: version 1.024 has five named weights, complete sources, a reproducible build and TrueType files. The steps under "Before submission" are open.** No submission or acceptance is implied.
 
 ## Included
 

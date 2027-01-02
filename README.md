@@ -1,6 +1,6 @@
 # Hue Citadel Display
 
-Version **1.023**. See [Google Fonts preparation](GOOGLE_FONTS.md) for submission status.
+Version **1.024**. See [Google Fonts preparation](GOOGLE_FONTS.md) for submission status.
 
 ![HUẾ THƯƠNG in Bold, and NGỌ MÔN in all five weights](images/hue-citadel-display.png)
 
@@ -15,9 +15,9 @@ Display capitals drawn for Huế, its festivals and its large public moments. St
 - Figures, punctuation, & @ % $ € ₫ * and eight arrows for signs
 - Capitals only: small letters you type appear as capitals
 
-![Version 1.023 character repertoire in Bold](images/characters.png)
+![Version 1.024 character repertoire in Bold](images/characters.png)
 
-Version 1.023 refines A, V, Y, X, Æ, M and N: even arms in the lighter weights, and stem ends that flare where a diagonal meets them. See [release notes](RELEASE_NOTES.md) and [how the typeface was made](PROCESS.md).
+Version 1.024 centres the capitals in their line: 300 units above and 300 below. The letters are those of 1.023. See [release notes](RELEASE_NOTES.md) and [how the typeface was made](PROCESS.md).
 
 ![Outlines of H, M, R and Ữ in five weights, nested from Light to Bold](images/weights.png)
 
@@ -27,7 +27,7 @@ Version 1.023 refines A, V, Y, X, Æ, M and N: even arms in the lighter weights,
 
 ![Rounded registered-sign notch alongside 8 in Light, Regular and Bold](images/registered.png)
 
-![Default and tabular figures in Light, Regular and Bold, version 1.023](images/figures.png)
+![Default and tabular figures in Light, Regular and Bold, version 1.024](images/figures.png)
 
 ## Install
 
@@ -68,11 +68,11 @@ sh sources/build.sh
 
 The fonts appear in `build/fonts/`. See [the source notes](sources/README.md) for how the masters are made and how to publish a new version.
 
-[SVG outlines](fonts/HueCitadelDisplay-1.023-svg.zip) hold all 289 glyphs in all five weights (1,445 SVGs) with advance widths and Unicode mappings, for use in drawing apps. Export them again with `python3 tools/export_svg.py`.
+[SVG outlines](fonts/HueCitadelDisplay-1.024-svg.zip) hold all 289 glyphs in all five weights (1,445 SVGs) with advance widths and Unicode mappings, for use in drawing apps. Export them again with `python3 tools/export_svg.py`.
 
 ## Website
 
-The [`website`](website) directory holds the specimen site. It uses the 1.023 variable font. Deploy this directory as a static site. No build command is required.
+The [`website`](website) directory holds the specimen site. It uses the 1.024 variable font. Deploy this directory as a static site. No build command is required.
 
 ## Validation
 

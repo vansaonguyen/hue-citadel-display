@@ -8,7 +8,7 @@ import family as F, tabular as TB
 import ufoLib2
 from ufoLib2.objects import Anchor,Component
 from fontTools.designspaceLib import DesignSpaceDocument
-VERSION=(1,23); NAME='Hue Citadel Display'; STYLES=(('Light',300,72),('Regular',400,88),('Medium',500,104),('SemiBold',600,120),('Bold',700,136))      # style, weight, wall of I in units: even steps of 16 (Sao, 2027-01-02)
+VERSION=(1,24); NAME='Hue Citadel Display'; STYLES=(('Light',300,72),('Regular',400,88),('Medium',500,104),('SemiBold',600,120),('Bold',700,136))      # style, weight, wall of I in units: even steps of 16 (Sao, 2027-01-02)
 DRAWN_LIGHT=80      # the Light is drawn with this wall; lighter() takes it on to 72 along the line from Bold to Light
 # The last glyph must not be as wide as the one before it: compilers shorten the table of widths then, which OpenType does not allow for CFF fonts.
 TAB=[n for n in F.ORDER if n.endswith('.tf')]+['uni2007']; ORDER=[n for n in F.ORDER if n not in TAB]; i=ORDER.index('nine')+1; ORDER=ORDER[:i]+TAB+ORDER[i:]
@@ -64,9 +64,9 @@ def groups():
 GROUPS,KERN,PAIRS=groups()
 def info(o,i,style,wt):
     o.familyName=NAME; o.styleName=style; o.versionMajor,o.versionMinor=VERSION; o.copyright=F.COPY; o.unitsPerEm=1000
-    o.ascender,o.descender,o.capHeight,o.xHeight=1080,-260,700,700      # capitals only, so the small letters are as tall
+    o.ascender,o.descender,o.capHeight,o.xHeight=1000,-300,700,700      # capitals only, so the small letters are as tall; 300 above and 300 below them, so they sit centred in the line (1.024)
     o.openTypeNameDesigner='Sao Nguyen'; o.openTypeNameLicense=F.LIC; o.openTypeNameLicenseURL='https://openfontlicense.org'; o.openTypeNameVersion='Version %d.%03d'%VERSION
-    o.openTypeHheaAscender=o.openTypeOS2TypoAscender=1080; o.openTypeHheaDescender=o.openTypeOS2TypoDescender=-260; o.openTypeHheaLineGap=o.openTypeOS2TypoLineGap=0
+    o.openTypeHheaAscender=o.openTypeOS2TypoAscender=1000; o.openTypeHheaDescender=o.openTypeOS2TypoDescender=-300; o.openTypeHheaLineGap=o.openTypeOS2TypoLineGap=0
     o.openTypeOS2WinAscent=math.ceil(F.BOX[0]); o.openTypeOS2WinDescent=math.ceil(-F.BOX[1]); o.openTypeOS2WeightClass=wt; o.openTypeOS2Type=[]; o.openTypeOS2VendorID='NONE'
     o.openTypeOS2Selection=[7]; o.openTypeOS2CodePageRanges=[0,1,4,7,8]
     # one thickness for the whole family, so underlined words in two weights share one line; it runs below the dot of the nang tone

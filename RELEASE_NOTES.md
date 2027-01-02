@@ -1,3 +1,16 @@
+# Version 1.024
+
+Centres the capitals in their line.
+
+- The line height is now 1000 above and 300 below the baseline (before 1080 and 260). Capitals are 700 high, so the space above and below them is the same, 300. The automatic line height is 130% of the type size (before 134%).
+- Words in capitals sit in the middle of buttons, signs and banners without correction.
+- All outlines, widths, spacing and kerning are those of 1.023.
+- Ẳ is 1054 high and reaches above the line. It shows in full in normal text. In a box that fits the line and hides what sticks out, its hook loses its top. Some space above the text prevents this.
+
+On web pages with a set line height, text moves up by 6% of its size. Lines with automatic line height come closer together. Check existing layouts.
+
+Replace older installed font files and restart design apps to use 1.024.
+
 # Version 1.023
 
 Refines letters with diagonals, after a new drawing of A and M in Light.

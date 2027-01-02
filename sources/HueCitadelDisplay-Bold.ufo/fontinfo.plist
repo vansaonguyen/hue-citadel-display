@@ -3,19 +3,19 @@
 <plist version="1.0">
   <dict>
     <key>ascender</key>
-    <integer>1080</integer>
+    <integer>1000</integer>
     <key>capHeight</key>
     <integer>700</integer>
     <key>copyright</key>
     <string>Copyright 2026 The Hue Citadel Display Project Authors (https://github.com/vansaonguyen/hue-citadel-display)</string>
     <key>descender</key>
-    <integer>-260</integer>
+    <integer>-300</integer>
     <key>familyName</key>
     <string>Hue Citadel Display</string>
     <key>openTypeHheaAscender</key>
-    <integer>1080</integer>
+    <integer>1000</integer>
     <key>openTypeHheaDescender</key>
-    <integer>-260</integer>
+    <integer>-300</integer>
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDesigner</key>
@@ -25,7 +25,7 @@
     <key>openTypeNameLicenseURL</key>
     <string>https://openfontlicense.org</string>
     <key>openTypeNameVersion</key>
-    <string>Version 1.023</string>
+    <string>Version 1.024</string>
     <key>openTypeOS2CodePageRanges</key>
     <array>
       <integer>0</integer>
@@ -45,9 +45,9 @@
     <key>openTypeOS2Type</key>
     <array/>
     <key>openTypeOS2TypoAscender</key>
-    <integer>1080</integer>
+    <integer>1000</integer>
     <key>openTypeOS2TypoDescender</key>
-    <integer>-260</integer>
+    <integer>-300</integer>
     <key>openTypeOS2TypoLineGap</key>
     <integer>0</integer>
     <key>openTypeOS2VendorID</key>
@@ -69,7 +69,7 @@
     <key>versionMajor</key>
     <integer>1</integer>
     <key>versionMinor</key>
-    <integer>23</integer>
+    <integer>24</integer>
     <key>xHeight</key>
     <integer>700</integer>
   </dict>

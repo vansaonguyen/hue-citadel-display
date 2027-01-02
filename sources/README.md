@@ -1,6 +1,6 @@
 # Sources
 
-These sources produce version **1.023**: 289 glyphs, 434 encoded characters.
+These sources produce version **1.024**: 289 glyphs, 434 encoded characters.
 
 | File | What it is |
 | --- | --- |
@@ -18,7 +18,7 @@ python3 -m pip install -r sources/requirements.txt
 sh sources/build.sh
 ```
 
-The result is in `build/fonts/`: OTF, TTF, WOFF2 and the variable fonts. The same sources give the same files, byte for byte.
+The result is in `build/fonts/`: OTF, TTF, WOFF2 and the variable fonts. With the versions in `requirements.txt`, the same sources give the same files, byte for byte. Without `uharfbuzz` the letters and the kerning are the same, but some files are packed differently.
 
 ## Where the letters come from
 
