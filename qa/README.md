@@ -20,6 +20,6 @@ Versions 1.015 to 1.020 were checked with Fontspector 1.9.3, which reported five
 - `opentype/hmtx_cff_num_glyphs`, in three files: fixed. The width table now has an entry for each of the 289 glyphs. `tools/check_release.py` tests this.
 - `googlefonts/repo/dirname_matches_nameid_1`: no change needed. It expects the folder layout of the Google Fonts catalog, not of this repository.
 
-Fontspector ran on 1.022 and 1.023 in the [Google Fonts QA](../.github/workflows/google-fonts-qa.yml) workflow: 0 FAIL and 16 WARN for the variable font, and 1 FAIL for each set of static fonts (TTF and OTF), the folder name check above. It has not been run on 1.024 yet. The earlier reports stay here as a record.
+Fontspector 1.9.3 ran on 1.022, 1.023 and 1.024 in the [Google Fonts QA](../.github/workflows/google-fonts-qa.yml) workflow: 0 FAIL and 16 WARN for the variable font, and 1 FAIL for each set of static fonts (TTF and OTF), the folder name check above. The earlier reports stay here as a record.
 
 These checks do not replace a review by Google Fonts. See [what is left before submission](../GOOGLE_FONTS.md).
