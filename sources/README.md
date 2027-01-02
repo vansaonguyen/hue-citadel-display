@@ -8,17 +8,16 @@ These sources produce version **1.024**: 289 glyphs, 434 encoded characters.
 | `HueCitadelDisplay.designspace` | Joins the masters. Light 300, Regular 400, Medium 500, SemiBold 600 and Bold 700 lie on one weight axis. |
 | `build.sh`, `finish.py` | Build all font files. |
 | `config.yaml` | The same sources for Google's `gftools builder`. |
-| `requirements.txt` | The exact versions of the tools. |
 | `generator/` | The original drawings and the code that turns them into the masters. |
 
 ## Build
 
 ```sh
-python3 -m pip install -r sources/requirements.txt
+python3 -m pip install -r requirements.txt
 sh sources/build.sh
 ```
 
-The result is in `build/fonts/`: OTF, TTF, WOFF2 and the variable fonts. With the versions in `requirements.txt`, the same sources give the same files, byte for byte. Without `uharfbuzz` the letters and the kerning are the same, but some files are packed differently.
+The result is in `build/fonts/`: OTF, TTF, WOFF2 and the variable fonts. With the versions in [`requirements.txt`](../requirements.txt), the same sources give the same files, byte for byte. Without `uharfbuzz` the letters and the kerning are the same, but some files are packed differently.
 
 ## Where the letters come from
 
@@ -36,7 +35,7 @@ This writes the two UFO masters and the designspace again. It replaces edits mad
 
 1. Change the version in `generator/make_masters.py` (or in both `fontinfo.plist` files) and build.
 2. `python3 tools/update_release.py` puts the files in `fonts/`, the download zip and the website, and `python3 tools/update_website.py` renews the letter widths and outlines stored in the website.
-3. `python3 tools/export_svg.py --output fonts/HueCitadelDisplay-<version>-svg.zip` and `python3 tools/render_previews.py` renew the SVGs and the images.
+3. `python3 tools/export_svg.py --output fonts/HueCitadelDisplay-<version>-svg.zip` and `python3 tools/render_previews.py` renew the SVGs and the images in `documentation/`.
 4. `python3 tools/check_release.py` checks that everything fits together.
 
 ## Earlier versions

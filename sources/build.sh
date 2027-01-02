@@ -1,6 +1,6 @@
 #!/bin/sh
 # Builds every font file of a release from the UFO masters into build/fonts/.
-# Needs Python 3.10 or newer: pip install -r sources/requirements.txt
+# Needs Python 3.10 or newer: pip install -r requirements.txt
 set -e
 cd "$(dirname "$0")"
 OUT=../build/fonts

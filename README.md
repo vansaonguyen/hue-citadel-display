@@ -2,7 +2,7 @@
 
 Version **1.024**. See [Google Fonts preparation](GOOGLE_FONTS.md) for submission status.
 
-![HUẾ THƯƠNG in Bold, and NGỌ MÔN in all five weights](images/hue-citadel-display.png)
+![HUẾ THƯƠNG in Bold, and NGỌ MÔN in all five weights](documentation/hue-citadel-display.png)
 
 Display capitals drawn for Huế, its festivals and its large public moments. Stems flare at head and foot like the column bases of the Đại Nội halls. Round letters turn on a lacquer-panel corner, and the circumflex is a roof with upturned eaves.
 
@@ -15,19 +15,19 @@ Display capitals drawn for Huế, its festivals and its large public moments. St
 - Figures, punctuation, & @ % $ € ₫ * and eight arrows for signs
 - Capitals only: small letters you type appear as capitals
 
-![Version 1.024 character repertoire in Bold](images/characters.png)
+![Version 1.024 character repertoire in Bold](documentation/characters.png)
 
 Version 1.024 centres the capitals in their line: 300 units above and 300 below. The letters are those of 1.023. See [release notes](RELEASE_NOTES.md) and [how the typeface was made](PROCESS.md).
 
-![Outlines of H, M, R and Ữ in five weights, nested from Light to Bold](images/weights.png)
+![Outlines of H, M, R and Ữ in five weights, nested from Light to Bold](documentation/weights.png)
 
-![Consistent inner radii in at, copyright and registered signs](images/symbols.png)
+![Consistent inner radii in at, copyright and registered signs](documentation/symbols.png)
 
-![Crotch refinements in Light, Regular and Bold](images/crotches.png)
+![Crotch refinements in Light, Regular and Bold](documentation/crotches.png)
 
-![Rounded registered-sign notch alongside 8 in Light, Regular and Bold](images/registered.png)
+![Rounded registered-sign notch alongside 8 in Light, Regular and Bold](documentation/registered.png)
 
-![Default and tabular figures in Light, Regular and Bold, version 1.024](images/figures.png)
+![Default and tabular figures in Light, Regular and Bold, version 1.024](documentation/figures.png)
 
 ## Install
 
@@ -62,7 +62,7 @@ Missing a character, or found something to improve? [Open an issue](https://gith
 The [`sources`](sources) folder holds the editable UFO masters, Light and Bold, and the designspace that joins them. They produce every published font file:
 
 ```sh
-python3 -m pip install -r sources/requirements.txt
+python3 -m pip install -r requirements.txt
 sh sources/build.sh
 ```
 

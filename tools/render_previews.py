@@ -39,7 +39,8 @@ for i, weight in enumerate(WEIGHTS):
     draw.text((x, 594), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
     draw.text((x, 650), "NGỌ MÔN", font=font(88, weight), fill=FG, anchor="lt")
 draw.text((PAD, 790), f"VERSION {VERSION}", font=font(22, "Light"), fill=ACCENT, anchor="lt")
-hero.save(root / "images/hue-citadel-display.png", optimize=True)
+hero.save(root / "documentation/hue-citadel-display.png", optimize=True)
+hero.save(root / "images/hue-citadel-display.png", optimize=True)  # the same picture at its old address, which other pages link to
 
 # The five weights as nested outlines, each letter centred: Light in cream, Bold in gold, the others between them in grey
 SCALE, LETTERS, UNIT = 4, "HMRỮ", 0.62
@@ -79,7 +80,7 @@ nest = nest.resize((WIDTH, 830), Image.LANCZOS)
 draw = ImageDraw.Draw(nest)
 draw.text((PAD, 760), "LIGHT", font=font(30), fill=FG, anchor="lt")
 draw.text((WIDTH - PAD, 760), "BOLD", font=font(30), fill=ACCENT, anchor="rt")
-nest.save(root / "images/weights.png", optimize=True)
+nest.save(root / "documentation/weights.png", optimize=True)
 
 bold = TTFont(root / "fonts/otf/HueCitadelDisplay-Bold.otf")
 cmap = bold.getBestCmap()
@@ -118,7 +119,7 @@ for name, chars in groups.items():
     y += ((len(chars) + columns - 1) // columns) * row + 64
     draw.line((PAD, y - 34, WIDTH - PAD, y - 34), fill=LINE, width=2)
 draw.text((PAD, height - 60), "LOWERCASE INPUT USES CAPITAL FORMS", font=font(24, "Light"), fill=ACCENT, anchor="lt")
-sheet.save(root / "images/characters.png", optimize=True)
+sheet.save(root / "documentation/characters.png", optimize=True)
 
 # Render the real tabular substitutions through temporary cmap-mapped copies.
 figures = Image.new("RGB", (WIDTH, 1500), BG)
@@ -142,13 +143,13 @@ for index, weight in enumerate(("Light", "Regular", "Bold")):
         draw.text((PAD, y + offset + 40), label, font=font(26, "Light"), fill=ACCENT, anchor="lt")
         draw.text((376, y + offset), "0123456789", font=number_font, fill=FG, anchor="lt")
     draw.line((PAD, y + 400, WIDTH - PAD, y + 400), fill=LINE, width=2)
-figures.save(root / "images/figures.png", optimize=True)
+figures.save(root / "documentation/figures.png", optimize=True)
 registered = Image.new("RGB", (1500, 650), BG)
 draw = ImageDraw.Draw(registered)
 for index, weight in enumerate(("Light", "Regular", "Bold")):
     draw.text((60 + index * 490, 60), weight.upper(), font=font(36, "Regular"), fill=ACCENT, anchor="lt")
     draw.text((50 + index * 490, 210), "8®", font=font(420, weight), fill=FG, anchor="lt")
-registered.save(root / "images/registered.png", optimize=True)
+registered.save(root / "documentation/registered.png", optimize=True)
 crotches = Image.new("RGB", (WIDTH, 1000), BG)
 draw = ImageDraw.Draw(crotches)
 draw.text((PAD, 55), f"CROTCHES · VERSION {VERSION}", font=font(34), fill=FG, anchor="lt")
@@ -156,7 +157,7 @@ for index, weight in enumerate(("Light", "Regular", "Bold")):
     y = 180 + index * 265
     draw.text((PAD, y + 50), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
     draw.text((376, y), "¥YAMWV", font=font(240, weight), fill=FG, anchor="lt")
-crotches.save(root / "images/crotches.png", optimize=True)
+crotches.save(root / "documentation/crotches.png", optimize=True)
 symbols = Image.new("RGB", (WIDTH, 1260), BG)
 draw = ImageDraw.Draw(symbols)
 draw.text((PAD, 55), f"INNER RADII · VERSION {VERSION}", font=font(34), fill=FG, anchor="lt")
@@ -164,5 +165,5 @@ for index, weight in enumerate(("Light", "Regular", "Bold")):
     y = 180 + index * 350
     draw.text((PAD, y + 100), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
     draw.text((376, y), "@©®", font=font(400, weight), fill=FG, anchor="lt")
-symbols.save(root / "images/symbols.png", optimize=True)
+symbols.save(root / "documentation/symbols.png", optimize=True)
 print(f"Rendered README specimens and figures from version {VERSION}.")
