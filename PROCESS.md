@@ -100,6 +100,11 @@ Sao replaced a barbed foot with a plain bar and then made its ends less slanted.
 
 ![Figure 1: Sao's drawing, version 1.014 and version 1.016](images/process/revision-1.png)
 
+### A and M: lighter joints
+
+In Light, Sao raised the opening of the A, so that its arms no longer get thicker toward the top, and flared the inner ends of the M. V, Y, X, Æ and N follow the same idea.
+
+![A and M in Light: Sao's drawing, version 1.022 and version 1.023](images/process/revision-a-m.png)
 ## What AI did
 
 Production was AI-assisted. AI wrote the code that builds the fonts, and drafted shapes for Sao to review, correct or reject: B, K and W, the figures, punctuation and signs, and the additional Latin letters. The direction and the design decisions are Sao's.
