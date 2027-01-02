@@ -17,6 +17,8 @@
 
 Designed by Sao Nguyen, from Sao's own drawings, with AI-assisted production. AI wrote the generating code and drafted shapes for review; the direction and the design decisions are Sao's. The drawings and the code are in [`sources/generator`](sources/generator).
 
+[How the typeface was made](PROCESS.md) shows the pencil sketches, the vector drawings and the revisions, letter by letter.
+
 ## Before submission
 
 1. **Run the checks that need the network**, such as the comparison with the Google Fonts catalog.
