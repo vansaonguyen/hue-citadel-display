@@ -1,6 +1,6 @@
 # Google Fonts submission preparation
 
-**Status: version 1.021 has complete sources, a reproducible build and TrueType files. The steps under "Before submission" are open.** No submission or acceptance is implied.
+**Status: version 1.022 has five named weights, complete sources, a reproducible build and TrueType files. The steps under "Before submission" are open.** No submission or acceptance is implied.
 
 ## Included
 
@@ -8,7 +8,7 @@
 - SIL Open Font License 1.1, without Reserved Font Names in the copyright header.
 - AUTHORS.txt, CONTRIBUTORS.txt and a family description in DESCRIPTION.en_us.html.
 - Editable sources and a pinned, reproducible build. See [the source notes](sources/README.md).
-- The variable font `fonts/variable/HueCitadelDisplay[wght].ttf`, and Light 300, Regular 400 and Bold 700 in `fonts/ttf/`. OTF and WOFF2 files for other uses.
+- The variable font `fonts/variable/HueCitadelDisplay[wght].ttf`, and Light 300, Regular 400, Medium 500, SemiBold 600 and Bold 700 in `fonts/ttf/`. OTF and WOFF2 files for other uses.
 - `sources/config.yaml` for `gftools builder`.
 - Release integrity checks and a repeatable Fontspector `googlefonts` audit workflow.
 - A [QA summary](qa/README.md) and detailed machine-readable and Markdown reports.
@@ -19,9 +19,8 @@ Designed by Sao Nguyen, from Sao's own drawings, with AI-assisted production. AI
 
 ## Before submission
 
-1. **Named weights.** For a variable font from 300 to 700, Google's checks also expect the names Medium 500 and SemiBold 600. Both weights already work on the axis; only their names are missing.
-2. **Run the checks that need the network**, such as the comparison with the Google Fonts catalog.
-3. **The copyright holder must personally confirm rights and complete Google's CLA.** AI assistance does not remove the originality, licensing or authorship requirements. Confirm that all existing and future styles of this family can be wholly OFL-licensed. The repository author list is not evidence that the CLA has been signed.
+1. **Run the checks that need the network**, such as the comparison with the Google Fonts catalog.
+2. **The copyright holder must personally confirm rights and complete Google's CLA.** AI assistance does not remove the originality, licensing or authorship requirements. Confirm that all existing and future styles of this family can be wholly OFL-licensed. The repository author list is not evidence that the CLA has been signed.
 
 ## Run QA
 

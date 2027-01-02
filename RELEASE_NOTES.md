@@ -1,3 +1,12 @@
+# Version 1.022
+
+- Adds Medium (500) and SemiBold (600), as font files and as named weights of the variable font.
+- Spaces the five weights evenly. The stems are 72, 88, 104, 120 and 136 units thick.
+- Light is lighter (72 units, before 80) and Regular is lighter (88 units, before 104). Bold is unchanged.
+- Medium is the Regular of 1.021, moved by 1 unit at most. To keep the look of text set in the old Regular, use Medium.
+
+Text in the new Regular is about 2 to 3% narrower, and in the new Light about 1 to 2%. Check line breaks in existing layouts. In CSS with the variable font, weights between 300 and 700 look lighter than before.
+
 # Version 1.021
 
 The letters are those of 1.020. This release makes the typeface buildable and ready for the next step with Google Fonts.

@@ -1,11 +1,11 @@
 # Sources
 
-These sources produce version **1.021**, with the letters of 1.020: 289 glyphs, 434 encoded characters.
+These sources produce version **1.022**: 289 glyphs, 434 encoded characters.
 
 | File | What it is |
 | --- | --- |
 | `HueCitadelDisplay-Light.ufo`, `HueCitadelDisplay-Bold.ufo` | The two masters: outlines, spacing, kerning groups, anchors and features. Open them in Fontra, Glyphs, RoboFont or FontForge. |
-| `HueCitadelDisplay.designspace` | Joins the masters. Light 300, Regular 400 and Bold 700 lie on one weight axis. |
+| `HueCitadelDisplay.designspace` | Joins the masters. Light 300, Regular 400, Medium 500, SemiBold 600 and Bold 700 lie on one weight axis. |
 | `build.sh`, `finish.py` | Build all font files. |
 | `config.yaml` | The same sources for Google's `gftools builder`. |
 | `requirements.txt` | The exact versions of the tools. |
@@ -35,7 +35,7 @@ This writes the two UFO masters and the designspace again. It replaces edits mad
 ## Publish a new version
 
 1. Change the version in `generator/make_masters.py` (or in both `fontinfo.plist` files) and build.
-2. `python3 tools/update_release.py` puts the files in `fonts/`, the download zip and the website.
+2. `python3 tools/update_release.py` puts the files in `fonts/`, the download zip and the website, and `python3 tools/update_website.py` renews the letter widths and outlines stored in the website.
 3. `python3 tools/export_svg.py --output fonts/HueCitadelDisplay-<version>-svg.zip` and `python3 tools/render_previews.py` renew the SVGs and the images.
 4. `python3 tools/check_release.py` checks that everything fits together.
 

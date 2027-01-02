@@ -1,0 +1,746 @@
+{
+ "tool": "Fontbakery 1.1.0",
+ "profile": "googlefonts",
+ "network_checks": false,
+ "font_version": "1.022",
+ "runs": {
+  "variable TTF": {
+   "counts": {
+    "INFO": 8,
+    "PASS": 127,
+    "SKIP": 93,
+    "WARN": 8
+   },
+   "findings": [
+    {
+     "result": "WARN",
+     "check": "alt_caron",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "uni010E is decomposed and therefore could not be checked. Please check manually.",
+      "uni013D is decomposed and therefore could not be checked. Please check manually.",
+      "uni0164 is decomposed and therefore could not be checked. Please check manually."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "mandatory_avar_table",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "This variable font does not have an avar table. Most variable fonts should include an avar table to correctly define axes progression rates."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "The most common width is 401 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 366:\ngreater, less\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "Family metadata at fonts/variable does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math\n * U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic\n * U+0307 COMBINING DOT ABOVE: try adding one of: todhri, math, duployan, tifinagh, old-permic, malayalam, coptic, tai-le, syriac, hebrew, canadian-aboriginal\n * U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "dotted_circle",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "No dotted circle glyph present"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* comma (U+002C): X=119.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=120.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=113.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=216.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=242.0,Y=702.0 (should be at cap-height 700?)\n\n\t* section (U+00A7): X=138.0,Y=702.0 (should be at cap-height 700?)\n\n\t* quotesinglbase (U+201A): X=115.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=237.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=115.0,Y=-2.0 (should be at baseline 0?)"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay[wght].ttf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    }
+   ]
+  },
+  "static TTF": {
+   "counts": {
+    "INFO": 36,
+    "PASS": 489,
+    "SKIP": 543,
+    "WARN": 44
+   },
+   "findings": [
+    {
+     "result": "WARN",
+     "check": "alt_caron",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "uni010E is decomposed and therefore could not be checked. Please check manually.",
+      "uni013D is decomposed and therefore could not be checked. Please check manually.",
+      "uni0164 is decomposed and therefore could not be checked. Please check manually."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "alt_caron",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "uni010E is decomposed and therefore could not be checked. Please check manually.",
+      "uni013D is decomposed and therefore could not be checked. Please check manually.",
+      "uni0164 is decomposed and therefore could not be checked. Please check manually."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "alt_caron",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "uni010E is decomposed and therefore could not be checked. Please check manually.",
+      "uni013D is decomposed and therefore could not be checked. Please check manually.",
+      "uni0164 is decomposed and therefore could not be checked. Please check manually."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "alt_caron",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "uni010E is decomposed and therefore could not be checked. Please check manually.",
+      "uni013D is decomposed and therefore could not be checked. Please check manually.",
+      "uni0164 is decomposed and therefore could not be checked. Please check manually."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "alt_caron",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "uni010E is decomposed and therefore could not be checked. Please check manually.",
+      "uni013D is decomposed and therefore could not be checked. Please check manually.",
+      "uni0164 is decomposed and therefore could not be checked. Please check manually."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "contour_count",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.\n\nThe following glyphs do not have the recommended number of contours:\n\n\t- Glyph name: B\tContours detected: 3\tExpected: 2\n\n\t- Glyph name: E\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: G\tContours detected: 1\tExpected: 2 or 3\n\n\t- Glyph name: i\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: R\tContours detected: 2\tExpected: 1\n\n\t- Glyph name: AE\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C8\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C9\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CA\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CB\tContours detected: 3\tExpected: 4\n\n\t- 23 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "contour_count",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.\n\nThe following glyphs do not have the recommended number of contours:\n\n\t- Glyph name: B\tContours detected: 3\tExpected: 2\n\n\t- Glyph name: E\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: G\tContours detected: 1\tExpected: 2 or 3\n\n\t- Glyph name: i\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: R\tContours detected: 2\tExpected: 1\n\n\t- Glyph name: AE\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C8\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C9\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CA\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CB\tContours detected: 3\tExpected: 4\n\n\t- 23 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "contour_count",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.\n\nThe following glyphs do not have the recommended number of contours:\n\n\t- Glyph name: B\tContours detected: 3\tExpected: 2\n\n\t- Glyph name: E\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: G\tContours detected: 1\tExpected: 2 or 3\n\n\t- Glyph name: i\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: R\tContours detected: 2\tExpected: 1\n\n\t- Glyph name: AE\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C8\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C9\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CA\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CB\tContours detected: 3\tExpected: 4\n\n\t- 23 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "contour_count",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.\n\nThe following glyphs do not have the recommended number of contours:\n\n\t- Glyph name: B\tContours detected: 3\tExpected: 2\n\n\t- Glyph name: E\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: G\tContours detected: 1\tExpected: 2 or 3\n\n\t- Glyph name: i\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: R\tContours detected: 2\tExpected: 1\n\n\t- Glyph name: AE\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C8\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C9\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CA\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CB\tContours detected: 3\tExpected: 4\n\n\t- 23 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "contour_count",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.\n\nThe following glyphs do not have the recommended number of contours:\n\n\t- Glyph name: B\tContours detected: 3\tExpected: 2\n\n\t- Glyph name: E\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: G\tContours detected: 1\tExpected: 2 or 3\n\n\t- Glyph name: i\tContours detected: 1\tExpected: 2\n\n\t- Glyph name: R\tContours detected: 2\tExpected: 1\n\n\t- Glyph name: AE\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C8\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00C9\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CA\tContours detected: 2\tExpected: 3\n\n\t- Glyph name: uni00CB\tContours detected: 3\tExpected: 4\n\n\t- 23 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "The most common width is 440 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 414:\ngreater, less\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "The most common width is 401 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 366:\ngreater, less\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "The most common width is 421 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 390:\ngreater, less\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "The most common width is 411 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 378:\ngreater, less\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "The most common width is 430 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 402:\ngreater, less\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "Family metadata at fonts/ttf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "Family metadata at fonts/ttf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "Family metadata at fonts/ttf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "Family metadata at fonts/ttf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "Family metadata at fonts/ttf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: coptic, math, tifinagh, cherokee\n * U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh\n * U+0307 COMBINING DOT ABOVE: try adding one of: math, canadian-aboriginal, coptic, old-permic, tifinagh, syriac, malayalam, tai-le, todhri, duployan, hebrew\n * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: coptic, math, tifinagh, cherokee\n * U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh\n * U+0307 COMBINING DOT ABOVE: try adding one of: math, canadian-aboriginal, coptic, old-permic, tifinagh, syriac, malayalam, tai-le, todhri, duployan, hebrew\n * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: coptic, math, tifinagh, cherokee\n * U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh\n * U+0307 COMBINING DOT ABOVE: try adding one of: math, canadian-aboriginal, coptic, old-permic, tifinagh, syriac, malayalam, tai-le, todhri, duployan, hebrew\n * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: coptic, math, tifinagh, cherokee\n * U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh\n * U+0307 COMBINING DOT ABOVE: try adding one of: math, canadian-aboriginal, coptic, old-permic, tifinagh, syriac, malayalam, tai-le, todhri, duployan, hebrew\n * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: coptic, math, tifinagh, cherokee\n * U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh\n * U+0307 COMBINING DOT ABOVE: try adding one of: math, canadian-aboriginal, coptic, old-permic, tifinagh, syriac, malayalam, tai-le, todhri, duployan, hebrew\n * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: tai-le, cherokee\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "dotted_circle",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "No dotted circle glyph present"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "dotted_circle",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "No dotted circle glyph present"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "dotted_circle",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "No dotted circle glyph present"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "dotted_circle",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "No dotted circle glyph present"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "dotted_circle",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "No dotted circle glyph present"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* U (U+0075): X=342.0,Y=-2.0 (should be at baseline 0?)\n\n\t* U (U+0075): X=116.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=445.0,Y=702.0 (should be at cap-height 700?)\n\n\t* Uhorn (U+01B0): X=342.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=116.0,Y=-2.0 (should be at baseline 0?)\n\n\t* comma (U+002C): X=172.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=174.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=342.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=116.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=342.0,Y=-2.0 (should be at baseline 0?)\n\n\t* 39 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* comma (U+002C): X=119.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=120.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=113.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=216.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=242.0,Y=702.0 (should be at cap-height 700?)\n\n\t* section (U+00A7): X=138.0,Y=702.0 (should be at cap-height 700?)\n\n\t* quotesinglbase (U+201A): X=115.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=237.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=115.0,Y=-2.0 (should be at baseline 0?)"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* U (U+0075): X=311.0,Y=-2.0 (should be at baseline 0?)\n\n\t* U (U+0075): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=423.0,Y=699.0 (should be at cap-height 700?)\n\n\t* Uhorn (U+01B0): X=311.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* comma (U+002C): X=146.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=147.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=311.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=311.0,Y=-2.0 (should be at baseline 0?)\n\n\t* 39 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* comma (U+002C): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=134.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotesinglbase (U+201A): X=129.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=267.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=129.0,Y=-2.0 (should be at baseline 0?)"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* U (U+0075): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* U (U+0075): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* comma (U+002C): X=159.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=161.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* 33 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* section (U+00A7): L<<372.0,471.0>--<372.0,350.0>> -> L<<372.0,350.0>--<372.0,20.0>>\n\n\t* section (U+00A7): L<<42.0,229.0>--<42.0,350.0>> -> L<<42.0,350.0>--<42.0,680.0>>"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* K (U+006B): L<<260.0,350.0>--<388.0,46.0>> -> L<<388.0,46.0>--<408.0,0.0>>\n\n\t* K (U+006B): L<<408.0,700.0>--<388.0,654.0>> -> L<<388.0,654.0>--<260.0,350.0>>\n\n\t* X (U+0078): L<<277.0,350.0>--<376.0,46.0>> -> L<<376.0,46.0>--<396.0,0.0>>\n\n\t* section (U+00A7): L<<340.0,476.0>--<340.0,350.0>> -> L<<340.0,350.0>--<340.0,16.0>>\n\n\t* section (U+00A7): L<<45.0,225.0>--<45.0,350.0>> -> L<<45.0,350.0>--<45.0,685.0>>\n\n\t* uni0136 (U+0137): L<<260.0,350.0>--<388.0,46.0>> -> L<<388.0,46.0>--<408.0,0.0>>\n\n\t* uni0136 (U+0137): L<<408.0,700.0>--<388.0,654.0>> -> L<<388.0,654.0>--<260.0,350.0>>"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* AE (U+00E6): L<<18.0,0.0>--<33.0,46.0>> -> L<<33.0,46.0>--<166.0,654.0>>\n\n\t* K (U+006B): L<<222.0,350.0>--<374.0,46.0>> -> L<<374.0,46.0>--<392.0,0.0>>\n\n\t* K (U+006B): L<<392.0,700.0>--<374.0,654.0>> -> L<<374.0,654.0>--<222.0,350.0>>\n\n\t* R (U+0072): L<<318.0,231.0>--<381.0,46.0>> -> L<<381.0,46.0>--<400.0,0.0>>\n\n\t* X (U+0078): L<<146.0,350.0>--<37.0,654.0>> -> L<<37.0,654.0>--<19.0,700.0>>\n\n\t* X (U+0078): L<<19.0,0.0>--<37.0,46.0>> -> L<<37.0,46.0>--<146.0,350.0>>\n\n\t* X (U+0078): L<<257.0,350.0>--<366.0,46.0>> -> L<<366.0,46.0>--<384.0,0.0>>\n\n\t* X (U+0078): L<<384.0,700.0>--<366.0,654.0>> -> L<<366.0,654.0>--<257.0,350.0>>\n\n\t* Y (U+0079): L<<159.0,268.0>--<35.0,654.0>> -> L<<35.0,654.0>--<17.0,700.0>>\n\n\t* Y (U+0079): L<<392.0,700.0>--<374.0,654.0>> -> L<<374.0,654.0>--<250.0,268.0>>\n\n\t* 28 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* section (U+00A7): L<<356.0,473.0>--<356.0,350.0>> -> L<<356.0,350.0>--<356.0,18.0>>\n\n\t* section (U+00A7): L<<43.0,227.0>--<43.0,350.0>> -> L<<43.0,350.0>--<43.0,682.0>>"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Bold.ttf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Light.ttf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Medium.ttf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Regular.ttf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-SemiBold.ttf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    }
+   ]
+  },
+  "static OTF": {
+   "counts": {
+    "INFO": 26,
+    "PASS": 447,
+    "SKIP": 604,
+    "WARN": 35
+   },
+   "findings": [
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Bold.otf",
+     "messages": [
+      "The most common width is 440 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 414:\nless, greater\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Light.otf",
+     "messages": [
+      "The most common width is 401 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 366:\nless, greater\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Medium.otf",
+     "messages": [
+      "The most common width is 421 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 390:\nless, greater\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-Regular.otf",
+     "messages": [
+      "The most common width is 411 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 378:\nless, greater\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "math_signs_width",
+     "file": "HueCitadelDisplay-SemiBold.otf",
+     "messages": [
+      "The most common width is 430 among a set of 5 math glyphs.\nThe following math glyphs have a different width, though:\n\nWidth = 402:\nless, greater\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Bold.otf",
+     "messages": [
+      "Family metadata at fonts/otf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Light.otf",
+     "messages": [
+      "Family metadata at fonts/otf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Medium.otf",
+     "messages": [
+      "Family metadata at fonts/otf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-Regular.otf",
+     "messages": [
+      "Family metadata at fonts/otf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/article/images",
+     "file": "HueCitadelDisplay-SemiBold.otf",
+     "messages": [
+      "Family metadata at fonts/otf does not have an article.\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Bold.otf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math\n * U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic\n * U+0307 COMBINING DOT ABOVE: try adding one of: tifinagh, math, tai-le, duployan, old-permic, coptic, syriac, todhri, malayalam, hebrew, canadian-aboriginal\n * U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: cherokee, tai-le\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Light.otf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math\n * U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic\n * U+0307 COMBINING DOT ABOVE: try adding one of: tifinagh, math, tai-le, duployan, old-permic, coptic, syriac, todhri, malayalam, hebrew, canadian-aboriginal\n * U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: cherokee, tai-le\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Medium.otf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math\n * U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic\n * U+0307 COMBINING DOT ABOVE: try adding one of: tifinagh, math, tai-le, duployan, old-permic, coptic, syriac, todhri, malayalam, hebrew, canadian-aboriginal\n * U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: cherokee, tai-le\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-Regular.otf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math\n * U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic\n * U+0307 COMBINING DOT ABOVE: try adding one of: tifinagh, math, tai-le, duployan, old-permic, coptic, syriac, todhri, malayalam, hebrew, canadian-aboriginal\n * U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: cherokee, tai-le\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/metadata/unreachable_subsetting",
+     "file": "HueCitadelDisplay-SemiBold.otf",
+     "messages": [
+      "The following codepoints supported by the font are not covered by\n    any subsets defined in the font's metadata file, and will never\n    be served. You can solve this by either manually adding additional\n    subset declarations to METADATA.pb, or by editing the glyphset\n    definitions.\n\n * U+02D8 BREVE: try adding one of: yi, canadian-aboriginal\n * U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal\n * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal\n * U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, coptic, math\n * U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic\n * U+0307 COMBINING DOT ABOVE: try adding one of: tifinagh, math, tai-le, duployan, old-permic, coptic, syriac, todhri, malayalam, hebrew, canadian-aboriginal\n * U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac\n * U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee\n * U+030C COMBINING CARON: try adding one of: cherokee, tai-le\n * U+031B COMBINING HORN: not included in any glyphset definition\n10 more.\n\nUse -F or --full-lists to disable shortening of long lists.\n\nOr you can add the above codepoints to one of the subsets supported by the font: `latin`, `latin-ext`, `vietnamese`"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Bold.otf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* U (U+0075): X=116.0,Y=-2.0 (should be at baseline 0?)\n\n\t* U (U+0075): X=342.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=116.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=342.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=445.0,Y=702.0 (should be at cap-height 700?)\n\n\t* comma (U+002C): X=172.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=174.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=116.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=342.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=116.0,Y=-2.0 (should be at baseline 0?)\n\n\t* 39 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Light.otf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* comma (U+002C): X=119.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=120.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=138.0,Y=702.0 (should be at cap-height 700?)\n\n\t* section (U+00A7): X=242.0,Y=702.0 (should be at cap-height 700?)\n\n\t* section (U+00A7): X=216.0,Y=-2.0 (should be at baseline 0?)\n\n\t* section (U+00A7): X=113.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotesinglbase (U+201A): X=115.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=237.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=115.0,Y=-2.0 (should be at baseline 0?)"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Medium.otf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* U (U+0075): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* U (U+0075): X=311.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=311.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=423.0,Y=699.0 (should be at cap-height 700?)\n\n\t* comma (U+002C): X=146.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=147.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=311.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* 39 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-Regular.otf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* comma (U+002C): X=132.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=134.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotesinglbase (U+201A): X=129.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=267.0,Y=-2.0 (should be at baseline 0?)\n\n\t* quotedblbase (U+201E): X=129.0,Y=-2.0 (should be at baseline 0?)"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_alignment_miss",
+     "file": "HueCitadelDisplay-SemiBold.otf",
+     "messages": [
+      "The following glyphs have on-curve points which have potentially incorrect y coordinates:\n\n\t* U (U+0075): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* U (U+0075): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* Uhorn (U+01B0): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* comma (U+002C): X=159.0,Y=-2.0 (should be at baseline 0?)\n\n\t* semicolon (U+003B): X=161.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00DA (U+00FA): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=124.0,Y=-2.0 (should be at baseline 0?)\n\n\t* uni00D9 (U+00F9): X=326.0,Y=-2.0 (should be at baseline 0?)\n\n\t* 33 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-Bold.otf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* section (U+00A7): L<<372.0,20.0>--<372.0,350.0>> -> L<<372.0,350.0>--<372.0,471.0>>"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-Light.otf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* AE (U+00E6): L<<168.0,654.0>--<31.0,46.0>> -> L<<31.0,46.0>--<17.0,0.0>>\n\n\t* R (U+0072): L<<389.0,0.0>--<373.0,46.0>> -> L<<373.0,46.0>--<309.0,232.0>>\n\n\t* V (U+0076): L<<19.0,700.0>--<32.0,654.0>> -> L<<32.0,654.0>--<140.0,46.0>>\n\n\t* V (U+0076): L<<252.0,46.0>--<360.0,654.0>> -> L<<360.0,654.0>--<373.0,700.0>>\n\n\t* X (U+0078): L<<153.0,350.0>--<34.0,46.0>> -> L<<34.0,46.0>--<18.0,0.0>>\n\n\t* X (U+0078): L<<18.0,700.0>--<34.0,654.0>> -> L<<34.0,654.0>--<153.0,350.0>>\n\n\t* X (U+0078): L<<237.0,350.0>--<356.0,654.0>> -> L<<356.0,654.0>--<372.0,700.0>>\n\n\t* X (U+0078): L<<372.0,0.0>--<356.0,46.0>> -> L<<356.0,46.0>--<237.0,350.0>>\n\n\t* Y (U+0079): L<<16.0,700.0>--<32.0,654.0>> -> L<<32.0,654.0>--<160.0,271.0>>\n\n\t* Y (U+0079): L<<233.0,271.0>--<361.0,654.0>> -> L<<361.0,654.0>--<377.0,700.0>>\n\n\t* 31 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-Medium.otf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* K (U+006B): L<<260.0,350.0>--<388.0,654.0>> -> L<<388.0,654.0>--<408.0,700.0>>\n\n\t* K (U+006B): L<<408.0,0.0>--<388.0,46.0>> -> L<<388.0,46.0>--<260.0,350.0>>\n\n\t* X (U+0078): L<<396.0,0.0>--<376.0,46.0>> -> L<<376.0,46.0>--<277.0,350.0>>\n\n\t* section (U+00A7): L<<340.0,16.0>--<340.0,350.0>> -> L<<340.0,350.0>--<340.0,476.0>>\n\n\t* uni0136 (U+0137): L<<260.0,350.0>--<388.0,654.0>> -> L<<388.0,654.0>--<408.0,700.0>>\n\n\t* uni0136 (U+0137): L<<408.0,0.0>--<388.0,46.0>> -> L<<388.0,46.0>--<260.0,350.0>>"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-Regular.otf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* AE (U+00E6): L<<166.0,654.0>--<33.0,46.0>> -> L<<33.0,46.0>--<18.0,0.0>>\n\n\t* K (U+006B): L<<222.0,350.0>--<374.0,654.0>> -> L<<374.0,654.0>--<392.0,700.0>>\n\n\t* K (U+006B): L<<392.0,0.0>--<374.0,46.0>> -> L<<374.0,46.0>--<222.0,350.0>>\n\n\t* R (U+0072): L<<400.0,0.0>--<381.0,46.0>> -> L<<381.0,46.0>--<318.0,231.0>>\n\n\t* X (U+0078): L<<146.0,350.0>--<37.0,46.0>> -> L<<37.0,46.0>--<19.0,0.0>>\n\n\t* X (U+0078): L<<19.0,700.0>--<37.0,654.0>> -> L<<37.0,654.0>--<146.0,350.0>>\n\n\t* X (U+0078): L<<257.0,350.0>--<366.0,654.0>> -> L<<366.0,654.0>--<384.0,700.0>>\n\n\t* X (U+0078): L<<384.0,0.0>--<366.0,46.0>> -> L<<366.0,46.0>--<257.0,350.0>>\n\n\t* Y (U+0079): L<<17.0,700.0>--<35.0,654.0>> -> L<<35.0,654.0>--<159.0,268.0>>\n\n\t* Y (U+0079): L<<250.0,268.0>--<374.0,654.0>> -> L<<374.0,654.0>--<392.0,700.0>>\n\n\t* 24 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_colinear_vectors",
+     "file": "HueCitadelDisplay-SemiBold.otf",
+     "messages": [
+      "The following glyphs have colinear vectors:\n\n\t* section (U+00A7): L<<356.0,18.0>--<356.0,350.0>> -> L<<356.0,350.0>--<356.0,473.0>>"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_short_segments",
+     "file": "HueCitadelDisplay-Bold.otf",
+     "messages": [
+      "The following glyphs have segments which seem very short:\n\n\t* N (U+006E) contains a short segment L<<196.0,275.0>--<214.0,275.0>>\n\n\t* N (U+006E) contains a short segment L<<292.0,425.0>--<274.0,425.0>>\n\n\t* R (U+0072) contains a short segment L<<343.0,229.0>--<343.0,244.0>>\n\n\t* Ohorn (U+01A1) contains a short segment B<<372.0,682.0>-<372.0,679.0>-<370.0,677.0>-<367.0,677.0>>\n\n\t* Uhorn (U+01B0) contains a short segment L<<379.0,725.0>--<379.0,705.0>>\n\n\t* Uhorn (U+01B0) contains a short segment B<<379.0,705.0>-<379.0,702.0>-<377.0,700.0>-<374.0,700.0>>\n\n\t* uni1EDA (U+1EDB) contains a short segment B<<372.0,682.0>-<372.0,679.0>-<370.0,677.0>-<367.0,677.0>>\n\n\t* uni1EDC (U+1EDD) contains a short segment B<<372.0,682.0>-<372.0,679.0>-<370.0,677.0>-<367.0,677.0>>\n\n\t* uni1EDE (U+1EDF) contains a short segment B<<372.0,682.0>-<372.0,679.0>-<370.0,677.0>-<367.0,677.0>>\n\n\t* uni1EE0 (U+1EE1) contains a short segment B<<372.0,682.0>-<372.0,679.0>-<370.0,677.0>-<367.0,677.0>>\n\n\t* 24 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_short_segments",
+     "file": "HueCitadelDisplay-Light.otf",
+     "messages": [
+      "The following glyphs have segments which seem very short:\n\n\t* M (U+006D) contains a short segment L<<130.0,326.0>--<132.0,326.0>>\n\n\t* M (U+006D) contains a short segment L<<390.0,326.0>--<392.0,326.0>>\n\n\t* M (U+006D) contains a short segment L<<265.0,150.0>--<256.0,150.0>>\n\n\t* N (U+006E) contains a short segment L<<133.0,436.0>--<142.0,436.0>>\n\n\t* N (U+006E) contains a short segment L<<306.0,264.0>--<297.0,264.0>>\n\n\t* V (U+0076) contains a short segment L<<200.0,230.0>--<192.0,230.0>>\n\n\t* X (U+0078) contains a short segment L<<191.0,222.0>--<199.0,222.0>>\n\n\t* X (U+0078) contains a short segment L<<199.0,478.0>--<191.0,478.0>>\n\n\t* Y (U+0079) contains a short segment L<<200.0,445.0>--<192.0,445.0>>\n\n\t* Ohorn (U+01A1) contains a short segment B<<331.0,684.0>-<331.0,681.0>-<329.0,679.0>-<326.0,679.0>>\n\n\t* 65 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_short_segments",
+     "file": "HueCitadelDisplay-Medium.otf",
+     "messages": [
+      "The following glyphs have segments which seem very short:\n\n\t* M (U+006D) contains a short segment L<<155.0,319.0>--<172.0,319.0>>\n\n\t* M (U+006D) contains a short segment L<<390.0,319.0>--<408.0,319.0>>\n\n\t* M (U+006D) contains a short segment L<<292.0,283.0>--<271.0,283.0>>\n\n\t* N (U+006E) contains a short segment L<<165.0,356.0>--<178.0,356.0>>\n\n\t* N (U+006E) contains a short segment L<<299.0,345.0>--<286.0,345.0>>\n\n\t* Ohorn (U+01A1) contains a short segment B<<352.0,683.0>-<352.0,680.0>-<350.0,678.0>-<347.0,678.0>>\n\n\t* Uhorn (U+01B0) contains a short segment L<<358.0,724.0>--<358.0,705.0>>\n\n\t* Uhorn (U+01B0) contains a short segment B<<358.0,705.0>-<358.0,702.0>-<356.0,700.0>-<353.0,700.0>>\n\n\t* W (U+0077) contains a short segment L<<306.0,316.0>--<328.0,316.0>>\n\n\t* W (U+0077) contains a short segment L<<440.0,309.0>--<418.0,309.0>>\n\n\t* 43 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_short_segments",
+     "file": "HueCitadelDisplay-Regular.otf",
+     "messages": [
+      "The following glyphs have segments which seem very short:\n\n\t* M (U+006D) contains a short segment L<<142.0,322.0>--<152.0,322.0>>\n\n\t* M (U+006D) contains a short segment L<<390.0,322.0>--<400.0,322.0>>\n\n\t* M (U+006D) contains a short segment L<<278.0,217.0>--<263.0,217.0>>\n\n\t* N (U+006E) contains a short segment L<<149.0,396.0>--<160.0,396.0>>\n\n\t* N (U+006E) contains a short segment L<<303.0,304.0>--<291.0,304.0>>\n\n\t* V (U+0076) contains a short segment L<<212.0,236.0>--<196.0,236.0>>\n\n\t* X (U+0078) contains a short segment L<<193.0,223.0>--<210.0,223.0>>\n\n\t* X (U+0078) contains a short segment L<<210.0,477.0>--<193.0,477.0>>\n\n\t* Ohorn (U+01A1) contains a short segment B<<341.0,684.0>-<341.0,681.0>-<339.0,679.0>-<336.0,679.0>>\n\n\t* Uhorn (U+01B0) contains a short segment L<<348.0,724.0>--<348.0,705.0>>\n\n\t* 53 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "outline_short_segments",
+     "file": "HueCitadelDisplay-SemiBold.otf",
+     "messages": [
+      "The following glyphs have segments which seem very short:\n\n\t* M (U+006D) contains a short segment L<<167.0,315.0>--<192.0,315.0>>\n\n\t* M (U+006D) contains a short segment L<<390.0,315.0>--<415.0,315.0>>\n\n\t* N (U+006E) contains a short segment L<<180.0,315.0>--<196.0,315.0>>\n\n\t* N (U+006E) contains a short segment L<<296.0,385.0>--<280.0,385.0>>\n\n\t* Ohorn (U+01A1) contains a short segment B<<362.0,683.0>-<362.0,680.0>-<360.0,678.0>-<357.0,678.0>>\n\n\t* Uhorn (U+01B0) contains a short segment L<<369.0,725.0>--<369.0,705.0>>\n\n\t* Uhorn (U+01B0) contains a short segment B<<369.0,705.0>-<369.0,702.0>-<367.0,700.0>-<364.0,700.0>>\n\n\t* eight.tf contains a short segment L<<352.0,363.0>--<364.0,363.0>>\n\n\t* eight.tf contains a short segment L<<78.0,340.0>--<66.0,340.0>>\n\n\t* eight (U+0038) contains a short segment L<<353.0,363.0>--<365.0,363.0>>\n\n\t* 27 more.\n\nUse -F or --full-lists to disable shortening of long lists."
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Bold.otf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Light.otf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Medium.otf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-Regular.otf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    },
+    {
+     "result": "WARN",
+     "check": "googlefonts/vendor_id",
+     "file": "HueCitadelDisplay-SemiBold.otf",
+     "messages": [
+      "OS/2 VendorID value 'NONE' is not yet recognized. If you registered it recently, then it's safe to ignore this warning message. Otherwise, you should set it to your own unique 4 character code, and register it with Microsoft at https://www.microsoft.com/typography/links/vendorlist.aspx\n"
+     ]
+    }
+   ]
+  }
+ }
+}

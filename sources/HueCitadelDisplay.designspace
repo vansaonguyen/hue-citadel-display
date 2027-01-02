@@ -2,15 +2,17 @@
 <designspace format="5.0">
   <axes>
     <axis tag="wght" name="Weight" minimum="300" maximum="700" default="300">
-      <map input="300" output="80"/>
-      <map input="400" output="104"/>
+      <map input="300" output="72"/>
+      <map input="400" output="88"/>
+      <map input="500" output="104"/>
+      <map input="600" output="120"/>
       <map input="700" output="136"/>
     </axis>
   </axes>
   <sources>
     <source filename="HueCitadelDisplay-Light.ufo" name="Light" familyname="Hue Citadel Display" stylename="Light">
       <location>
-        <dimension name="Weight" xvalue="80"/>
+        <dimension name="Weight" xvalue="72"/>
       </location>
     </source>
     <source filename="HueCitadelDisplay-Bold.ufo" name="Bold" familyname="Hue Citadel Display" stylename="Bold">
@@ -22,12 +24,22 @@
   <instances>
     <instance name="Light" familyname="Hue Citadel Display" stylename="Light" filename="instances/HueCitadelDisplay-Light.ufo" postscriptfontname="HueCitadelDisplay-Light" stylemapfamilyname="Hue Citadel Display Light" stylemapstylename="regular">
       <location>
-        <dimension name="Weight" xvalue="80"/>
+        <dimension name="Weight" xvalue="72"/>
       </location>
     </instance>
     <instance name="Regular" familyname="Hue Citadel Display" stylename="Regular" filename="instances/HueCitadelDisplay-Regular.ufo" postscriptfontname="HueCitadelDisplay-Regular" stylemapfamilyname="Hue Citadel Display" stylemapstylename="regular">
       <location>
+        <dimension name="Weight" xvalue="88"/>
+      </location>
+    </instance>
+    <instance name="Medium" familyname="Hue Citadel Display" stylename="Medium" filename="instances/HueCitadelDisplay-Medium.ufo" postscriptfontname="HueCitadelDisplay-Medium" stylemapfamilyname="Hue Citadel Display Medium" stylemapstylename="regular">
+      <location>
         <dimension name="Weight" xvalue="104"/>
+      </location>
+    </instance>
+    <instance name="SemiBold" familyname="Hue Citadel Display" stylename="SemiBold" filename="instances/HueCitadelDisplay-SemiBold.ufo" postscriptfontname="HueCitadelDisplay-SemiBold" stylemapfamilyname="Hue Citadel Display SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="120"/>
       </location>
     </instance>
     <instance name="Bold" familyname="Hue Citadel Display" stylename="Bold" filename="instances/HueCitadelDisplay-Bold.ufo" postscriptfontname="HueCitadelDisplay-Bold" stylemapfamilyname="Hue Citadel Display" stylemapstylename="bold">

@@ -4,13 +4,13 @@
   <anchor x="0" y="735" name="_top"/>
   <outline>
     <contour>
-      <point x="-28" y="735" type="line"/>
-      <point x="28" y="735" type="line"/>
-      <point x="118" y="833" type="line"/>
-      <point x="54" y="833" type="line"/>
-      <point x="0" y="781" type="line"/>
-      <point x="-54" y="833" type="line"/>
-      <point x="-118" y="833" type="line"/>
+      <point x="-27" y="735" type="line"/>
+      <point x="27" y="735" type="line"/>
+      <point x="115" y="832" type="line"/>
+      <point x="54" y="832" type="line"/>
+      <point x="0" y="780" type="line"/>
+      <point x="-54" y="832" type="line"/>
+      <point x="-115" y="832" type="line"/>
     </contour>
   </outline>
 </glyph>

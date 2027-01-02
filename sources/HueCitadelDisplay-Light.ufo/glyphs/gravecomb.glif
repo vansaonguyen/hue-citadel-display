@@ -4,9 +4,9 @@
   <anchor x="0" y="735" name="_top"/>
   <outline>
     <contour>
-      <point x="6" y="735" type="line"/>
-      <point x="62" y="735" type="line"/>
-      <point x="10" y="835" type="line"/>
+      <point x="7" y="735" type="line"/>
+      <point x="61" y="735" type="line"/>
+      <point x="6" y="835" type="line"/>
       <point x="-66" y="835" type="line"/>
     </contour>
   </outline>

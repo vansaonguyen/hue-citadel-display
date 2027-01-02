@@ -8,7 +8,8 @@ import family as F, tabular as TB
 import ufoLib2
 from ufoLib2.objects import Anchor,Component
 from fontTools.designspaceLib import DesignSpaceDocument
-VERSION=(1,21); NAME='Hue Citadel Display'; STYLES=(('Light',300,80),('Regular',400,104),('Bold',700,136))      # style, weight, wall of I in units
+VERSION=(1,22); NAME='Hue Citadel Display'; STYLES=(('Light',300,72),('Regular',400,88),('Medium',500,104),('SemiBold',600,120),('Bold',700,136))      # style, weight, wall of I in units: even steps of 16 (Sao, 2027-01-02)
+DRAWN_LIGHT=80      # the Light is drawn with this wall; lighter() takes it on to 72 along the line from Bold to Light
 # The last glyph must not be as wide as the one before it: compilers shorten the table of widths then, which OpenType does not allow for CFF fonts.
 TAB=[n for n in F.ORDER if n.endswith('.tf')]+['uni2007']; ORDER=[n for n in F.ORDER if n not in TAB]; i=ORDER.index('nine')+1; ORDER=ORDER[:i]+TAB+ORDER[i:]
 CODES=defaultdict(list)
@@ -88,13 +89,28 @@ def master(i,style,wt):
     f.features.text='\n'.join(l for l in F.KERN0.split('\n') if l.startswith('languagesystem'))+'\n'+F.features()+TB.fea(F.TF)
     f.lib['public.glyphOrder']=list(ORDER); f.lib['public.openTypeCategories']={n:'mark' if n.endswith('comb') else 'base' for n in ORDER if n.endswith('comb') or (len(n)==1 and n.isalpha())}
     f.save(os.path.join(OUT,f'HueCitadelDisplay-{style}.ufo'),overwrite=True); return comps
+def lighter():
+    "The drawn Light, made thinner: every point, width and kerning value moves on by the same share of its way from Bold to Light."
+    light,bold=(ufoLib2.Font.open(os.path.join(OUT,f'HueCitadelDisplay-{s}.ufo'),lazy=False) for s in('Light','Bold'))
+    k=(STYLES[0][2]-DRAWN_LIGHT)/(STYLES[-1][2]-DRAWN_LIGHT); on=lambda a,b:round(a+(b-a)*k)
+    for g in light:
+        h=bold[g.name]; g.width=on(g.width,h.width)
+        for c,d in zip(g.contours,h.contours,strict=True):
+            for p,q in zip(c.points,d.points,strict=True): p.x,p.y=on(p.x,q.x),on(p.y,q.y)
+        for c,d in zip(g.components,h.components,strict=True):
+            a,b=c.transformation,d.transformation; c.transformation=(*a[:4],on(a[4],b[4]),on(a[5],b[5]))
+        for a,b in zip(g.anchors,h.anchors,strict=True):
+            assert a.name==b.name; a.x,a.y=on(a.x,b.x),on(a.y,b.y)
+    for p in light.kerning: light.kerning[p]=on(light.kerning[p],bold.kerning[p])
+    light.save(overwrite=True)
 if __name__=='__main__':
     os.makedirs(OUT,exist_ok=True)
     c=[master(i,s,w) for i,(s,w) in enumerate((('Light',300),('Bold',700)))]
+    lighter()
     doc=DesignSpaceDocument(); doc.addAxisDescriptor(tag='wght',name='Weight',minimum=300,default=300,maximum=700,map=[(w,x) for _,w,x in STYLES])
-    for s,x in(('Light',80),('Bold',136)): doc.addSourceDescriptor(path=os.path.join(OUT,f'HueCitadelDisplay-{s}.ufo'),name=s,location={'Weight':x},familyName=NAME,styleName=s)
+    for s,x in(('Light',STYLES[0][2]),('Bold',STYLES[-1][2])): doc.addSourceDescriptor(path=os.path.join(OUT,f'HueCitadelDisplay-{s}.ufo'),name=s,location={'Weight':x},familyName=NAME,styleName=s)
     for s,w,x in STYLES:
-        m=dict(styleMapFamilyName=NAME+' Light',styleMapStyleName='regular') if s=='Light' else dict(styleMapFamilyName=NAME,styleMapStyleName=s.lower())
+        m=dict(styleMapFamilyName=NAME+' '+s,styleMapStyleName='regular') if s not in('Regular','Bold') else dict(styleMapFamilyName=NAME,styleMapStyleName=s.lower())
         doc.addInstanceDescriptor(filename=f'instances/HueCitadelDisplay-{s}.ufo',name=s,familyName=NAME,styleName=s,postScriptFontName='HueCitadelDisplay-'+s,location={'Weight':x},**m)
     doc.write(os.path.join(OUT,'HueCitadelDisplay.designspace'))
     print(len(ORDER),'glyphs,',c[0],'of them made of components;',PAIRS,'kerning pairs in',len(KERN),'rules')

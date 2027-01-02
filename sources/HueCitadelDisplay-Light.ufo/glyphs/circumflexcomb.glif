@@ -4,26 +4,26 @@
   <anchor x="0" y="735" name="_top"/>
   <outline>
     <contour>
-      <point x="-118" y="735" type="line"/>
-      <point x="-56" y="735" type="line"/>
-      <point x="-54" y="737" type="line"/>
-      <point x="-48" y="745"/>
-      <point x="-41" y="756"/>
-      <point x="-33" y="766" type="curve"/>
-      <point x="33" y="766" type="line"/>
-      <point x="41" y="756"/>
-      <point x="48" y="745"/>
-      <point x="54" y="737" type="curve"/>
-      <point x="56" y="735" type="line"/>
-      <point x="118" y="735" type="line"/>
-      <point x="118" y="753" type="line"/>
-      <point x="61" y="831" type="line"/>
-      <point x="49" y="831" type="line"/>
-      <point x="30" y="817" type="line"/>
-      <point x="-30" y="817" type="line"/>
-      <point x="-49" y="831" type="line"/>
-      <point x="-61" y="831" type="line"/>
-      <point x="-118" y="753" type="line"/>
+      <point x="-116" y="735" type="line"/>
+      <point x="-57" y="735" type="line"/>
+      <point x="-54" y="735" type="line"/>
+      <point x="-47" y="744"/>
+      <point x="-40" y="756"/>
+      <point x="-31" y="767" type="curve"/>
+      <point x="31" y="767" type="line"/>
+      <point x="40" y="756"/>
+      <point x="47" y="744"/>
+      <point x="54" y="735" type="curve"/>
+      <point x="57" y="735" type="line"/>
+      <point x="116" y="735" type="line"/>
+      <point x="116" y="753" type="line"/>
+      <point x="60" y="830" type="line"/>
+      <point x="48" y="830" type="line"/>
+      <point x="30" y="816" type="line"/>
+      <point x="-30" y="816" type="line"/>
+      <point x="-48" y="830" type="line"/>
+      <point x="-60" y="830" type="line"/>
+      <point x="-116" y="753" type="line"/>
     </contour>
   </outline>
 </glyph>

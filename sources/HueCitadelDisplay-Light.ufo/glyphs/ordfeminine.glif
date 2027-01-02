@@ -1,29 +1,29 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ordfeminine" format="2">
-  <advance width="266"/>
+  <advance width="260"/>
   <unicode hex="00AA"/>
   <outline>
     <contour>
       <point x="26" y="400" type="line"/>
-      <point x="80" y="400" type="line"/>
-      <point x="89" y="448" type="line"/>
-      <point x="177" y="448" type="line"/>
-      <point x="186" y="400" type="line"/>
-      <point x="240" y="400" type="line"/>
-      <point x="175" y="700" type="line"/>
-      <point x="91" y="700" type="line"/>
+      <point x="77" y="400" type="line"/>
+      <point x="86" y="448" type="line"/>
+      <point x="173" y="448" type="line"/>
+      <point x="182" y="400" type="line"/>
+      <point x="233" y="400" type="line"/>
+      <point x="170" y="700" type="line"/>
+      <point x="90" y="700" type="line"/>
     </contour>
     <contour>
-      <point x="98" y="494" type="line"/>
-      <point x="124" y="626" type="line"/>
-      <point x="142" y="626" type="line"/>
-      <point x="168" y="494" type="line"/>
+      <point x="95" y="493" type="line"/>
+      <point x="121" y="628" type="line"/>
+      <point x="139" y="628" type="line"/>
+      <point x="164" y="493" type="line"/>
     </contour>
     <contour>
-      <point x="26" y="308" type="line"/>
-      <point x="240" y="308" type="line"/>
-      <point x="240" y="354" type="line"/>
-      <point x="26" y="354" type="line"/>
+      <point x="26" y="309" type="line"/>
+      <point x="233" y="309" type="line"/>
+      <point x="233" y="353" type="line"/>
+      <point x="26" y="353" type="line"/>
     </contour>
   </outline>
 </glyph>

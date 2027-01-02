@@ -565,11 +565,11 @@
       <key>braceright</key>
       <integer>22</integer>
       <key>bracketright</key>
-      <integer>16</integer>
+      <integer>17</integer>
       <key>exclam</key>
       <integer>1</integer>
       <key>parenright</key>
-      <integer>16</integer>
+      <integer>17</integer>
     </dict>
     <key>public.kern1.K</key>
     <dict>
@@ -1018,20 +1018,20 @@
     <key>uni00CE</key>
     <dict>
       <key>bracketright</key>
-      <integer>22</integer>
+      <integer>24</integer>
       <key>exclam</key>
-      <integer>7</integer>
-      <key>parenright</key>
-      <integer>22</integer>
-      <key>question</key>
       <integer>8</integer>
+      <key>parenright</key>
+      <integer>24</integer>
+      <key>question</key>
+      <integer>9</integer>
     </dict>
     <key>uni00CF</key>
     <dict>
       <key>bracketright</key>
       <integer>13</integer>
       <key>exclam</key>
-      <integer>0</integer>
+      <integer>-1</integer>
       <key>parenright</key>
       <integer>13</integer>
     </dict>
@@ -1082,13 +1082,13 @@
     <key>uni1EA4</key>
     <dict>
       <key>bracketright</key>
-      <integer>36</integer>
+      <integer>37</integer>
       <key>exclam</key>
       <integer>21</integer>
       <key>parenright</key>
-      <integer>36</integer>
+      <integer>37</integer>
       <key>question</key>
-      <integer>22</integer>
+      <integer>23</integer>
       <key>quotedbl</key>
       <integer>44</integer>
       <key>quotedblright</key>
@@ -1112,13 +1112,13 @@
     <key>uni1EA8</key>
     <dict>
       <key>bracketright</key>
-      <integer>18</integer>
+      <integer>15</integer>
       <key>exclam</key>
-      <integer>4</integer>
+      <integer>0</integer>
       <key>parenright</key>
-      <integer>18</integer>
+      <integer>15</integer>
       <key>question</key>
-      <integer>4</integer>
+      <integer>1</integer>
       <key>quotedbl</key>
       <integer>44</integer>
       <key>quotedblright</key>
@@ -1131,13 +1131,13 @@
     <key>uni1EBE</key>
     <dict>
       <key>bracketright</key>
-      <integer>62</integer>
+      <integer>61</integer>
       <key>exclam</key>
-      <integer>50</integer>
+      <integer>49</integer>
       <key>parenright</key>
-      <integer>62</integer>
+      <integer>61</integer>
       <key>question</key>
-      <integer>48</integer>
+      <integer>47</integer>
       <key>quotedbl</key>
       <integer>78</integer>
       <key>quotedblright</key>
@@ -1150,11 +1150,11 @@
     <key>uni1EC0</key>
     <dict>
       <key>bracketright</key>
-      <integer>0</integer>
+      <integer>-1</integer>
       <key>exclam</key>
       <integer>50</integer>
       <key>parenright</key>
-      <integer>0</integer>
+      <integer>-1</integer>
       <key>quotedbl</key>
       <integer>78</integer>
       <key>quotedblright</key>
@@ -1167,13 +1167,13 @@
     <key>uni1EC2</key>
     <dict>
       <key>bracketright</key>
-      <integer>45</integer>
+      <integer>41</integer>
       <key>exclam</key>
-      <integer>50</integer>
+      <integer>47</integer>
       <key>parenright</key>
-      <integer>45</integer>
+      <integer>41</integer>
       <key>question</key>
-      <integer>31</integer>
+      <integer>27</integer>
       <key>quotedbl</key>
       <integer>78</integer>
       <key>quotedblright</key>
@@ -1186,13 +1186,13 @@
     <key>uni1ED0</key>
     <dict>
       <key>bracketright</key>
-      <integer>28</integer>
+      <integer>27</integer>
       <key>exclam</key>
-      <integer>13</integer>
+      <integer>11</integer>
       <key>parenright</key>
-      <integer>28</integer>
+      <integer>27</integer>
       <key>question</key>
-      <integer>14</integer>
+      <integer>13</integer>
       <key>quotedbl</key>
       <integer>44</integer>
       <key>quotedblright</key>
@@ -1216,13 +1216,13 @@
     <key>uni1ED4</key>
     <dict>
       <key>bracketright</key>
-      <integer>10</integer>
+      <integer>5</integer>
       <key>exclam</key>
-      <integer>0</integer>
+      <integer>-5</integer>
       <key>parenright</key>
-      <integer>10</integer>
+      <integer>5</integer>
       <key>question</key>
-      <integer>0</integer>
+      <integer>-4</integer>
       <key>quotedbl</key>
       <integer>44</integer>
       <key>quotedblright</key>

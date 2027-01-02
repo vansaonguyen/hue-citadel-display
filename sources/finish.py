@@ -1,5 +1,5 @@
 """Last step of build.sh: the settings fontmake does not write, and the web files.
- - variable fonts: a STAT table that names Light, Regular and Bold
+ - variable fonts: a STAT table that names the five weights
  - all fonts: the script they are made for
  - TrueType fonts: gasp and prep for fonts without hints, as Google Fonts asks (smooth drawing at every size)
  - WOFF2 files for the web, and the folders of the release: ttf, otf, webfonts, variable"""
@@ -13,6 +13,8 @@ out = Path(sys.argv[1])
 STAT = [dict(tag="wght", name="Weight", values=[
     dict(value=300, name="Light"),
     dict(value=400, name="Regular", flags=2, linkedValue=700),
+    dict(value=500, name="Medium"),
+    dict(value=600, name="SemiBold"),
     dict(value=700, name="Bold"),
 ])]
 

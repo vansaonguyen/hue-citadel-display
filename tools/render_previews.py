@@ -7,11 +7,13 @@ import unicodedata
 import json
 
 from PIL import Image, ImageDraw, ImageFont
+from fontTools.pens.basePen import BasePen
 from fontTools.ttLib import TTFont
 
 root = Path(__file__).resolve().parents[1]
 BG, FG, ACCENT, LINE = "#121418", "#f0e5cb", "#e8ad30", "#343940"
 WIDTH, PAD = 1760, 88
+WEIGHTS = ("Light", "Regular", "Medium", "SemiBold", "Bold")
 VERSION = json.loads((root / "fonts/release.json").read_text())["version"]
 
 
@@ -31,11 +33,53 @@ headline = "HUẾ THƯƠNG"
 headline_font = fit(headline, 400, WIDTH - 2 * PAD)
 draw.text(((WIDTH - headline_font.getlength(headline)) / 2, 112), headline, font=headline_font, fill=FG, anchor="lt")
 draw.line((PAD, 535, WIDTH - PAD, 535), fill=LINE, width=2)
-for x, weight in zip((PAD, 730, 1380), ("Light", "Regular", "Bold")):
+COLUMN = (WIDTH - 2 * PAD - 284) / 4      # five columns, the last one ends at the margin
+for i, weight in enumerate(WEIGHTS):
+    x = PAD + i * COLUMN
     draw.text((x, 594), weight.upper(), font=font(30), fill=ACCENT, anchor="lt")
-    draw.text((x, 650), "NGỌ MÔN", font=fit("NGỌ MÔN", 94, WIDTH - PAD - x, weight), fill=FG, anchor="lt")
+    draw.text((x, 650), "NGỌ MÔN", font=font(88, weight), fill=FG, anchor="lt")
 draw.text((PAD, 790), f"VERSION {VERSION}", font=font(22, "Light"), fill=ACCENT, anchor="lt")
 hero.save(root / "images/hue-citadel-display.png", optimize=True)
+
+# The five weights as nested outlines, each letter centred: Light in cream, Bold in gold, the others between them in grey
+SCALE, LETTERS, UNIT = 4, "HMRỮ", 0.62
+nest = Image.new("RGB", (WIDTH * SCALE, 830 * SCALE), BG)
+draw = ImageDraw.Draw(nest)
+
+
+class Flat(BasePen):
+    """Contours as points close enough for drawing."""
+    def __init__(self, glyphs):
+        super().__init__(glyphs)
+        self.contours = []
+
+    def _moveTo(self, p): self.contours.append([p])
+    def _lineTo(self, p): self.contours[-1].append(p)
+
+    def _curveToOne(self, a, b, c):
+        p = self.contours[-1][-1]
+        for k in range(1, 25):
+            t = k / 24
+            u = 1 - t
+            self.contours[-1].append(tuple(u**3 * p[j] + 3 * u * u * t * a[j] + 3 * u * t * t * b[j] + t**3 * c[j] for j in (0, 1)))
+
+
+for weight, color in sorted(zip(WEIGHTS, (FG, "#77736a", "#77736a", "#77736a", ACCENT)), key=lambda x: x[1] in (FG, ACCENT)):
+    face = TTFont(root / f"fonts/otf/HueCitadelDisplay-{weight}.otf")
+    glyphs = face.getGlyphSet()
+    for i, letter in enumerate(LETTERS):
+        name = face.getBestCmap()[ord(letter)]
+        pen = Flat(glyphs)
+        glyphs[name].draw(pen)
+        x = PAD + (i + 0.5) * (WIDTH - 2 * PAD) / len(LETTERS) - glyphs[name].width / 2 * UNIT
+        for c in pen.contours:
+            points = [((x + px * UNIT) * SCALE, (660 - py * UNIT) * SCALE) for px, py in c]
+            draw.line(points + points[:2], fill=color, width=2 * SCALE, joint="curve")
+nest = nest.resize((WIDTH, 830), Image.LANCZOS)
+draw = ImageDraw.Draw(nest)
+draw.text((PAD, 760), "LIGHT", font=font(30), fill=FG, anchor="lt")
+draw.text((WIDTH - PAD, 760), "BOLD", font=font(30), fill=ACCENT, anchor="rt")
+nest.save(root / "images/weights.png", optimize=True)
 
 bold = TTFont(root / "fonts/otf/HueCitadelDisplay-Bold.otf")
 cmap = bold.getBestCmap()

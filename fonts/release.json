@@ -1,10 +1,12 @@
 {
-  "version": "1.021",
+  "version": "1.022",
   "glyphs": 289,
   "encoded_characters": 434,
   "weights": {
     "Light": 300,
     "Regular": 400,
+    "Medium": 500,
+    "SemiBold": 600,
     "Bold": 700
   },
   "variable_axis": {
@@ -16,49 +18,73 @@
   "files": [
     {
       "path": "fonts/otf/HueCitadelDisplay-Light.otf",
-      "sha256": "96f89904fa99bf772e9d4b10aaf1afa0149191158bf7e0c90d38e83d1833dc39"
+      "sha256": "dcae4fd3750b26fd57c21c517c69994849d473eb3760e0d17bd1608c6724defa"
     },
     {
       "path": "fonts/otf/HueCitadelDisplay-Regular.otf",
-      "sha256": "71e8266e6e2047d5edfb972e6b5c0633edc83dad5213589b476ff263350d77c7"
+      "sha256": "ecc74c4d4c2cb3711ff80f1d735639162ea41f02e9bf17c5b856c2d22df8bf36"
+    },
+    {
+      "path": "fonts/otf/HueCitadelDisplay-Medium.otf",
+      "sha256": "8882841fae9ff4834b9b3faff8023c4362818a5b40680a898132cf15d2c67971"
+    },
+    {
+      "path": "fonts/otf/HueCitadelDisplay-SemiBold.otf",
+      "sha256": "6e5aadda4458bf932030d7f6a375a80bef2c56661bbfecd9733c70f098d3ccd6"
     },
     {
       "path": "fonts/otf/HueCitadelDisplay-Bold.otf",
-      "sha256": "039445a476d038c80d8c83df0003eaeda603fcd032d48466f3ed2698d5e0d914"
+      "sha256": "28ce70b784209b1e9d8bf2b5e9279221b59b24affc58fd3a3aabcfe93964a2b8"
     },
     {
       "path": "fonts/webfonts/HueCitadelDisplay-Light.woff2",
-      "sha256": "b31c71e6600092b7f4698de77076f071909115743d4f94ac018f6451951479cb"
+      "sha256": "044c8f2a123b7aa11c8d9b3dbaf55e0c4903e8b52c3545b42f36bf9e09b151bd"
     },
     {
       "path": "fonts/webfonts/HueCitadelDisplay-Regular.woff2",
-      "sha256": "ec0dd93e50c171314da04742061954596f119559b7d6117be1ca60977c8d0c8f"
+      "sha256": "41a01628bfe4dbf900b6e71112212c5735af960502f76738ffb773047c42c59a"
+    },
+    {
+      "path": "fonts/webfonts/HueCitadelDisplay-Medium.woff2",
+      "sha256": "af92f9faafe004132e0b5a22cbc4e5d76a5907cb22c5aeb3adc3b20fab85317b"
+    },
+    {
+      "path": "fonts/webfonts/HueCitadelDisplay-SemiBold.woff2",
+      "sha256": "b60fd8e490e5df63def5f58f3fe184bc50a43c885efa59a1e5a3ef2aeabca4ac"
     },
     {
       "path": "fonts/webfonts/HueCitadelDisplay-Bold.woff2",
-      "sha256": "5a9238df79b20219dddb522a28cdba85ac79bf3e7c27a4418f5d405d9fec2d0d"
+      "sha256": "738a4972c11dd3b6275bfee323a14f4c26fd3b3141f66946c73e51773651fc6a"
     },
     {
       "path": "fonts/variable/HueCitadelDisplay[wght].woff2",
-      "sha256": "6af315c29352c105c1443ce759e29e172fb17181ff8087e36e37e5c4d4e398b6"
+      "sha256": "0117b75ec995aa57f4a3a55fce6be00aac763be679842cd07a3947d51a0c3601"
     }
   ],
   "truetype_files": [
     {
       "path": "fonts/ttf/HueCitadelDisplay-Light.ttf",
-      "sha256": "20cbb28cbb4385f425acf1888fe3d6e58549bbbde11e2ffc3f9b7ddbb1379ed1"
+      "sha256": "695c3089669101e2a5df5eeebf7160e6713ffa0856ad3ee02e4f8cc6296db8d3"
     },
     {
       "path": "fonts/ttf/HueCitadelDisplay-Regular.ttf",
-      "sha256": "175e951d71804fc252c18d06d7f5c4f89a5771fb67f0df73e73040367a067467"
+      "sha256": "65a087c41f83565e0f7339bd6dbc8e153bb772ba2c9621b674ac9a6e7765c52e"
+    },
+    {
+      "path": "fonts/ttf/HueCitadelDisplay-Medium.ttf",
+      "sha256": "2c0f693ad992d82fe870c072994a4f0479d6d75a72fb2724e43e99d58ef931c2"
+    },
+    {
+      "path": "fonts/ttf/HueCitadelDisplay-SemiBold.ttf",
+      "sha256": "a37a5c53fbdcdef56bcd8d5277f3637382c1b81ea83da0f2e7f291bb47ca81de"
     },
     {
       "path": "fonts/ttf/HueCitadelDisplay-Bold.ttf",
-      "sha256": "a466a48383b903ecc340ab59081e2490f97d192579da16866859f5f1697bc85c"
+      "sha256": "ffb9510e92a6733045d8f117071a4962b56a1b84682ae3d120e5306eeca5680f"
     },
     {
       "path": "fonts/variable/HueCitadelDisplay[wght].ttf",
-      "sha256": "d8aa1a63c0eedca4349423994d66e6ea2872fc185e0c2890f451dcdaa6f43549"
+      "sha256": "ce7a1e798934ee083fd468cdc40aecb276dd4cea4c26b527576250019967c23e"
     }
   ]
 }

@@ -19,7 +19,7 @@ manifest = {"version": json.loads((root / "fonts/release.json").read_text())["ve
 with zipfile.ZipFile(args.output, "w", zipfile.ZIP_DEFLATED) as archive:
     archive.writestr("README.txt", f"Hue Citadel Display {manifest['version']} outlines\n\nEvery glyph of the released OTF files as an SVG, without kerning or OpenType\nfeatures. To change the typeface, use the font sources in the repository:\nhttps://github.com/vansaonguyen/hue-citadel-display/tree/main/sources\n\nEach SVG uses font units, with the Y axis flipped for SVG display.\nmanifest.json records the advance width and Unicode mappings of each glyph.\nBlank glyphs intentionally have no path. Licensed under OFL.txt.\n")
     archive.writestr("OFL.txt", (root / "OFL.txt").read_bytes())
-    for weight in ("Light", "Regular", "Bold"):
+    for weight in ("Light", "Regular", "Medium", "SemiBold", "Bold"):
         font = TTFont(root / f"fonts/otf/HueCitadelDisplay-{weight}.otf")
         glyphs = font.getGlyphSet()
         mappings = {}

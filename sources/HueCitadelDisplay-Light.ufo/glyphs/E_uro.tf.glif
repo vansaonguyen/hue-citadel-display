@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Euro.tf" format="2">
-  <advance width="406"/>
+  <advance width="401"/>
   <outline>
-    <component base="Euro" xOffset="2"/>
+    <component base="Euro" xOffset="3"/>
   </outline>
 </glyph>

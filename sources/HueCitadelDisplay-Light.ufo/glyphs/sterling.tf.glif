@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="sterling.tf" format="2">
-  <advance width="406"/>
+  <advance width="401"/>
   <outline>
-    <component base="sterling" xOffset="11"/>
+    <component base="sterling" xOffset="13"/>
   </outline>
 </glyph>

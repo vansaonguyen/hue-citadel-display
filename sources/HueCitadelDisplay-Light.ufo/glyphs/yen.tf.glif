@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="yen.tf" format="2">
-  <advance width="406"/>
+  <advance width="401"/>
   <outline>
-    <component base="yen" xOffset="1"/>
+    <component base="yen" xOffset="2"/>
   </outline>
 </glyph>

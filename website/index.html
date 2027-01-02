@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Huế Citadel Display</title>
-<meta name="description" content="Huế Citadel Display: Vietnamese display capitals in Light, Regular and Bold, drawn from the Imperial City of Huế.">
+<meta name="description" content="Huế Citadel Display: Vietnamese display capitals in five weights from Light to Bold, drawn from the Imperial City of Huế.">
 <meta name="theme-color" content="#121418">
 <link rel="preload" href="HueCitadelDisplay[wght].woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,7 +60,7 @@
 <div class="ctl weight">
 <label class="label" for="wght"><svg class="ri" aria-hidden="true"><use href="#ri-bold"/></svg>Weight <b id="wght-v">Bold 700</b></label>
 <div class="wrow">
-<div class="seg wseg" role="group" aria-label="Named weights"><button type="button" data-w="300" aria-pressed="false">Light</button><button type="button" data-w="400" aria-pressed="false">Regular</button><button type="button" data-w="700" aria-pressed="true">Bold</button></div>
+<div class="seg wseg" role="group" aria-label="Named weights"><button type="button" data-w="300" aria-pressed="false">Light</button><button type="button" data-w="400" aria-pressed="false">Regular</button><button type="button" data-w="500" aria-pressed="false">Medium</button><button type="button" data-w="600" aria-pressed="false">SemiBold</button><button type="button" data-w="700" aria-pressed="true">Bold</button></div>
 <input id="wght" type="range" min="300" max="700" step="5" value="700">
 </div>
 </div>
@@ -90,7 +90,7 @@
 <section id="overview" class="hero">
 <div class="inner">
 <p class="name spec">Huế Citadel</p>
-<p class="lede">A display typeface drawn for <b>Huế</b> and its festivals. Stems flare like the column bases of the Đại Nội halls, round letters turn on a lacquer-panel corner, and the circumflex is a roof with upturned eaves. <b>Capitals only</b>, in three weights, for Vietnamese and English.</p>
+<p class="lede">A display typeface drawn for <b>Huế</b> and its festivals. Stems flare like the column bases of the Đại Nội halls, round letters turn on a lacquer-panel corner, and the circumflex is a roof with upturned eaves. <b>Capitals only</b>, in five weights, for Vietnamese and English.</p>
 </div>
 </section>
 <section id="weights">
@@ -98,8 +98,11 @@
 <div class="wts">
 <button class="wt" type="button" data-w="300" aria-pressed="false"><span><b>Light</b><small>300</small></span><span class="t" style="font-weight:300">Kinh thành Huế</span></button>
 <button class="wt" type="button" data-w="400" aria-pressed="false"><span><b>Regular</b><small>400</small></span><span class="t" style="font-weight:400">Kinh thành Huế</span></button>
+<button class="wt" type="button" data-w="500" aria-pressed="false"><span><b>Medium</b><small>500</small></span><span class="t" style="font-weight:500">Kinh thành Huế</span></button>
+<button class="wt" type="button" data-w="600" aria-pressed="false"><span><b>SemiBold</b><small>600</small></span><span class="t" style="font-weight:600">Kinh thành Huế</span></button>
 <button class="wt" type="button" data-w="700" aria-pressed="true"><span><b>Bold</b><small>700</small></span><span class="t" style="font-weight:700">Kinh thành Huế</span></button>
 </div>
+<div class="nest" id="nest"><div class="nest-l"></div><p></p></div>
 </section>
 <section id="display">
 <div class="shead"><span><svg class="ri" aria-hidden="true"><use href="sprite.svg#ri-edit-line"/></svg>Display</span><span>Edit the text</span></div>
@@ -225,7 +228,7 @@
 <div class="glyphbox" id="glyphbox"></div>
 </div>
 <div>
-<div class="seg wseg wseg-sm" role="group" aria-label="Weight of the character set"><button type="button" data-w="300" aria-pressed="false">Light</button><button type="button" data-w="400" aria-pressed="false">Regular</button><button type="button" data-w="700" aria-pressed="true">Bold</button></div>
+<div class="seg wseg wseg-sm" role="group" aria-label="Weight of the character set"><button type="button" data-w="300" aria-pressed="false">Light</button><button type="button" data-w="400" aria-pressed="false">Regular</button><button type="button" data-w="500" aria-pressed="false">Medium</button><button type="button" data-w="600" aria-pressed="false">SemiBold</button><button type="button" data-w="700" aria-pressed="true">Bold</button></div>
 <dl class="meta" id="meta"></dl>
 </div>
 </div>
@@ -310,6 +313,7 @@ move();
 </main>
 </div>
 <script src="app.js"></script>
+<script src="weights.js"></script>
 <script src="posters.js"></script>
 <script src="pairs.js"></script>
 <script src="intro.js"></script>

@@ -35,7 +35,7 @@ with zipfile.ZipFile(root / "fonts/HueCitadelDisplay.zip") as archive:
         if "fvar" in font:
             axis = font["fvar"].axes[0]
             assert (axis.axisTag, axis.minValue, axis.maxValue) == ("wght", 300, 700)
-            assert [i.coordinates["wght"] for i in font["fvar"].instances] == [300, 400, 700]
+            assert [i.coordinates["wght"] for i in font["fvar"].instances] == [300, 400, 500, 600, 700]
     assert archive.read("OFL.txt") == (root / "OFL.txt").read_bytes()
 
 variable = root / "fonts/variable/HueCitadelDisplay[wght].woff2"
