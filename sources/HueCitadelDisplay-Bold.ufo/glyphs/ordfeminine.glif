@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordfeminine" format="2">
+  <advance width="310"/>
+  <unicode hex="00AA"/>
+  <outline>
+    <contour>
+      <point x="24" y="400" type="line"/>
+      <point x="98" y="400" type="line"/>
+      <point x="107" y="450" type="line"/>
+      <point x="203" y="450" type="line"/>
+      <point x="212" y="400" type="line"/>
+      <point x="286" y="400" type="line"/>
+      <point x="211" y="700" type="line"/>
+      <point x="99" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="116" y="504" type="line"/>
+      <point x="146" y="614" type="line"/>
+      <point x="164" y="614" type="line"/>
+      <point x="194" y="504" type="line"/>
+    </contour>
+    <contour>
+      <point x="24" y="298" type="line"/>
+      <point x="286" y="298" type="line"/>
+      <point x="286" y="358" type="line"/>
+      <point x="24" y="358" type="line"/>
+    </contour>
+  </outline>
+</glyph>

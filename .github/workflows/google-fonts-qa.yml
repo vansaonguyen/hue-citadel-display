@@ -17,20 +17,11 @@ jobs:
         shell: bash
         run: |
           mkdir -p reports
-          shopt -s nullglob
-          fonts=(fonts/ttf/*.ttf)
-          if (( ${#fonts[@]} == 0 )); then
-            fonts=(fonts/otf/*.otf 'fonts/variable/HueCitadelDisplay[wght].woff2')
-          fi
-          fontspector --profile googlefonts --json reports/fontspector.json --html reports/fontspector.html "${fonts[@]}"
-      - name: Require TrueType deliverables
-        if: always()
-        shell: bash
-        run: |
-          if ! compgen -G 'fonts/ttf/*.ttf' > /dev/null; then
-            echo 'Google Fonts submission is blocked: no TTF deliverables. See GOOGLE_FONTS.md.'
-            exit 1
-          fi
+          status=0
+          fontspector --profile googlefonts --json reports/variable.json --html reports/variable.html 'fonts/variable/HueCitadelDisplay[wght].ttf' || status=1
+          fontspector --profile googlefonts --json reports/ttf.json --html reports/ttf.html fonts/ttf/*.ttf || status=1
+          fontspector --profile googlefonts --json reports/otf.json --html reports/otf.html fonts/otf/*.otf || status=1
+          exit $status
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -3,6 +3,8 @@
   <advance width="532"/>
   <unicode hex="004D"/>
   <unicode hex="006D"/>
+  <anchor x="266" y="735" name="top"/>
+  <anchor x="266" y="-35" name="bottom"/>
   <outline>
     <contour>
       <point x="45" y="0" type="line"/>
@@ -24,8 +26,8 @@
       <point x="487" y="700" type="line"/>
       <point x="387" y="700" type="line"/>
       <point x="387" y="654" type="line"/>
-      <point x="272" y="168" type="line"/>
-      <point x="260" y="168" type="line"/>
+      <point x="272" y="183" type="line"/>
+      <point x="260" y="183" type="line"/>
       <point x="145" y="654" type="line"/>
       <point x="145" y="700" type="line"/>
       <point x="45" y="700" type="line"/>

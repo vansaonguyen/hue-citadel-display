@@ -1,5 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="hookcomb" format="2">
+  <unicode hex="0309"/>
+  <anchor x="0" y="735" name="_top"/>
   <outline>
     <contour>
       <point x="-55" y="792" type="curve" smooth="yes"/>

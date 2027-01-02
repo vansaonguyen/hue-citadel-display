@@ -22,6 +22,15 @@
       <string>uni1EA8</string>
       <string>uni1EAA</string>
       <string>uni1EAC</string>
+      <string>uni00C4</string>
+      <string>uni00C5</string>
+      <string>uni0100</string>
+      <string>uni0104</string>
+    </array>
+    <key>public.kern1.D</key>
+    <array>
+      <string>D</string>
+      <string>uni010E</string>
     </array>
     <key>public.kern1.E</key>
     <array>
@@ -37,6 +46,36 @@
       <string>uni1EC2</string>
       <string>uni1EC4</string>
       <string>uni1EC6</string>
+      <string>uni00CB</string>
+      <string>uni0112</string>
+      <string>uni0116</string>
+      <string>uni0118</string>
+      <string>uni011A</string>
+    </array>
+    <key>public.kern1.G</key>
+    <array>
+      <string>G</string>
+      <string>uni011E</string>
+      <string>uni0120</string>
+      <string>uni0122</string>
+    </array>
+    <key>public.kern1.I</key>
+    <array>
+      <string>uni0128</string>
+      <string>uni00CE</string>
+      <string>uni00CF</string>
+      <string>uni012A</string>
+    </array>
+    <key>public.kern1.K</key>
+    <array>
+      <string>K</string>
+      <string>uni0136</string>
+    </array>
+    <key>public.kern1.L</key>
+    <array>
+      <string>L</string>
+      <string>uni0139</string>
+      <string>uni013B</string>
     </array>
     <key>public.kern1.O</key>
     <array>
@@ -52,6 +91,9 @@
       <string>uni1ED4</string>
       <string>uni1ED6</string>
       <string>uni1ED8</string>
+      <string>uni00D6</string>
+      <string>uni0150</string>
+      <string>uni014C</string>
     </array>
     <key>public.kern1.Ohorn</key>
     <array>
@@ -62,6 +104,27 @@
       <string>uni1EE0</string>
       <string>uni1EE2</string>
     </array>
+    <key>public.kern1.R</key>
+    <array>
+      <string>R</string>
+      <string>uni0154</string>
+      <string>uni0158</string>
+      <string>uni0156</string>
+    </array>
+    <key>public.kern1.S</key>
+    <array>
+      <string>S</string>
+      <string>uni015A</string>
+      <string>uni015E</string>
+      <string>uni0160</string>
+      <string>uni0218</string>
+    </array>
+    <key>public.kern1.T</key>
+    <array>
+      <string>T</string>
+      <string>uni0164</string>
+      <string>uni021A</string>
+    </array>
     <key>public.kern1.U</key>
     <array>
       <string>U</string>
@@ -70,6 +133,12 @@
       <string>uni1EE6</string>
       <string>uni0168</string>
       <string>uni1EE4</string>
+      <string>uni00DB</string>
+      <string>uni00DC</string>
+      <string>uni016A</string>
+      <string>uni016E</string>
+      <string>uni0170</string>
+      <string>uni0172</string>
     </array>
     <key>public.kern1.Uhorn</key>
     <array>
@@ -80,6 +149,14 @@
       <string>uni1EEE</string>
       <string>uni1EF0</string>
     </array>
+    <key>public.kern1.W</key>
+    <array>
+      <string>W</string>
+      <string>uni0174</string>
+      <string>uni1E80</string>
+      <string>uni1E82</string>
+      <string>uni1E84</string>
+    </array>
     <key>public.kern1.Y</key>
     <array>
       <string>Y</string>
@@ -88,6 +165,15 @@
       <string>uni1EF6</string>
       <string>uni1EF8</string>
       <string>uni1EF4</string>
+      <string>uni0178</string>
+      <string>uni0176</string>
+    </array>
+    <key>public.kern1.Z</key>
+    <array>
+      <string>Z</string>
+      <string>uni0179</string>
+      <string>uni017B</string>
+      <string>uni017D</string>
     </array>
     <key>public.kern2.A</key>
     <array>
@@ -109,6 +195,32 @@
       <string>uni1EA8</string>
       <string>uni1EAA</string>
       <string>uni1EAC</string>
+      <string>uni00C4</string>
+      <string>uni00C5</string>
+      <string>uni0100</string>
+      <string>uni0104</string>
+    </array>
+    <key>public.kern2.C</key>
+    <array>
+      <string>C</string>
+      <string>uni00C7</string>
+      <string>uni0106</string>
+      <string>uni010A</string>
+      <string>uni010C</string>
+    </array>
+    <key>public.kern2.G</key>
+    <array>
+      <string>G</string>
+      <string>uni011E</string>
+      <string>uni0120</string>
+      <string>uni0122</string>
+    </array>
+    <key>public.kern2.I</key>
+    <array>
+      <string>uni0128</string>
+      <string>uni00CE</string>
+      <string>uni00CF</string>
+      <string>uni012A</string>
     </array>
     <key>public.kern2.O</key>
     <array>
@@ -124,6 +236,9 @@
       <string>uni1ED4</string>
       <string>uni1ED6</string>
       <string>uni1ED8</string>
+      <string>uni00D6</string>
+      <string>uni0150</string>
+      <string>uni014C</string>
     </array>
     <key>public.kern2.Ohorn</key>
     <array>
@@ -134,6 +249,20 @@
       <string>uni1EE0</string>
       <string>uni1EE2</string>
     </array>
+    <key>public.kern2.S</key>
+    <array>
+      <string>S</string>
+      <string>uni015A</string>
+      <string>uni015E</string>
+      <string>uni0160</string>
+      <string>uni0218</string>
+    </array>
+    <key>public.kern2.T</key>
+    <array>
+      <string>T</string>
+      <string>uni0164</string>
+      <string>uni021A</string>
+    </array>
     <key>public.kern2.U</key>
     <array>
       <string>U</string>
@@ -142,6 +271,12 @@
       <string>uni1EE6</string>
       <string>uni0168</string>
       <string>uni1EE4</string>
+      <string>uni00DB</string>
+      <string>uni00DC</string>
+      <string>uni016A</string>
+      <string>uni016E</string>
+      <string>uni0170</string>
+      <string>uni0172</string>
     </array>
     <key>public.kern2.Uhorn</key>
     <array>
@@ -152,6 +287,14 @@
       <string>uni1EEE</string>
       <string>uni1EF0</string>
     </array>
+    <key>public.kern2.W</key>
+    <array>
+      <string>W</string>
+      <string>uni0174</string>
+      <string>uni1E80</string>
+      <string>uni1E82</string>
+      <string>uni1E84</string>
+    </array>
     <key>public.kern2.Y</key>
     <array>
       <string>Y</string>
@@ -160,6 +303,15 @@
       <string>uni1EF6</string>
       <string>uni1EF8</string>
       <string>uni1EF4</string>
+      <string>uni0178</string>
+      <string>uni0176</string>
+    </array>
+    <key>public.kern2.Z</key>
+    <array>
+      <string>Z</string>
+      <string>uni0179</string>
+      <string>uni017B</string>
+      <string>uni017D</string>
     </array>
   </dict>
 </plist>

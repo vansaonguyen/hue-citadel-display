@@ -28,14 +28,14 @@
       <point x="155" y="75"/>
       <point x="142" y="88"/>
       <point x="142" y="104" type="curve" smooth="yes"/>
-      <point x="142" y="276" type="line"/>
-      <point x="308" y="276" type="line"/>
-      <point x="308" y="324" type="line"/>
-      <point x="142" y="324" type="line"/>
-      <point x="142" y="376" type="line"/>
-      <point x="308" y="376" type="line"/>
-      <point x="308" y="424" type="line"/>
-      <point x="142" y="424" type="line"/>
+      <point x="142" y="287" type="line"/>
+      <point x="308" y="287" type="line"/>
+      <point x="308" y="335" type="line"/>
+      <point x="142" y="335" type="line"/>
+      <point x="142" y="387" type="line"/>
+      <point x="308" y="387" type="line"/>
+      <point x="308" y="435" type="line"/>
+      <point x="142" y="435" type="line"/>
       <point x="142" y="596" type="line" smooth="yes"/>
       <point x="142" y="612"/>
       <point x="155" y="625"/>
@@ -60,14 +60,14 @@
       <point x="91" y="679"/>
       <point x="62" y="650"/>
       <point x="62" y="615" type="curve" smooth="yes"/>
-      <point x="62" y="424" type="line"/>
-      <point x="22" y="424" type="line"/>
-      <point x="22" y="376" type="line"/>
-      <point x="62" y="376" type="line"/>
-      <point x="62" y="324" type="line"/>
-      <point x="22" y="324" type="line"/>
-      <point x="22" y="276" type="line"/>
-      <point x="62" y="276" type="line"/>
+      <point x="62" y="435" type="line"/>
+      <point x="22" y="435" type="line"/>
+      <point x="22" y="387" type="line"/>
+      <point x="62" y="387" type="line"/>
+      <point x="62" y="335" type="line"/>
+      <point x="22" y="335" type="line"/>
+      <point x="22" y="287" type="line"/>
+      <point x="62" y="287" type="line"/>
     </contour>
   </outline>
 </glyph>

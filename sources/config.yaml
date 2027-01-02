@@ -1,0 +1,9 @@
+# The same sources for Google's own build tool: gftools builder sources/config.yaml
+sources:
+  - HueCitadelDisplay.designspace
+familyName: Hue Citadel Display
+axisOrder:
+  - wght
+buildOTF: false
+buildWebfont: false
+autohintTTF: false

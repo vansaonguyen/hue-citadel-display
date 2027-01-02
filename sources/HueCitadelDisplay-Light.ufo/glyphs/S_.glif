@@ -3,6 +3,8 @@
   <advance width="402"/>
   <unicode hex="0053"/>
   <unicode hex="0073"/>
+  <anchor x="201" y="735" name="top"/>
+  <anchor x="201" y="-35" name="bottom"/>
   <outline>
     <contour>
       <point x="46" y="82" type="line" smooth="yes"/>

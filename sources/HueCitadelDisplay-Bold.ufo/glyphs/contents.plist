@@ -6,6 +6,8 @@
     <string>_notdef.glif</string>
     <key>A</key>
     <string>A_.glif</string>
+    <key>AE</key>
+    <string>A_E_.glif</string>
     <key>B</key>
     <string>B_.glif</string>
     <key>C</key>
@@ -18,12 +20,18 @@
     <string>E_.glif</string>
     <key>Euro</key>
     <string>E_uro.glif</string>
+    <key>Euro.tf</key>
+    <string>E_uro.tf.glif</string>
     <key>F</key>
     <string>F_.glif</string>
     <key>G</key>
     <string>G_.glif</string>
+    <key>Germandbls</key>
+    <string>G_ermandbls.glif</string>
     <key>H</key>
     <string>H_.glif</string>
+    <key>Hbar</key>
+    <string>H_bar.glif</string>
     <key>I</key>
     <string>I_.glif</string>
     <key>J</key>
@@ -32,14 +40,20 @@
     <string>K_.glif</string>
     <key>L</key>
     <string>L_.glif</string>
+    <key>Lslash</key>
+    <string>L_slash.glif</string>
     <key>M</key>
     <string>M_.glif</string>
     <key>N</key>
     <string>N_.glif</string>
     <key>O</key>
     <string>O_.glif</string>
+    <key>OE</key>
+    <string>O_E_.glif</string>
     <key>Ohorn</key>
     <string>O_horn.glif</string>
+    <key>Oslash</key>
+    <string>O_slash.glif</string>
     <key>P</key>
     <string>P_.glif</string>
     <key>Q</key>
@@ -50,6 +64,8 @@
     <string>S_.glif</string>
     <key>T</key>
     <string>T_.glif</string>
+    <key>Thorn</key>
+    <string>T_horn.glif</string>
     <key>U</key>
     <string>U_.glif</string>
     <key>Uhorn</key>
@@ -64,6 +80,8 @@
     <string>Y_.glif</string>
     <key>Z</key>
     <string>Z_.glif</string>
+    <key>acute</key>
+    <string>acute.glif</string>
     <key>acutecomb</key>
     <string>acutecomb.glif</string>
     <key>ampersand</key>
@@ -84,46 +102,158 @@
     <string>arrowupleft.glif</string>
     <key>arrowupright</key>
     <string>arrowupright.glif</string>
+    <key>asciicircum</key>
+    <string>asciicircum.glif</string>
+    <key>asciitilde</key>
+    <string>asciitilde.glif</string>
     <key>asterisk</key>
     <string>asterisk.glif</string>
     <key>at</key>
     <string>at.glif</string>
+    <key>backslash</key>
+    <string>backslash.glif</string>
+    <key>bar</key>
+    <string>bar.glif</string>
+    <key>braceleft</key>
+    <string>braceleft.glif</string>
+    <key>braceright</key>
+    <string>braceright.glif</string>
+    <key>bracketleft</key>
+    <string>bracketleft.glif</string>
+    <key>bracketright</key>
+    <string>bracketright.glif</string>
+    <key>breve</key>
+    <string>breve.glif</string>
     <key>brevecomb</key>
     <string>brevecomb.glif</string>
+    <key>bullet</key>
+    <string>bullet.glif</string>
+    <key>caron</key>
+    <string>caron.glif</string>
+    <key>caroncomb</key>
+    <string>caroncomb.glif</string>
+    <key>cedilla</key>
+    <string>cedilla.glif</string>
+    <key>cedillacomb</key>
+    <string>cedillacomb.glif</string>
+    <key>cent</key>
+    <string>cent.glif</string>
+    <key>cent.tf</key>
+    <string>cent.tf.glif</string>
+    <key>circumflex</key>
+    <string>circumflex.glif</string>
     <key>circumflexcomb</key>
     <string>circumflexcomb.glif</string>
     <key>colon</key>
     <string>colon.glif</string>
     <key>comma</key>
     <string>comma.glif</string>
+    <key>commaaccentcomb</key>
+    <string>commaaccentcomb.glif</string>
+    <key>copyright</key>
+    <string>copyright.glif</string>
+    <key>degree</key>
+    <string>degree.glif</string>
+    <key>dieresis</key>
+    <string>dieresis.glif</string>
+    <key>dieresiscomb</key>
+    <string>dieresiscomb.glif</string>
+    <key>divide</key>
+    <string>divide.glif</string>
     <key>dollar</key>
     <string>dollar.glif</string>
+    <key>dollar.tf</key>
+    <string>dollar.tf.glif</string>
     <key>dong</key>
     <string>dong.glif</string>
+    <key>dong.tf</key>
+    <string>dong.tf.glif</string>
+    <key>dotaccent</key>
+    <string>dotaccent.glif</string>
+    <key>dotaccentcomb</key>
+    <string>dotaccentcomb.glif</string>
     <key>dotbelowcomb</key>
     <string>dotbelowcomb.glif</string>
     <key>eight</key>
     <string>eight.glif</string>
+    <key>eight.tf</key>
+    <string>eight.tf.glif</string>
+    <key>ellipsis</key>
+    <string>ellipsis.glif</string>
     <key>emdash</key>
     <string>emdash.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
+    <key>equal</key>
+    <string>equal.glif</string>
     <key>exclam</key>
     <string>exclam.glif</string>
+    <key>exclamdown</key>
+    <string>exclamdown.glif</string>
     <key>five</key>
     <string>five.glif</string>
+    <key>five.tf</key>
+    <string>five.tf.glif</string>
     <key>four</key>
     <string>four.glif</string>
+    <key>four.tf</key>
+    <string>four.tf.glif</string>
+    <key>grave</key>
+    <string>grave.glif</string>
     <key>gravecomb</key>
     <string>gravecomb.glif</string>
+    <key>greater</key>
+    <string>greater.glif</string>
+    <key>guillemotleft</key>
+    <string>guillemotleft.glif</string>
+    <key>guillemotright</key>
+    <string>guillemotright.glif</string>
+    <key>guilsinglleft</key>
+    <string>guilsinglleft.glif</string>
+    <key>guilsinglright</key>
+    <string>guilsinglright.glif</string>
     <key>hookcomb</key>
     <string>hookcomb.glif</string>
+    <key>horncomb</key>
+    <string>horncomb.glif</string>
+    <key>hungarumlaut</key>
+    <string>hungarumlaut.glif</string>
+    <key>hungarumlautcomb</key>
+    <string>hungarumlautcomb.glif</string>
     <key>hyphen</key>
     <string>hyphen.glif</string>
+    <key>i</key>
+    <string>i.glif</string>
+    <key>less</key>
+    <string>less.glif</string>
+    <key>macron</key>
+    <string>macron.glif</string>
+    <key>macroncomb</key>
+    <string>macroncomb.glif</string>
+    <key>minus</key>
+    <string>minus.glif</string>
+    <key>multiply</key>
+    <string>multiply.glif</string>
     <key>nine</key>
     <string>nine.glif</string>
+    <key>nine.tf</key>
+    <string>nine.tf.glif</string>
+    <key>numbersign</key>
+    <string>numbersign.glif</string>
+    <key>ogonek</key>
+    <string>ogonek.glif</string>
+    <key>ogonekcomb</key>
+    <string>ogonekcomb.glif</string>
     <key>one</key>
     <string>one.glif</string>
+    <key>one.tf</key>
+    <string>one.tf.glif</string>
+    <key>ordfeminine</key>
+    <string>ordfeminine.glif</string>
+    <key>ordmasculine</key>
+    <string>ordmasculine.glif</string>
+    <key>paragraph</key>
+    <string>paragraph.glif</string>
     <key>parenleft</key>
     <string>parenleft.glif</string>
     <key>parenright</key>
@@ -134,10 +264,16 @@
     <string>period.glif</string>
     <key>periodcentered</key>
     <string>periodcentered.glif</string>
+    <key>plus</key>
+    <string>plus.glif</string>
     <key>question</key>
     <string>question.glif</string>
+    <key>questiondown</key>
+    <string>questiondown.glif</string>
     <key>quotedbl</key>
     <string>quotedbl.glif</string>
+    <key>quotedblbase</key>
+    <string>quotedblbase.glif</string>
     <key>quotedblleft</key>
     <string>quotedblleft.glif</string>
     <key>quotedblright</key>
@@ -146,24 +282,52 @@
     <string>quoteleft.glif</string>
     <key>quoteright</key>
     <string>quoteright.glif</string>
+    <key>quotesinglbase</key>
+    <string>quotesinglbase.glif</string>
     <key>quotesingle</key>
     <string>quotesingle.glif</string>
+    <key>registered</key>
+    <string>registered.glif</string>
+    <key>ring</key>
+    <string>ring.glif</string>
+    <key>ringcomb</key>
+    <string>ringcomb.glif</string>
+    <key>section</key>
+    <string>section.glif</string>
     <key>semicolon</key>
     <string>semicolon.glif</string>
     <key>seven</key>
     <string>seven.glif</string>
+    <key>seven.tf</key>
+    <string>seven.tf.glif</string>
     <key>six</key>
     <string>six.glif</string>
+    <key>six.tf</key>
+    <string>six.tf.glif</string>
     <key>slash</key>
     <string>slash.glif</string>
     <key>space</key>
     <string>space.glif</string>
+    <key>sterling</key>
+    <string>sterling.glif</string>
+    <key>sterling.tf</key>
+    <string>sterling.tf.glif</string>
     <key>three</key>
     <string>three.glif</string>
+    <key>three.tf</key>
+    <string>three.tf.glif</string>
+    <key>tilde</key>
+    <string>tilde.glif</string>
     <key>tildecomb</key>
     <string>tildecomb.glif</string>
+    <key>trademark</key>
+    <string>trademark.glif</string>
     <key>two</key>
     <string>two.glif</string>
+    <key>two.tf</key>
+    <string>two.tf.glif</string>
+    <key>underscore</key>
+    <string>underscore.glif</string>
     <key>uni00C0</key>
     <string>uni00C_0.glif</string>
     <key>uni00C1</key>
@@ -172,16 +336,30 @@
     <string>uni00C_2.glif</string>
     <key>uni00C3</key>
     <string>uni00C_3.glif</string>
+    <key>uni00C4</key>
+    <string>uni00C_4.glif</string>
+    <key>uni00C5</key>
+    <string>uni00C_5.glif</string>
+    <key>uni00C7</key>
+    <string>uni00C_7.glif</string>
     <key>uni00C8</key>
     <string>uni00C_8.glif</string>
     <key>uni00C9</key>
     <string>uni00C_9.glif</string>
     <key>uni00CA</key>
     <string>uni00C_A_.glif</string>
+    <key>uni00CB</key>
+    <string>uni00C_B_.glif</string>
     <key>uni00CC</key>
     <string>uni00C_C_.glif</string>
     <key>uni00CD</key>
     <string>uni00C_D_.glif</string>
+    <key>uni00CE</key>
+    <string>uni00C_E_.glif</string>
+    <key>uni00CF</key>
+    <string>uni00C_F_.glif</string>
+    <key>uni00D1</key>
+    <string>uni00D_1.glif</string>
     <key>uni00D2</key>
     <string>uni00D_2.glif</string>
     <key>uni00D3</key>
@@ -190,18 +368,118 @@
     <string>uni00D_4.glif</string>
     <key>uni00D5</key>
     <string>uni00D_5.glif</string>
+    <key>uni00D6</key>
+    <string>uni00D_6.glif</string>
     <key>uni00D9</key>
     <string>uni00D_9.glif</string>
     <key>uni00DA</key>
     <string>uni00D_A_.glif</string>
+    <key>uni00DB</key>
+    <string>uni00D_B_.glif</string>
+    <key>uni00DC</key>
+    <string>uni00D_C_.glif</string>
     <key>uni00DD</key>
     <string>uni00D_D_.glif</string>
+    <key>uni0100</key>
+    <string>uni0100.glif</string>
     <key>uni0102</key>
     <string>uni0102.glif</string>
+    <key>uni0104</key>
+    <string>uni0104.glif</string>
+    <key>uni0106</key>
+    <string>uni0106.glif</string>
+    <key>uni010A</key>
+    <string>uni010A_.glif</string>
+    <key>uni010C</key>
+    <string>uni010C_.glif</string>
+    <key>uni010E</key>
+    <string>uni010E_.glif</string>
+    <key>uni0112</key>
+    <string>uni0112.glif</string>
+    <key>uni0116</key>
+    <string>uni0116.glif</string>
+    <key>uni0118</key>
+    <string>uni0118.glif</string>
+    <key>uni011A</key>
+    <string>uni011A_.glif</string>
+    <key>uni011E</key>
+    <string>uni011E_.glif</string>
+    <key>uni0120</key>
+    <string>uni0120.glif</string>
+    <key>uni0122</key>
+    <string>uni0122.glif</string>
     <key>uni0128</key>
     <string>uni0128.glif</string>
+    <key>uni012A</key>
+    <string>uni012A_.glif</string>
+    <key>uni012E</key>
+    <string>uni012E_.glif</string>
+    <key>uni0130</key>
+    <string>uni0130.glif</string>
+    <key>uni0136</key>
+    <string>uni0136.glif</string>
+    <key>uni0139</key>
+    <string>uni0139.glif</string>
+    <key>uni013B</key>
+    <string>uni013B_.glif</string>
+    <key>uni013D</key>
+    <string>uni013D_.glif</string>
+    <key>uni0143</key>
+    <string>uni0143.glif</string>
+    <key>uni0145</key>
+    <string>uni0145.glif</string>
+    <key>uni0147</key>
+    <string>uni0147.glif</string>
+    <key>uni014C</key>
+    <string>uni014C_.glif</string>
+    <key>uni0150</key>
+    <string>uni0150.glif</string>
+    <key>uni0154</key>
+    <string>uni0154.glif</string>
+    <key>uni0156</key>
+    <string>uni0156.glif</string>
+    <key>uni0158</key>
+    <string>uni0158.glif</string>
+    <key>uni015A</key>
+    <string>uni015A_.glif</string>
+    <key>uni015E</key>
+    <string>uni015E_.glif</string>
+    <key>uni0160</key>
+    <string>uni0160.glif</string>
+    <key>uni0164</key>
+    <string>uni0164.glif</string>
     <key>uni0168</key>
     <string>uni0168.glif</string>
+    <key>uni016A</key>
+    <string>uni016A_.glif</string>
+    <key>uni016E</key>
+    <string>uni016E_.glif</string>
+    <key>uni0170</key>
+    <string>uni0170.glif</string>
+    <key>uni0172</key>
+    <string>uni0172.glif</string>
+    <key>uni0174</key>
+    <string>uni0174.glif</string>
+    <key>uni0176</key>
+    <string>uni0176.glif</string>
+    <key>uni0178</key>
+    <string>uni0178.glif</string>
+    <key>uni0179</key>
+    <string>uni0179.glif</string>
+    <key>uni017B</key>
+    <string>uni017B_.glif</string>
+    <key>uni017D</key>
+    <string>uni017D_.glif</string>
+    <key>uni0218</key>
+    <string>uni0218.glif</string>
+    <key>uni021A</key>
+    <string>uni021A_.glif</string>
+    <key>uni1E80</key>
+    <string>uni1E_80.glif</string>
+    <key>uni1E82</key>
+    <string>uni1E_82.glif</string>
+    <key>uni1E84</key>
+    <string>uni1E_84.glif</string>
     <key>uni1EA0</key>
     <string>uni1E_A_0.glif</string>
     <key>uni1EA2</key>
@@ -292,7 +570,15 @@
     <string>uni1E_F_6.glif</string>
     <key>uni1EF8</key>
     <string>uni1E_F_8.glif</string>
+    <key>uni2007</key>
+    <string>uni2007.glif</string>
+    <key>yen</key>
+    <string>yen.glif</string>
+    <key>yen.tf</key>
+    <string>yen.tf.glif</string>
     <key>zero</key>
     <string>zero.glif</string>
+    <key>zero.tf</key>
+    <string>zero.tf.glif</string>
   </dict>
 </plist>

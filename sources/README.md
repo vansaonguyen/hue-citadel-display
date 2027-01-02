@@ -1,29 +1,44 @@
-# Source status
+# Sources
 
-The UFO masters and designspace in this directory belong to **version 1.012** (146 glyphs). The published **1.015 / 1.016 / 1.017 / 1.018 / 1.019 / 1.020** exports contain 289 glyphs. These masters do not reproduce the current release.
+These sources produce version **1.021**, with the letters of 1.020: 289 glyphs, 434 encoded characters.
 
-`build.sh` builds the historical masters into `build/`; its output must not replace the current release.
+| File | What it is |
+| --- | --- |
+| `HueCitadelDisplay-Light.ufo`, `HueCitadelDisplay-Bold.ufo` | The two masters: outlines, spacing, kerning groups, anchors and features. Open them in Fontra, Glyphs, RoboFont or FontForge. |
+| `HueCitadelDisplay.designspace` | Joins the masters. Light 300, Regular 400 and Bold 700 lie on one weight axis. |
+| `build.sh`, `finish.py` | Build all font files. |
+| `config.yaml` | The same sources for Google's `gftools builder`. |
+| `requirements.txt` | The exact versions of the tools. |
+| `generator/` | The original drawings and the code that turns them into the masters. |
 
-Version 1.015 was generated with AI. The original generating program and its design inputs are needed for reproducible development and Google Fonts submission. They have not yet been located. An earlier draft generator exists in the designer's local project Git history, but is not the 1.015 generator.
+## Build
 
-When the current generator is recovered, commit it and its required original inputs, document and pin its dependencies, and provide a Fontmake-compatible UFO/designspace build that reproduces the released design and produces TrueType binaries. See [Google Fonts preparation](../GOOGLE_FONTS.md).
+```sh
+python3 -m pip install -r sources/requirements.txt
+sh sources/build.sh
+```
 
-## Version 1.016 patch
+The result is in `build/fonts/`: OTF, TTF, WOFF2 and the variable fonts. The same sources give the same files, byte for byte.
 
-The generating code for the 1.016 figure changes is [`tools/update_figures.py`](../tools/update_figures.py). It reads the immutable 1.015 binaries from Git commit `2102002`, verifies the approved outlines recorded in `sources/figures-1.016.json`, then copies the footed tabular 1 and long-terminal tabular 4 into the default figures. Other glyph outlines are preserved. Run it in a full Git clone with FontTools installed. This patch is reproducible, but does not recover the full original 1.015 sources.
+## Where the letters come from
 
-## Version 1.017 patch
+Hue Citadel Display is designed by Sao Nguyen. It began as Sao's vector drawings of the capitals and the Vietnamese accents, which are in `generator/drawings`. The direction and the choice of every form, weight and spacing principle are Sao's, made by drawing and by reviewing options side by side.
 
-[`tools/update_registered.py`](../tools/update_registered.py) replaces the registered sign’s inner V notch with rounded shoulders and a short bridge derived from 8’s waist. It reads the immutable 1.016 exports from Git commit `da5330e`, and preserves all other glyphs and the symbol’s outer frame and metrics. This patch does not recover the full-family original development sources.
+Production was AI-assisted: AI wrote the code in `generator/`, which builds the masters from the drawings, and drafted shapes for review, among them the figures, signs and additional Latin letters. The comments in the code record the design decisions.
 
-## Version 1.018 refinement
+```sh
+python3 sources/generator/make_masters.py
+```
 
-[`tools/refine_registered.py`](../tools/refine_registered.py) applies the approved 25% shallower registered-sign notch and matching small radii in both inner openings. It reads 1.017 exports from Git commit `8eafdfe` and preserves the outer frame, sharp outer upper-left R corner, metrics and every other glyph.
+This writes the two UFO masters and the designspace again. It replaces edits made in the UFOs by hand, so make lasting changes in one place: in the generator, or from then on only in the UFOs.
 
-## Version 1.019 crotches
+## Publish a new version
 
-[`tools/refine_crotches.py`](../tools/refine_crotches.py) adjusts Y/M/W/V crotch depths to the supplied white-letter reference while preserving A. Changes propagate to accented Y/W glyphs and both yen forms; spacing and all unrelated outlines remain unchanged. The patch reads immutable 1.018 binaries from Git commit `7a06b8b`.
+1. Change the version in `generator/make_masters.py` (or in both `fontinfo.plist` files) and build.
+2. `python3 tools/update_release.py` puts the files in `fonts/`, the download zip and the website.
+3. `python3 tools/export_svg.py --output fonts/HueCitadelDisplay-<version>-svg.zip` and `python3 tools/render_previews.py` renew the SVGs and the images.
+4. `python3 tools/check_release.py` checks that everything fits together.
 
-## Version 1.020 symbol radii
+## Earlier versions
 
-[`tools/refine_symbol_radii.py`](../tools/refine_symbol_radii.py) matches the inner openings of @ and © to the small radii in ®. It reads 1.019 binaries from Git commit `96d4f6f`, preserving outer contours, opening bounds, metrics and all unrelated glyphs.
+Versions 1.016 to 1.020 were published as patches of the font files, with the scripts `update_*.py` and `refine_*.py` in [`tools`](../tools). Their changes are now in the generator: the figures 1 and 4 in `family.py`, the registered sign in `latin.py`, the crotches in `crotch.py`, and the radii of @ and © in `symbols.py` and `signs.py`. The scripts stay as a record.

@@ -1,28 +1,28 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="four" format="2">
-  <advance width="378"/>
+  <advance width="406"/>
   <unicode hex="0034"/>
   <outline>
     <contour>
-      <point x="218" y="0" type="line"/>
-      <point x="326" y="0" type="line"/>
-      <point x="312" y="46" type="line"/>
-      <point x="312" y="158" type="line"/>
-      <point x="342" y="152" type="line"/>
-      <point x="342" y="239" type="line"/>
-      <point x="312" y="233" type="line"/>
-      <point x="312" y="654" type="line"/>
-      <point x="326" y="700" type="line"/>
-      <point x="232" y="700" type="line"/>
-      <point x="20" y="229" type="line"/>
-      <point x="20" y="158" type="line"/>
-      <point x="232" y="158" type="line"/>
-      <point x="232" y="46" type="line"/>
+      <point x="235" y="0" type="line"/>
+      <point x="343" y="0" type="line"/>
+      <point x="329" y="46" type="line"/>
+      <point x="329" y="158" type="line"/>
+      <point x="369" y="152" type="line"/>
+      <point x="369" y="239" type="line"/>
+      <point x="329" y="233" type="line"/>
+      <point x="329" y="654" type="line"/>
+      <point x="343" y="700" type="line"/>
+      <point x="249" y="700" type="line"/>
+      <point x="37" y="229" type="line"/>
+      <point x="37" y="158" type="line"/>
+      <point x="249" y="158" type="line"/>
+      <point x="249" y="46" type="line"/>
     </contour>
     <contour>
-      <point x="108" y="233" type="line"/>
-      <point x="232" y="508" type="line"/>
-      <point x="232" y="233" type="line"/>
+      <point x="125" y="233" type="line"/>
+      <point x="249" y="508" type="line"/>
+      <point x="249" y="233" type="line"/>
     </contour>
   </outline>
 </glyph>

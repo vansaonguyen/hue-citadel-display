@@ -1,4 +1,4 @@
-"""Recover static glyph outlines as SVGs; these are derived files, not original sources."""
+"""Export the glyph outlines of the released OTFs as SVGs, for use in drawing apps. The font sources are in sources/."""
 import argparse
 import json
 from pathlib import Path
@@ -12,12 +12,12 @@ from fontTools.ttLib import TTFont
 
 root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("--output", type=Path, default=root / "build/recovered-svg.zip")
+parser.add_argument("--output", type=Path, default=root / "build/outlines-svg.zip")
 args = parser.parse_args()
 args.output.parent.mkdir(parents=True, exist_ok=True)
-manifest = {"version": json.loads((root / "fonts/release.json").read_text())["version"], "provenance": "Extracted from released OTF binaries; not original generating sources.", "weights": {}}
+manifest = {"version": json.loads((root / "fonts/release.json").read_text())["version"], "provenance": "Exported from the released OTF files. The font sources are in sources/.", "weights": {}}
 with zipfile.ZipFile(args.output, "w", zipfile.ZIP_DEFLATED) as archive:
-    archive.writestr("README.txt", f"Recovered Hue Citadel Display {manifest['version']} outlines\n\nThese SVGs were extracted from the released OTF files. They preserve the\ncompiled outlines, but do not recover the original AI generating program,\nsource constraints, interpolation logic, kerning or OpenType features.\nThey must not be presented as the original Google Fonts development sources.\n\nEach SVG uses font units, with the Y axis flipped for SVG display.\nmanifest.json records the advance width and Unicode mappings of each glyph.\nBlank glyphs intentionally have no path. Licensed under OFL.txt.\n")
+    archive.writestr("README.txt", f"Hue Citadel Display {manifest['version']} outlines\n\nEvery glyph of the released OTF files as an SVG, without kerning or OpenType\nfeatures. To change the typeface, use the font sources in the repository:\nhttps://github.com/vansaonguyen/hue-citadel-display/tree/main/sources\n\nEach SVG uses font units, with the Y axis flipped for SVG display.\nmanifest.json records the advance width and Unicode mappings of each glyph.\nBlank glyphs intentionally have no path. Licensed under OFL.txt.\n")
     archive.writestr("OFL.txt", (root / "OFL.txt").read_bytes())
     for weight in ("Light", "Regular", "Bold"):
         font = TTFont(root / f"fonts/otf/HueCitadelDisplay-{weight}.otf")

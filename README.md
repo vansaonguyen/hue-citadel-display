@@ -1,6 +1,6 @@
 # Hue Citadel Display
 
-Version **1.020**. See [Google Fonts preparation](GOOGLE_FONTS.md) for submission status.
+Version **1.021**. See [Google Fonts preparation](GOOGLE_FONTS.md) for submission status.
 
 ![HUẾ THƯƠNG in Bold, and NGỌ MÔN in Light, Regular and Bold](images/hue-citadel-display.png)
 
@@ -15,9 +15,9 @@ Display capitals drawn for Huế, its festivals and its large public moments. St
 - Figures, punctuation, & @ % $ € ₫ * and eight arrows for signs
 - Capitals only: small letters you type appear as capitals
 
-![Version 1.020 character repertoire in Bold](images/characters.png)
+![Version 1.021 character repertoire in Bold](images/characters.png)
 
-Version 1.020 matches the inner radii of @ and © to ®. The approved crotch and registered-sign refinements are preserved. It retains the footed **1** and long-terminal **4** as defaults. See [release notes](RELEASE_NOTES.md).
+Version 1.021 has the letters of 1.020, now built from complete sources, with TrueType files added. See [release notes](RELEASE_NOTES.md).
 
 ![Consistent inner radii in at, copyright and registered signs](images/symbols.png)
 
@@ -25,7 +25,7 @@ Version 1.020 matches the inner radii of @ and © to ®. The approved crotch and
 
 ![Rounded registered-sign notch alongside 8 in Light, Regular and Bold](images/registered.png)
 
-![Default and tabular figures in Light, Regular and Bold, version 1.020](images/figures.png)
+![Default and tabular figures in Light, Regular and Bold, version 1.021](images/figures.png)
 
 ## Install
 
@@ -57,13 +57,20 @@ Missing a character, or found something to improve? [Open an issue](https://gith
 
 ## Build from source
 
-The [`sources`](sources) folder contains historical **1.012** UFO masters. They do not reproduce the published **1.020** exports. The original generating code for 1.015 is still needed; 1.016 is a documented patch of those exports; see [source status](sources/README.md).
+The [`sources`](sources) folder holds the editable UFO masters, Light and Bold, and the designspace that joins them. They produce every published font file:
 
-[Recovered SVG outlines](fonts/HueCitadelDisplay-1.020-svg.zip) contain all 289 glyphs at Light, Regular and Bold (867 SVGs), with advance widths and Unicode mappings. These are extracted from the released binaries, not the original development sources. Regenerate them with `python3 tools/export_svg.py`.
+```sh
+python3 -m pip install -r sources/requirements.txt
+sh sources/build.sh
+```
+
+The fonts appear in `build/fonts/`. See [the source notes](sources/README.md) for how the masters are made and how to publish a new version.
+
+[SVG outlines](fonts/HueCitadelDisplay-1.021-svg.zip) hold all 289 glyphs in Light, Regular and Bold (867 SVGs) with advance widths and Unicode mappings, for use in drawing apps. Export them again with `python3 tools/export_svg.py`.
 
 ## Website
 
-The [`website`](website) directory preserves the existing specimen site, updated to use the 1.020 variable font and character metrics. Deploy this directory as a static site. No build command is required.
+The [`website`](website) directory holds the specimen site. It uses the 1.021 variable font. Deploy this directory as a static site. No build command is required.
 
 ## Validation
 
@@ -72,7 +79,7 @@ python3 -m pip install -r tools/requirements.txt
 python3 tools/check_release.py
 ```
 
-The [Google Fonts QA](.github/workflows/google-fonts-qa.yml) workflow is available under Actions. See [the audit summary](qa/README.md) for current failures and [Google Fonts preparation](GOOGLE_FONTS.md) for the source, TTF and CLA requirements.
+The [Google Fonts QA](.github/workflows/google-fonts-qa.yml) workflow is available under Actions. See [the audit summary](qa/README.md) for the results and [Google Fonts preparation](GOOGLE_FONTS.md) for what is left before submission.
 
 ## License
 

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlaut" format="2">
+  <advance width="302"/>
+  <unicode hex="02DD"/>
+  <outline>
+    <contour>
+      <point x="91" y="735" type="line"/>
+      <point x="142" y="833" type="line"/>
+      <point x="60" y="833" type="line"/>
+      <point x="36" y="735" type="line"/>
+    </contour>
+    <contour>
+      <point x="215" y="735" type="line"/>
+      <point x="266" y="833" type="line"/>
+      <point x="184" y="833" type="line"/>
+      <point x="160" y="735" type="line"/>
+    </contour>
+  </outline>
+</glyph>

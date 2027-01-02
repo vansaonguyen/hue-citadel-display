@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="458"/>
+  <unicode hex="0126"/>
+  <unicode hex="0127"/>
+  <outline>
+    <contour>
+      <point x="39" y="0" type="line"/>
+      <point x="205" y="0" type="line"/>
+      <point x="190" y="46" type="line"/>
+      <point x="190" y="275" type="line"/>
+      <point x="270" y="275" type="line"/>
+      <point x="270" y="46" type="line"/>
+      <point x="254" y="0" type="line"/>
+      <point x="420" y="0" type="line"/>
+      <point x="404" y="46" type="line"/>
+      <point x="404" y="510" type="line"/>
+      <point x="442" y="510" type="line"/>
+      <point x="442" y="598" type="line"/>
+      <point x="404" y="598" type="line"/>
+      <point x="404" y="655" type="line"/>
+      <point x="420" y="700" type="line"/>
+      <point x="254" y="700" type="line"/>
+      <point x="270" y="655" type="line"/>
+      <point x="270" y="598" type="line"/>
+      <point x="190" y="598" type="line"/>
+      <point x="190" y="655" type="line"/>
+      <point x="205" y="700" type="line"/>
+      <point x="39" y="700" type="line"/>
+      <point x="54" y="655" type="line"/>
+      <point x="54" y="598" type="line"/>
+      <point x="16" y="598" type="line"/>
+      <point x="16" y="510" type="line"/>
+      <point x="54" y="510" type="line"/>
+      <point x="54" y="46" type="line"/>
+    </contour>
+    <contour>
+      <point x="190" y="425" type="line"/>
+      <point x="190" y="510" type="line"/>
+      <point x="270" y="510" type="line"/>
+      <point x="270" y="425" type="line"/>
+    </contour>
+  </outline>
+</glyph>

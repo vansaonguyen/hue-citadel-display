@@ -4,33 +4,7 @@
   <unicode hex="1ECA"/>
   <unicode hex="1ECB"/>
   <outline>
-    <contour>
-      <point x="40" y="0" type="line"/>
-      <point x="208" y="0" type="line"/>
-      <point x="193" y="46" type="line"/>
-      <point x="193" y="655" type="line"/>
-      <point x="208" y="700" type="line"/>
-      <point x="40" y="700" type="line"/>
-      <point x="55" y="655" type="line"/>
-      <point x="55" y="46" type="line"/>
-    </contour>
-    <contour>
-      <point x="160" y="-38" type="curve" smooth="yes"/>
-      <point x="88" y="-38" type="line" smooth="yes"/>
-      <point x="71" y="-38"/>
-      <point x="58" y="-51"/>
-      <point x="58" y="-68" type="curve" smooth="yes"/>
-      <point x="58" y="-122" type="line" smooth="yes"/>
-      <point x="58" y="-139"/>
-      <point x="71" y="-152"/>
-      <point x="88" y="-152" type="curve" smooth="yes"/>
-      <point x="160" y="-152" type="line" smooth="yes"/>
-      <point x="177" y="-152"/>
-      <point x="190" y="-139"/>
-      <point x="190" y="-122" type="curve" smooth="yes"/>
-      <point x="190" y="-68" type="line" smooth="yes"/>
-      <point x="190" y="-51"/>
-      <point x="177" y="-38"/>
-    </contour>
+    <component base="I"/>
+    <component base="dotbelowcomb" xOffset="124" yOffset="-3"/>
   </outline>
 </glyph>

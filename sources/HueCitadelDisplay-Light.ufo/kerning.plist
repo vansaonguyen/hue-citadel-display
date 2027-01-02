@@ -15,54 +15,52 @@
       <key>quotesingle</key>
       <integer>-46</integer>
     </dict>
+    <key>AE</key>
+    <dict>
+      <key>V</key>
+      <integer>7</integer>
+      <key>public.kern2.T</key>
+      <integer>7</integer>
+      <key>public.kern2.W</key>
+      <integer>7</integer>
+      <key>public.kern2.Y</key>
+      <integer>7</integer>
+    </dict>
     <key>B</key>
     <dict>
-      <key>V</key>
+      <key>AE</key>
       <integer>-12</integer>
-      <key>W</key>
+      <key>V</key>
       <integer>-12</integer>
       <key>public.kern2.A</key>
       <integer>-12</integer>
-      <key>public.kern2.Y</key>
-      <integer>-14</integer>
-    </dict>
-    <key>D</key>
-    <dict>
-      <key>V</key>
-      <integer>-14</integer>
-      <key>W</key>
-      <integer>-14</integer>
-      <key>X</key>
+      <key>public.kern2.W</key>
       <integer>-12</integer>
-      <key>public.kern2.A</key>
-      <integer>-14</integer>
       <key>public.kern2.Y</key>
-      <integer>-20</integer>
+      <integer>-14</integer>
     </dict>
     <key>Dcroat</key>
     <dict>
-      <key>V</key>
+      <key>AE</key>
       <integer>-14</integer>
-      <key>W</key>
+      <key>V</key>
       <integer>-14</integer>
       <key>X</key>
       <integer>-12</integer>
       <key>public.kern2.A</key>
+      <integer>-14</integer>
+      <key>public.kern2.W</key>
       <integer>-14</integer>
       <key>public.kern2.Y</key>
       <integer>-20</integer>
     </dict>
     <key>F</key>
     <dict>
+      <key>AE</key>
+      <integer>-46</integer>
       <key>J</key>
       <integer>-20</integer>
-      <key>S</key>
-      <integer>-8</integer>
-      <key>T</key>
-      <integer>7</integer>
       <key>V</key>
-      <integer>7</integer>
-      <key>W</key>
       <integer>7</integer>
       <key>comma</key>
       <integer>-72</integer>
@@ -70,68 +68,30 @@
       <integer>-72</integer>
       <key>public.kern2.A</key>
       <integer>-46</integer>
+      <key>public.kern2.S</key>
+      <integer>-8</integer>
+      <key>public.kern2.T</key>
+      <integer>7</integer>
+      <key>public.kern2.W</key>
+      <integer>7</integer>
       <key>public.kern2.Y</key>
       <integer>7</integer>
       <key>slash</key>
       <integer>-12</integer>
     </dict>
-    <key>G</key>
-    <dict>
-      <key>V</key>
-      <integer>-12</integer>
-      <key>W</key>
-      <integer>-12</integer>
-      <key>public.kern2.A</key>
-      <integer>-12</integer>
-      <key>public.kern2.Y</key>
-      <integer>-14</integer>
-    </dict>
     <key>J</key>
     <dict>
+      <key>AE</key>
+      <integer>-16</integer>
       <key>public.kern2.A</key>
       <integer>-16</integer>
     </dict>
-    <key>K</key>
+    <key>Lslash</key>
     <dict>
-      <key>C</key>
-      <integer>-17</integer>
-      <key>G</key>
-      <integer>-17</integer>
-      <key>Q</key>
-      <integer>-17</integer>
-      <key>T</key>
-      <integer>12</integer>
-      <key>V</key>
-      <integer>12</integer>
-      <key>W</key>
-      <integer>12</integer>
-      <key>X</key>
+      <key>AE</key>
       <integer>8</integer>
-      <key>emdash</key>
-      <integer>-12</integer>
-      <key>endash</key>
-      <integer>-12</integer>
-      <key>hyphen</key>
-      <integer>-12</integer>
-      <key>periodcentered</key>
-      <integer>-12</integer>
-      <key>public.kern2.A</key>
-      <integer>8</integer>
-      <key>public.kern2.O</key>
-      <integer>-17</integer>
-      <key>public.kern2.Ohorn</key>
-      <integer>-17</integer>
-      <key>public.kern2.Y</key>
-      <integer>12</integer>
-    </dict>
-    <key>L</key>
-    <dict>
-      <key>T</key>
-      <integer>-54</integer>
       <key>V</key>
       <integer>-54</integer>
-      <key>W</key>
-      <integer>-62</integer>
       <key>X</key>
       <integer>8</integer>
       <key>emdash</key>
@@ -146,10 +106,14 @@
       <integer>-38</integer>
       <key>public.kern2.A</key>
       <integer>8</integer>
+      <key>public.kern2.T</key>
+      <integer>-54</integer>
       <key>public.kern2.U</key>
       <integer>-8</integer>
       <key>public.kern2.Uhorn</key>
       <integer>-8</integer>
+      <key>public.kern2.W</key>
+      <integer>-62</integer>
       <key>public.kern2.Y</key>
       <integer>-70</integer>
       <key>question</key>
@@ -165,8 +129,41 @@
       <key>seven</key>
       <integer>-34</integer>
     </dict>
+    <key>OE</key>
+    <dict>
+      <key>V</key>
+      <integer>7</integer>
+      <key>public.kern2.T</key>
+      <integer>7</integer>
+      <key>public.kern2.W</key>
+      <integer>7</integer>
+      <key>public.kern2.Y</key>
+      <integer>7</integer>
+    </dict>
+    <key>Ohorn</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>Oslash</key>
+    <dict>
+      <key>AE</key>
+      <integer>-14</integer>
+      <key>V</key>
+      <integer>-14</integer>
+      <key>X</key>
+      <integer>-12</integer>
+      <key>public.kern2.A</key>
+      <integer>-14</integer>
+      <key>public.kern2.W</key>
+      <integer>-14</integer>
+      <key>public.kern2.Y</key>
+      <integer>-20</integer>
+    </dict>
     <key>P</key>
     <dict>
+      <key>AE</key>
+      <integer>-36</integer>
       <key>comma</key>
       <integer>-80</integer>
       <key>period</key>
@@ -178,87 +175,52 @@
     </dict>
     <key>Q</key>
     <dict>
-      <key>V</key>
+      <key>AE</key>
       <integer>-14</integer>
-      <key>W</key>
+      <key>V</key>
       <integer>-14</integer>
       <key>X</key>
       <integer>-12</integer>
       <key>public.kern2.A</key>
+      <integer>-14</integer>
+      <key>public.kern2.W</key>
       <integer>-14</integer>
       <key>public.kern2.Y</key>
       <integer>-20</integer>
     </dict>
-    <key>R</key>
+    <key>Thorn</key>
     <dict>
+      <key>AE</key>
+      <integer>-14</integer>
+      <key>V</key>
+      <integer>-14</integer>
       <key>X</key>
-      <integer>8</integer>
+      <integer>-12</integer>
       <key>public.kern2.A</key>
-      <integer>8</integer>
-      <key>public.kern2.Y</key>
       <integer>-14</integer>
-    </dict>
-    <key>S</key>
-    <dict>
-      <key>V</key>
-      <integer>-12</integer>
-      <key>W</key>
-      <integer>-12</integer>
-      <key>public.kern2.A</key>
-      <integer>-12</integer>
-      <key>public.kern2.Y</key>
+      <key>public.kern2.W</key>
       <integer>-14</integer>
-    </dict>
-    <key>T</key>
-    <dict>
-      <key>J</key>
-      <integer>-50</integer>
-      <key>T</key>
-      <integer>14</integer>
-      <key>V</key>
-      <integer>14</integer>
-      <key>W</key>
-      <integer>14</integer>
-      <key>colon</key>
-      <integer>-22</integer>
-      <key>comma</key>
-      <integer>-62</integer>
-      <key>emdash</key>
-      <integer>-36</integer>
-      <key>endash</key>
-      <integer>-36</integer>
-      <key>hyphen</key>
-      <integer>-36</integer>
-      <key>period</key>
-      <integer>-62</integer>
-      <key>periodcentered</key>
-      <integer>-36</integer>
-      <key>public.kern2.A</key>
-      <integer>-40</integer>
       <key>public.kern2.Y</key>
-      <integer>14</integer>
-      <key>semicolon</key>
-      <integer>-22</integer>
-      <key>slash</key>
-      <integer>-12</integer>
+      <integer>-20</integer>
+    </dict>
+    <key>Uhorn</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
     </dict>
     <key>V</key>
     <dict>
-      <key>C</key>
-      <integer>-14</integer>
-      <key>G</key>
-      <integer>-14</integer>
+      <key>AE</key>
+      <integer>-34</integer>
       <key>J</key>
       <integer>-36</integer>
+      <key>OE</key>
+      <integer>-14</integer>
+      <key>Oslash</key>
+      <integer>-14</integer>
       <key>Q</key>
       <integer>-14</integer>
-      <key>S</key>
-      <integer>-12</integer>
-      <key>T</key>
-      <integer>12</integer>
       <key>V</key>
-      <integer>12</integer>
-      <key>W</key>
       <integer>12</integer>
       <key>comma</key>
       <integer>-56</integer>
@@ -274,51 +236,20 @@
       <integer>-20</integer>
       <key>public.kern2.A</key>
       <integer>-34</integer>
+      <key>public.kern2.C</key>
+      <integer>-14</integer>
+      <key>public.kern2.G</key>
+      <integer>-14</integer>
       <key>public.kern2.O</key>
       <integer>-14</integer>
       <key>public.kern2.Ohorn</key>
       <integer>-14</integer>
-      <key>public.kern2.Y</key>
-      <integer>12</integer>
-      <key>slash</key>
+      <key>public.kern2.S</key>
       <integer>-12</integer>
-    </dict>
-    <key>W</key>
-    <dict>
-      <key>C</key>
-      <integer>-14</integer>
-      <key>G</key>
-      <integer>-14</integer>
-      <key>J</key>
-      <integer>-36</integer>
-      <key>Q</key>
-      <integer>-14</integer>
-      <key>S</key>
-      <integer>-12</integer>
-      <key>T</key>
+      <key>public.kern2.T</key>
       <integer>12</integer>
-      <key>V</key>
+      <key>public.kern2.W</key>
       <integer>12</integer>
-      <key>W</key>
-      <integer>12</integer>
-      <key>comma</key>
-      <integer>-62</integer>
-      <key>emdash</key>
-      <integer>-20</integer>
-      <key>endash</key>
-      <integer>-20</integer>
-      <key>hyphen</key>
-      <integer>-20</integer>
-      <key>period</key>
-      <integer>-62</integer>
-      <key>periodcentered</key>
-      <integer>-20</integer>
-      <key>public.kern2.A</key>
-      <integer>-44</integer>
-      <key>public.kern2.O</key>
-      <integer>-14</integer>
-      <key>public.kern2.Ohorn</key>
-      <integer>-14</integer>
       <key>public.kern2.Y</key>
       <integer>12</integer>
       <key>slash</key>
@@ -326,17 +257,15 @@
     </dict>
     <key>X</key>
     <dict>
-      <key>C</key>
+      <key>AE</key>
+      <integer>8</integer>
+      <key>OE</key>
       <integer>-17</integer>
-      <key>G</key>
+      <key>Oslash</key>
       <integer>-17</integer>
       <key>Q</key>
       <integer>-17</integer>
-      <key>T</key>
-      <integer>12</integer>
       <key>V</key>
-      <integer>12</integer>
-      <key>W</key>
       <integer>12</integer>
       <key>X</key>
       <integer>8</integer>
@@ -350,23 +279,34 @@
       <integer>-12</integer>
       <key>public.kern2.A</key>
       <integer>8</integer>
+      <key>public.kern2.C</key>
+      <integer>-17</integer>
+      <key>public.kern2.G</key>
+      <integer>-17</integer>
       <key>public.kern2.O</key>
       <integer>-17</integer>
       <key>public.kern2.Ohorn</key>
       <integer>-17</integer>
+      <key>public.kern2.T</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
       <key>public.kern2.Y</key>
       <integer>12</integer>
     </dict>
-    <key>Z</key>
+    <key>braceleft</key>
     <dict>
-      <key>emdash</key>
-      <integer>-14</integer>
-      <key>endash</key>
-      <integer>-14</integer>
-      <key>hyphen</key>
-      <integer>-14</integer>
-      <key>periodcentered</key>
-      <integer>-14</integer>
+      <key>public.kern2.I</key>
+      <integer>22</integer>
+      <key>uni0128</key>
+      <integer>0</integer>
+    </dict>
+    <key>bracketleft</key>
+    <dict>
+      <key>public.kern2.I</key>
+      <integer>22</integer>
+      <key>uni0128</key>
+      <integer>0</integer>
     </dict>
     <key>comma</key>
     <dict>
@@ -386,24 +326,26 @@
     </dict>
     <key>emdash</key>
     <dict>
+      <key>AE</key>
+      <integer>-18</integer>
       <key>Dcroat</key>
       <integer>16</integer>
-      <key>T</key>
-      <integer>-36</integer>
       <key>V</key>
-      <integer>-20</integer>
-      <key>W</key>
       <integer>-20</integer>
       <key>X</key>
       <integer>-10</integer>
-      <key>Z</key>
-      <integer>-18</integer>
       <key>one</key>
       <integer>-18</integer>
       <key>public.kern2.A</key>
       <integer>-18</integer>
+      <key>public.kern2.T</key>
+      <integer>-36</integer>
+      <key>public.kern2.W</key>
+      <integer>-20</integer>
       <key>public.kern2.Y</key>
       <integer>-34</integer>
+      <key>public.kern2.Z</key>
+      <integer>-18</integer>
       <key>seven</key>
       <integer>-18</integer>
       <key>three</key>
@@ -411,24 +353,26 @@
     </dict>
     <key>endash</key>
     <dict>
+      <key>AE</key>
+      <integer>-18</integer>
       <key>Dcroat</key>
       <integer>16</integer>
-      <key>T</key>
-      <integer>-36</integer>
       <key>V</key>
-      <integer>-20</integer>
-      <key>W</key>
       <integer>-20</integer>
       <key>X</key>
       <integer>-10</integer>
-      <key>Z</key>
-      <integer>-18</integer>
       <key>one</key>
       <integer>-18</integer>
       <key>public.kern2.A</key>
       <integer>-18</integer>
+      <key>public.kern2.T</key>
+      <integer>-36</integer>
+      <key>public.kern2.W</key>
+      <integer>-20</integer>
       <key>public.kern2.Y</key>
       <integer>-34</integer>
+      <key>public.kern2.Z</key>
+      <integer>-18</integer>
       <key>seven</key>
       <integer>-18</integer>
       <key>three</key>
@@ -450,24 +394,26 @@
     </dict>
     <key>hyphen</key>
     <dict>
+      <key>AE</key>
+      <integer>-18</integer>
       <key>Dcroat</key>
       <integer>16</integer>
-      <key>T</key>
-      <integer>-36</integer>
       <key>V</key>
-      <integer>-20</integer>
-      <key>W</key>
       <integer>-20</integer>
       <key>X</key>
       <integer>-10</integer>
-      <key>Z</key>
-      <integer>-18</integer>
       <key>one</key>
       <integer>-18</integer>
       <key>public.kern2.A</key>
       <integer>-18</integer>
+      <key>public.kern2.T</key>
+      <integer>-36</integer>
+      <key>public.kern2.W</key>
+      <integer>-20</integer>
       <key>public.kern2.Y</key>
       <integer>-34</integer>
+      <key>public.kern2.Z</key>
+      <integer>-18</integer>
       <key>seven</key>
       <integer>-18</integer>
       <key>three</key>
@@ -489,7 +435,7 @@
     </dict>
     <key>parenleft</key>
     <dict>
-      <key>uni0128</key>
+      <key>public.kern2.I</key>
       <integer>22</integer>
     </dict>
     <key>period</key>
@@ -503,24 +449,26 @@
     </dict>
     <key>periodcentered</key>
     <dict>
+      <key>AE</key>
+      <integer>-18</integer>
       <key>Dcroat</key>
       <integer>16</integer>
-      <key>T</key>
-      <integer>-36</integer>
       <key>V</key>
-      <integer>-20</integer>
-      <key>W</key>
       <integer>-20</integer>
       <key>X</key>
       <integer>-10</integer>
-      <key>Z</key>
-      <integer>-18</integer>
       <key>one</key>
       <integer>-18</integer>
       <key>public.kern2.A</key>
       <integer>-18</integer>
+      <key>public.kern2.T</key>
+      <integer>-36</integer>
+      <key>public.kern2.W</key>
+      <integer>-20</integer>
       <key>public.kern2.Y</key>
       <integer>-34</integer>
+      <key>public.kern2.Z</key>
+      <integer>-18</integer>
       <key>seven</key>
       <integer>-18</integer>
       <key>three</key>
@@ -528,20 +476,16 @@
     </dict>
     <key>public.kern1.A</key>
     <dict>
-      <key>C</key>
+      <key>AE</key>
+      <integer>8</integer>
+      <key>OE</key>
       <integer>-14</integer>
-      <key>G</key>
+      <key>Oslash</key>
       <integer>-14</integer>
       <key>Q</key>
       <integer>-14</integer>
-      <key>S</key>
-      <integer>-12</integer>
-      <key>T</key>
-      <integer>-40</integer>
       <key>V</key>
       <integer>-34</integer>
-      <key>W</key>
-      <integer>-44</integer>
       <key>X</key>
       <integer>8</integer>
       <key>emdash</key>
@@ -554,95 +498,332 @@
       <integer>-18</integer>
       <key>public.kern2.A</key>
       <integer>8</integer>
+      <key>public.kern2.C</key>
+      <integer>-14</integer>
+      <key>public.kern2.G</key>
+      <integer>-14</integer>
       <key>public.kern2.O</key>
       <integer>-14</integer>
       <key>public.kern2.Ohorn</key>
       <integer>-14</integer>
+      <key>public.kern2.S</key>
+      <integer>-12</integer>
+      <key>public.kern2.T</key>
+      <integer>-40</integer>
       <key>public.kern2.U</key>
       <integer>-16</integer>
       <key>public.kern2.Uhorn</key>
       <integer>-16</integer>
+      <key>public.kern2.W</key>
+      <integer>-44</integer>
       <key>public.kern2.Y</key>
       <integer>-55</integer>
     </dict>
-    <key>public.kern1.E</key>
+    <key>public.kern1.D</key>
     <dict>
-      <key>T</key>
-      <integer>7</integer>
-      <key>V</key>
-      <integer>7</integer>
-      <key>W</key>
-      <integer>7</integer>
-      <key>public.kern2.Y</key>
-      <integer>7</integer>
-    </dict>
-    <key>public.kern1.O</key>
-    <dict>
-      <key>V</key>
+      <key>AE</key>
       <integer>-14</integer>
-      <key>W</key>
+      <key>V</key>
       <integer>-14</integer>
       <key>X</key>
       <integer>-12</integer>
       <key>public.kern2.A</key>
+      <integer>-14</integer>
+      <key>public.kern2.W</key>
+      <integer>-14</integer>
+      <key>public.kern2.Y</key>
+      <integer>-20</integer>
+    </dict>
+    <key>public.kern1.E</key>
+    <dict>
+      <key>V</key>
+      <integer>7</integer>
+      <key>public.kern2.T</key>
+      <integer>7</integer>
+      <key>public.kern2.W</key>
+      <integer>7</integer>
+      <key>public.kern2.Y</key>
+      <integer>7</integer>
+    </dict>
+    <key>public.kern1.G</key>
+    <dict>
+      <key>AE</key>
+      <integer>-12</integer>
+      <key>V</key>
+      <integer>-12</integer>
+      <key>public.kern2.A</key>
+      <integer>-12</integer>
+      <key>public.kern2.W</key>
+      <integer>-12</integer>
+      <key>public.kern2.Y</key>
+      <integer>-14</integer>
+    </dict>
+    <key>public.kern1.I</key>
+    <dict>
+      <key>backslash</key>
+      <integer>22</integer>
+      <key>braceright</key>
+      <integer>22</integer>
+      <key>bracketright</key>
+      <integer>16</integer>
+      <key>exclam</key>
+      <integer>1</integer>
+      <key>parenright</key>
+      <integer>16</integer>
+    </dict>
+    <key>public.kern1.K</key>
+    <dict>
+      <key>AE</key>
+      <integer>8</integer>
+      <key>OE</key>
+      <integer>-17</integer>
+      <key>Oslash</key>
+      <integer>-17</integer>
+      <key>Q</key>
+      <integer>-17</integer>
+      <key>V</key>
+      <integer>12</integer>
+      <key>X</key>
+      <integer>8</integer>
+      <key>emdash</key>
+      <integer>-12</integer>
+      <key>endash</key>
+      <integer>-12</integer>
+      <key>hyphen</key>
+      <integer>-12</integer>
+      <key>periodcentered</key>
+      <integer>-12</integer>
+      <key>public.kern2.A</key>
+      <integer>8</integer>
+      <key>public.kern2.C</key>
+      <integer>-17</integer>
+      <key>public.kern2.G</key>
+      <integer>-17</integer>
+      <key>public.kern2.O</key>
+      <integer>-17</integer>
+      <key>public.kern2.Ohorn</key>
+      <integer>-17</integer>
+      <key>public.kern2.T</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
+      <key>public.kern2.Y</key>
+      <integer>12</integer>
+    </dict>
+    <key>public.kern1.L</key>
+    <dict>
+      <key>AE</key>
+      <integer>8</integer>
+      <key>V</key>
+      <integer>-54</integer>
+      <key>X</key>
+      <integer>8</integer>
+      <key>emdash</key>
+      <integer>-38</integer>
+      <key>endash</key>
+      <integer>-38</integer>
+      <key>hyphen</key>
+      <integer>-38</integer>
+      <key>one</key>
+      <integer>-34</integer>
+      <key>periodcentered</key>
+      <integer>-38</integer>
+      <key>public.kern2.A</key>
+      <integer>8</integer>
+      <key>public.kern2.T</key>
+      <integer>-54</integer>
+      <key>public.kern2.U</key>
+      <integer>-8</integer>
+      <key>public.kern2.Uhorn</key>
+      <integer>-8</integer>
+      <key>public.kern2.W</key>
+      <integer>-62</integer>
+      <key>public.kern2.Y</key>
+      <integer>-70</integer>
+      <key>question</key>
+      <integer>-44</integer>
+      <key>quotedbl</key>
+      <integer>-76</integer>
+      <key>quotedblright</key>
+      <integer>-76</integer>
+      <key>quoteright</key>
+      <integer>-76</integer>
+      <key>quotesingle</key>
+      <integer>-76</integer>
+      <key>seven</key>
+      <integer>-34</integer>
+    </dict>
+    <key>public.kern1.O</key>
+    <dict>
+      <key>AE</key>
+      <integer>-14</integer>
+      <key>V</key>
+      <integer>-14</integer>
+      <key>X</key>
+      <integer>-12</integer>
+      <key>public.kern2.A</key>
+      <integer>-14</integer>
+      <key>public.kern2.W</key>
       <integer>-14</integer>
       <key>public.kern2.Y</key>
       <integer>-20</integer>
     </dict>
     <key>public.kern1.Ohorn</key>
     <dict>
-      <key>T</key>
-      <integer>14</integer>
       <key>V</key>
-      <integer>14</integer>
-      <key>W</key>
       <integer>14</integer>
       <key>X</key>
       <integer>14</integer>
+      <key>public.kern2.T</key>
+      <integer>14</integer>
+      <key>public.kern2.W</key>
+      <integer>14</integer>
       <key>public.kern2.Y</key>
       <integer>14</integer>
-      <key>uni0128</key>
-      <integer>22</integer>
+    </dict>
+    <key>public.kern1.R</key>
+    <dict>
+      <key>AE</key>
+      <integer>8</integer>
+      <key>X</key>
+      <integer>8</integer>
+      <key>public.kern2.A</key>
+      <integer>8</integer>
+      <key>public.kern2.Y</key>
+      <integer>-14</integer>
+    </dict>
+    <key>public.kern1.S</key>
+    <dict>
+      <key>AE</key>
+      <integer>-12</integer>
+      <key>V</key>
+      <integer>-12</integer>
+      <key>public.kern2.A</key>
+      <integer>-12</integer>
+      <key>public.kern2.W</key>
+      <integer>-12</integer>
+      <key>public.kern2.Y</key>
+      <integer>-14</integer>
+    </dict>
+    <key>public.kern1.T</key>
+    <dict>
+      <key>AE</key>
+      <integer>-40</integer>
+      <key>J</key>
+      <integer>-50</integer>
+      <key>V</key>
+      <integer>14</integer>
+      <key>colon</key>
+      <integer>-22</integer>
+      <key>comma</key>
+      <integer>-62</integer>
+      <key>emdash</key>
+      <integer>-36</integer>
+      <key>endash</key>
+      <integer>-36</integer>
+      <key>hyphen</key>
+      <integer>-36</integer>
+      <key>period</key>
+      <integer>-62</integer>
+      <key>periodcentered</key>
+      <integer>-36</integer>
+      <key>public.kern2.A</key>
+      <integer>-40</integer>
+      <key>public.kern2.T</key>
+      <integer>14</integer>
+      <key>public.kern2.W</key>
+      <integer>14</integer>
+      <key>public.kern2.Y</key>
+      <integer>14</integer>
+      <key>semicolon</key>
+      <integer>-22</integer>
+      <key>slash</key>
+      <integer>-12</integer>
     </dict>
     <key>public.kern1.U</key>
     <dict>
+      <key>AE</key>
+      <integer>-16</integer>
       <key>public.kern2.A</key>
       <integer>-16</integer>
     </dict>
     <key>public.kern1.Uhorn</key>
     <dict>
-      <key>T</key>
-      <integer>14</integer>
+      <key>AE</key>
+      <integer>-16</integer>
       <key>V</key>
-      <integer>14</integer>
-      <key>W</key>
       <integer>14</integer>
       <key>X</key>
       <integer>14</integer>
       <key>public.kern2.A</key>
       <integer>-16</integer>
+      <key>public.kern2.T</key>
+      <integer>14</integer>
+      <key>public.kern2.W</key>
+      <integer>14</integer>
       <key>public.kern2.Y</key>
       <integer>14</integer>
-      <key>uni0128</key>
-      <integer>22</integer>
+    </dict>
+    <key>public.kern1.W</key>
+    <dict>
+      <key>AE</key>
+      <integer>-44</integer>
+      <key>J</key>
+      <integer>-36</integer>
+      <key>OE</key>
+      <integer>-14</integer>
+      <key>Oslash</key>
+      <integer>-14</integer>
+      <key>Q</key>
+      <integer>-14</integer>
+      <key>V</key>
+      <integer>12</integer>
+      <key>comma</key>
+      <integer>-62</integer>
+      <key>emdash</key>
+      <integer>-20</integer>
+      <key>endash</key>
+      <integer>-20</integer>
+      <key>hyphen</key>
+      <integer>-20</integer>
+      <key>period</key>
+      <integer>-62</integer>
+      <key>periodcentered</key>
+      <integer>-20</integer>
+      <key>public.kern2.A</key>
+      <integer>-44</integer>
+      <key>public.kern2.C</key>
+      <integer>-14</integer>
+      <key>public.kern2.G</key>
+      <integer>-14</integer>
+      <key>public.kern2.O</key>
+      <integer>-14</integer>
+      <key>public.kern2.Ohorn</key>
+      <integer>-14</integer>
+      <key>public.kern2.S</key>
+      <integer>-12</integer>
+      <key>public.kern2.T</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
+      <key>public.kern2.Y</key>
+      <integer>12</integer>
+      <key>slash</key>
+      <integer>-12</integer>
     </dict>
     <key>public.kern1.Y</key>
     <dict>
-      <key>C</key>
-      <integer>-22</integer>
-      <key>G</key>
-      <integer>-22</integer>
+      <key>AE</key>
+      <integer>-55</integer>
       <key>J</key>
       <integer>-50</integer>
+      <key>OE</key>
+      <integer>-22</integer>
+      <key>Oslash</key>
+      <integer>-22</integer>
       <key>Q</key>
       <integer>-22</integer>
-      <key>S</key>
-      <integer>-16</integer>
-      <key>T</key>
-      <integer>12</integer>
       <key>V</key>
-      <integer>12</integer>
-      <key>W</key>
       <integer>12</integer>
       <key>colon</key>
       <integer>-22</integer>
@@ -660,10 +841,20 @@
       <integer>-34</integer>
       <key>public.kern2.A</key>
       <integer>-55</integer>
+      <key>public.kern2.C</key>
+      <integer>-22</integer>
+      <key>public.kern2.G</key>
+      <integer>-22</integer>
       <key>public.kern2.O</key>
       <integer>-22</integer>
       <key>public.kern2.Ohorn</key>
       <integer>-22</integer>
+      <key>public.kern2.S</key>
+      <integer>-16</integer>
+      <key>public.kern2.T</key>
+      <integer>12</integer>
+      <key>public.kern2.W</key>
+      <integer>12</integer>
       <key>public.kern2.Y</key>
       <integer>12</integer>
       <key>semicolon</key>
@@ -671,8 +862,21 @@
       <key>slash</key>
       <integer>-12</integer>
     </dict>
+    <key>public.kern1.Z</key>
+    <dict>
+      <key>emdash</key>
+      <integer>-14</integer>
+      <key>endash</key>
+      <integer>-14</integer>
+      <key>hyphen</key>
+      <integer>-14</integer>
+      <key>periodcentered</key>
+      <integer>-14</integer>
+    </dict>
     <key>quotedbl</key>
     <dict>
+      <key>AE</key>
+      <integer>-40</integer>
       <key>J</key>
       <integer>-40</integer>
       <key>four</key>
@@ -682,6 +886,8 @@
     </dict>
     <key>quotedblleft</key>
     <dict>
+      <key>AE</key>
+      <integer>-40</integer>
       <key>J</key>
       <integer>-40</integer>
       <key>four</key>
@@ -691,6 +897,8 @@
     </dict>
     <key>quotedblright</key>
     <dict>
+      <key>AE</key>
+      <integer>-40</integer>
       <key>J</key>
       <integer>-40</integer>
       <key>four</key>
@@ -700,6 +908,8 @@
     </dict>
     <key>quoteleft</key>
     <dict>
+      <key>AE</key>
+      <integer>-40</integer>
       <key>J</key>
       <integer>-40</integer>
       <key>four</key>
@@ -709,6 +919,8 @@
     </dict>
     <key>quoteright</key>
     <dict>
+      <key>AE</key>
+      <integer>-40</integer>
       <key>J</key>
       <integer>-40</integer>
       <key>four</key>
@@ -718,6 +930,8 @@
     </dict>
     <key>quotesingle</key>
     <dict>
+      <key>AE</key>
+      <integer>-40</integer>
       <key>J</key>
       <integer>-40</integer>
       <key>four</key>
@@ -753,6 +967,8 @@
     </dict>
     <key>slash</key>
     <dict>
+      <key>AE</key>
+      <integer>-20</integer>
       <key>Dcroat</key>
       <integer>10</integer>
       <key>J</key>
@@ -761,7 +977,7 @@
       <integer>-20</integer>
       <key>public.kern2.A</key>
       <integer>-20</integer>
-      <key>uni0128</key>
+      <key>public.kern2.I</key>
       <integer>22</integer>
     </dict>
     <key>two</key>
@@ -773,23 +989,106 @@
       <key>seven</key>
       <integer>-7</integer>
     </dict>
+    <key>uni00C4</key>
+    <dict>
+      <key>question</key>
+      <integer>-30</integer>
+      <key>quotedbl</key>
+      <integer>-46</integer>
+      <key>quotedblright</key>
+      <integer>-46</integer>
+      <key>quoteright</key>
+      <integer>-46</integer>
+      <key>quotesingle</key>
+      <integer>-46</integer>
+    </dict>
+    <key>uni00C5</key>
+    <dict>
+      <key>question</key>
+      <integer>-30</integer>
+      <key>quotedbl</key>
+      <integer>-46</integer>
+      <key>quotedblright</key>
+      <integer>-46</integer>
+      <key>quoteright</key>
+      <integer>-46</integer>
+      <key>quotesingle</key>
+      <integer>-46</integer>
+    </dict>
+    <key>uni00CE</key>
+    <dict>
+      <key>bracketright</key>
+      <integer>22</integer>
+      <key>exclam</key>
+      <integer>7</integer>
+      <key>parenright</key>
+      <integer>22</integer>
+      <key>question</key>
+      <integer>8</integer>
+    </dict>
+    <key>uni00CF</key>
+    <dict>
+      <key>bracketright</key>
+      <integer>13</integer>
+      <key>exclam</key>
+      <integer>0</integer>
+      <key>parenright</key>
+      <integer>13</integer>
+    </dict>
+    <key>uni0100</key>
+    <dict>
+      <key>question</key>
+      <integer>-30</integer>
+      <key>quotedbl</key>
+      <integer>-46</integer>
+      <key>quotedblright</key>
+      <integer>-46</integer>
+      <key>quoteright</key>
+      <integer>-46</integer>
+      <key>quotesingle</key>
+      <integer>-46</integer>
+    </dict>
+    <key>uni0104</key>
+    <dict>
+      <key>question</key>
+      <integer>-30</integer>
+      <key>quotedbl</key>
+      <integer>-46</integer>
+      <key>quotedblright</key>
+      <integer>-46</integer>
+      <key>quoteright</key>
+      <integer>-46</integer>
+      <key>quotesingle</key>
+      <integer>-46</integer>
+    </dict>
     <key>uni0128</key>
     <dict>
-      <key>exclam</key>
-      <integer>1</integer>
-      <key>parenright</key>
-      <integer>16</integer>
+      <key>backslash</key>
+      <integer>0</integer>
+      <key>braceright</key>
+      <integer>0</integer>
       <key>question</key>
       <integer>2</integer>
     </dict>
+    <key>uni012A</key>
+    <dict>
+      <key>bracketright</key>
+      <integer>0</integer>
+      <key>exclam</key>
+      <integer>0</integer>
+      <key>parenright</key>
+      <integer>0</integer>
+    </dict>
     <key>uni1EA4</key>
     <dict>
+      <key>bracketright</key>
+      <integer>36</integer>
       <key>exclam</key>
-      <integer>14</integer>
+      <integer>21</integer>
       <key>parenright</key>
-      <integer>29</integer>
+      <integer>36</integer>
       <key>question</key>
-      <integer>15</integer>
+      <integer>22</integer>
       <key>quotedbl</key>
       <integer>44</integer>
       <key>quotedblright</key>
@@ -812,12 +1111,14 @@
     </dict>
     <key>uni1EA8</key>
     <dict>
+      <key>bracketright</key>
+      <integer>18</integer>
       <key>exclam</key>
-      <integer>0</integer>
+      <integer>4</integer>
       <key>parenright</key>
-      <integer>12</integer>
+      <integer>18</integer>
       <key>question</key>
-      <integer>0</integer>
+      <integer>4</integer>
       <key>quotedbl</key>
       <integer>44</integer>
       <key>quotedblright</key>
@@ -829,12 +1130,14 @@
     </dict>
     <key>uni1EBE</key>
     <dict>
+      <key>bracketright</key>
+      <integer>62</integer>
       <key>exclam</key>
       <integer>50</integer>
       <key>parenright</key>
-      <integer>55</integer>
+      <integer>62</integer>
       <key>question</key>
-      <integer>41</integer>
+      <integer>48</integer>
       <key>quotedbl</key>
       <integer>78</integer>
       <key>quotedblright</key>
@@ -846,6 +1149,8 @@
     </dict>
     <key>uni1EC0</key>
     <dict>
+      <key>bracketright</key>
+      <integer>0</integer>
       <key>exclam</key>
       <integer>50</integer>
       <key>parenright</key>
@@ -861,12 +1166,14 @@
     </dict>
     <key>uni1EC2</key>
     <dict>
+      <key>bracketright</key>
+      <integer>45</integer>
       <key>exclam</key>
       <integer>50</integer>
       <key>parenright</key>
-      <integer>39</integer>
+      <integer>45</integer>
       <key>question</key>
-      <integer>25</integer>
+      <integer>31</integer>
       <key>quotedbl</key>
       <integer>78</integer>
       <key>quotedblright</key>
@@ -878,12 +1185,14 @@
     </dict>
     <key>uni1ED0</key>
     <dict>
+      <key>bracketright</key>
+      <integer>28</integer>
       <key>exclam</key>
-      <integer>6</integer>
+      <integer>13</integer>
       <key>parenright</key>
-      <integer>21</integer>
+      <integer>28</integer>
       <key>question</key>
-      <integer>7</integer>
+      <integer>14</integer>
       <key>quotedbl</key>
       <integer>44</integer>
       <key>quotedblright</key>
@@ -906,10 +1215,12 @@
     </dict>
     <key>uni1ED4</key>
     <dict>
+      <key>bracketright</key>
+      <integer>10</integer>
       <key>exclam</key>
       <integer>0</integer>
       <key>parenright</key>
-      <integer>4</integer>
+      <integer>10</integer>
       <key>question</key>
       <integer>0</integer>
       <key>quotedbl</key>
@@ -920,6 +1231,56 @@
       <integer>44</integer>
       <key>quotesingle</key>
       <integer>44</integer>
+    </dict>
+    <key>uni1EDA</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EDC</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EDE</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EE0</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EE2</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EE8</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EEA</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EEC</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EEE</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
+    </dict>
+    <key>uni1EF0</key>
+    <dict>
+      <key>uni0128</key>
+      <integer>22</integer>
     </dict>
     <key>zero</key>
     <dict>

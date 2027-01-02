@@ -10,16 +10,17 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 root = Path(__file__).resolve().parents[1]
 manifest = json.loads((root / "fonts/release.json").read_text())
 with zipfile.ZipFile(root / "fonts/HueCitadelDisplay.zip") as archive:
-    for entry in manifest["files"]:
+    for entry in manifest["files"] + manifest.get("truetype_files", []):
         path = root / entry["path"]
         data = path.read_bytes()
         assert hashlib.sha256(data).hexdigest() == entry["sha256"], path
-        assert archive.read(path.name) == data, f"ZIP mismatch: {path.name}"
+        if entry in manifest["files"]:
+            assert archive.read(path.name) == data, f"ZIP mismatch: {path.name}"
         font = TTFont(path)
         assert font["name"].getDebugName(5) == "Version " + manifest["version"], path
         assert len(font.getBestCmap()) == manifest["encoded_characters"], path
         assert font["maxp"].numGlyphs == manifest["glyphs"], path
-        if manifest["version"] in ("1.016", "1.017", "1.018", "1.019", "1.020"):
+        if tuple(map(int, manifest["version"].split("."))) >= (1, 16):
             glyphs = font.getGlyphSet()
             for name in ("one", "four"):
                 default = DecomposingRecordingPen(glyphs)
@@ -29,6 +30,8 @@ with zipfile.ZipFile(root / "fonts/HueCitadelDisplay.zip") as archive:
                 assert default.value == alternate.value, (path, name)
                 assert font["hmtx"][name] == font["hmtx"][name + ".tf"], (path, name)
             assert len({glyphs[n + ".tf"].width for n in ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine")}) == 1, path
+        if "CFF " in font:
+            assert font["hhea"].numberOfHMetrics == font["maxp"].numGlyphs, path
         if "fvar" in font:
             axis = font["fvar"].axes[0]
             assert (axis.axisTag, axis.minValue, axis.maxValue) == ("wght", 300, 700)
@@ -41,4 +44,5 @@ for filename in ("index.html", "style.css"):
     content = (root / "website" / filename).read_text()
     assert variable.name in content, f"Missing variable font reference in {filename}"
     assert "HueCitadelDisplayVF" not in content, filename
-print(f"Version {manifest['version']}: seven fonts, archive, license and website font verified.")
+count = len(manifest["files"]) + len(manifest.get("truetype_files", []))
+print(f"Version {manifest['version']}: {count} fonts, archive, license and website font verified.")

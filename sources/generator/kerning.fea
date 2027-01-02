@@ -1,0 +1,39 @@
+# Kerning of 1.002. Only what the side bearings in spacing.py cannot solve. One value for all weights.
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+@A = [A uni00C1 uni00C0 uni1EA2 uni00C3 uni1EA0 uni0102 uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni00C2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC];
+@E = [E uni00C9 uni00C8 uni1EBA uni1EBC uni1EB8 uni00CA uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6];
+@O = [O uni00D3 uni00D2 uni1ECE uni00D5 uni1ECC uni00D4 uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8];
+@OH = [Ohorn uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2];
+@U = [U uni00DA uni00D9 uni1EE6 uni0168 uni1EE4];
+@UH = [Uhorn uni1EE8 uni1EEA uni1EEC uni1EEE uni1EF0];
+@Y = [Y uni00DD uni1EF2 uni1EF6 uni1EF8 uni1EF4];
+@ROUND = [C G Q @O @OH];   # a round left side
+@BOWL = [D Dcroat Q @O];   # a round right side
+@QUOTE = [quoteright quotedblright quotesingle quotedbl];
+@STOP = [period comma];
+@DASH = [hyphen endash emdash periodcentered];
+@VW = [V W];
+@LQ = [quoteleft quotedblleft quotesingle quotedbl quoteright quotedblright];
+feature kern {
+  # accents that lean past their letter, before closing quotes (as before)
+  pos [uni1EBE uni1EC0 uni1EC2] @QUOTE 78;
+  pos [uni1EA4 uni1EA6 uni1EA8 uni1ED0 uni1ED2 uni1ED4] @QUOTE 44;
+  # slopes that nest
+  pos T @A -40; pos @A T -40; pos V @A -34; pos @A V -34; pos W @A -44; pos @A W -44; pos @Y @A -55; pos @A @Y -55;
+  pos P @A -36; pos F @A -46; pos L T -54; pos L V -54; pos L W -62; pos L @Y -70; pos L [@U @UH] -8; pos F J -20; pos F S -8;
+  pos [T @Y] J -50; pos @VW J -36;
+  # slopes beside rounds and bowls
+  pos @A @ROUND -14; pos @BOWL @A -14; pos @A [@U @UH] -16; pos [@U @UH J] @A -16; pos [K X] @ROUND -17;
+  pos @VW @ROUND -14; pos @BOWL @VW -14; pos @Y @ROUND -22; pos @BOWL @Y -20; pos @BOWL X -12; pos [B G S R] @Y -14; pos [B G S] @VW -12; pos [G S B] @A -12; pos @Y S -16; pos @VW S -12; pos @A S -12;
+  # flare against flare at the same height: a little room
+  pos [L K R X @A] [X @A] 8; pos T [T V W @Y] 14; pos [V W @Y K X] [T V W @Y] 12; pos [@E F] [T V W @Y] 7; pos [@OH @UH] [T V W X @Y] 14;
+  # punctuation
+  pos T @STOP -62; pos V @STOP -56; pos W @STOP -62; pos @Y @STOP -82; pos P @STOP -80; pos F @STOP -72; pos [T @Y] [colon semicolon] -22; pos seven @STOP -56;
+  pos L [quoteright quotesingle quotedblright quotedbl] -76; pos A @QUOTE -46; pos @LQ @A -40; pos @LQ [J four] -40; pos L question -44; pos A question -30;
+  pos T @DASH -36; pos @DASH T -36; pos @Y @DASH -34; pos @DASH @Y -34; pos @VW @DASH -20; pos @DASH @VW -20; pos L @DASH -38; pos [K X] @DASH -12; pos @DASH Dcroat 16; pos slash Dcroat 10; pos @A @DASH -18; pos @DASH @A -18; pos @DASH X -10; pos @DASH Z -18; pos Z @DASH -14; pos @DASH [three seven one] -18; pos seven @DASH -14; pos slash [@A four J] -20; pos [P F seven T @Y V W] slash -12;
+  # the wide tilde of Ĩ
+  pos [@OH @UH parenleft slash] uni0128 22; pos uni0128 parenright 14;
+  # figures
+  pos seven four -30; pos two four -16; pos one four -6; pos [zero two four five six eight nine] [one seven] -7; pos @STOP four -24; pos @STOP [one seven] -22; pos L [one seven] -34; pos one one -10;
+} kern;

@@ -4,21 +4,7 @@
   <unicode hex="00CC"/>
   <unicode hex="00EC"/>
   <outline>
-    <contour>
-      <point x="40" y="0" type="line"/>
-      <point x="208" y="0" type="line"/>
-      <point x="193" y="46" type="line"/>
-      <point x="193" y="655" type="line"/>
-      <point x="208" y="700" type="line"/>
-      <point x="40" y="700" type="line"/>
-      <point x="55" y="655" type="line"/>
-      <point x="55" y="46" type="line"/>
-    </contour>
-    <contour>
-      <point x="110" y="735" type="line"/>
-      <point x="180" y="735" type="line"/>
-      <point x="149" y="833" type="line"/>
-      <point x="44" y="833" type="line"/>
-    </contour>
+    <component base="I"/>
+    <component base="gravecomb" xOffset="108"/>
   </outline>
 </glyph>

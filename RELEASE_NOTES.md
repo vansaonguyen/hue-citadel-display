@@ -1,3 +1,18 @@
+# Version 1.021
+
+The letters are those of 1.020. This release makes the typeface buildable and ready for the next step with Google Fonts.
+
+- The complete sources are in [`sources`](sources): Light and Bold UFO masters with all 289 glyphs, the designspace, a build script, and the original drawings with the code that turns them into the masters. The changes of 1.016 to 1.020 are part of them, so the separate patches in `tools` are no longer needed.
+- Adds TrueType files: `fonts/ttf` and a variable TTF in `fonts/variable`.
+- Underlines and strikethroughs have the same thickness in all three weights (63 units; before 50, 63 and 80).
+- The width table of the OTF files is complete, as OpenType asks for fonts with CFF outlines.
+- Kerning is stored as plain groups and pairs in the sources. Its values are unchanged.
+- The preview images now show the kerning of the fonts.
+
+Compared with 1.020: the variable font is the same at 300, 350, 400, 500, 600 and 700, in every outline, width and kerning pair. Static Light is the same in every point. In static Bold, 25 glyphs differ by 1 unit, and in static Regular points move by up to 1.4 units (of 1000), because both now follow the variable font exactly. Six pairs in Regular, such as Ể!, are up to 8 units wider. TrueType outlines stay within 1 unit of the new sources.
+
+Replace older installed font files and restart design apps to use 1.021.
+
 # Version 1.020
 
 - Matches the inner counter radii of @ and © to ®: 6, 8 and 10 units in Light, Regular and Bold, with matching variable interpolation.
