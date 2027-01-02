@@ -3,7 +3,7 @@ make_masters.py writes them to the UFO sources. Run that file, not this one."""
 import math,os,re,unicodedata,copy
 from fontTools.ttLib import TTFont
 import latin as LT, roundness as RN, symbols as SY, wslant as WS, dash as DS, light_master as L, light_rest as LR, bold_master as B, joint
-from spacing import SPACE; from quotes import quotes; import dots as DT, revise as RV; from crotch import crotch
+from spacing import SPACE; from quotes import quotes; import dots as DT, revise as RV; from crotch import crotch; from arms import arms
 from tidy import tidy; from plain import plain as plain_corners; from shapes import NEW,QSPACE
 SPACE['Q']=(SPACE['Q'][0],QSPACE[0],SPACE['Q'][2],QSPACE[1])
 HERE=os.path.dirname(os.path.abspath(__file__)); P=L.BASE
@@ -115,7 +115,7 @@ def pair(n):
         CACHE[n]=DT.dots(n,*CACHE[n])
         if n in RV.EDIT: CACHE[n]=(CACHE[n][0],RV.EDIT[n](CACHE[n][1]))
         if n=='four': CACHE[n]=tuple(RV.four(d,i) for i,d in enumerate(CACHE[n]))
-        CACHE[n]=tuple(crotch(n,d,i) for i,d in enumerate(CACHE[n]))
+        CACHE[n]=tuple(arms(n,crotch(n,d,i),i) for i,d in enumerate(CACHE[n]))
     return CACHE[n]
 LT.PAIR=pair
 def base(n):

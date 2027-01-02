@@ -21,10 +21,10 @@
       <point x="32" y="46" type="line"/>
     </contour>
     <contour>
-      <point x="143" y="237" type="line"/>
-      <point x="192" y="498" type="line"/>
-      <point x="203" y="498" type="line"/>
-      <point x="251" y="237" type="line"/>
+      <point x="139" y="237" type="line"/>
+      <point x="191" y="549" type="line"/>
+      <point x="202" y="549" type="line"/>
+      <point x="255" y="237" type="line"/>
     </contour>
     <contour>
       <point x="167" y="735" type="curve" smooth="yes"/>

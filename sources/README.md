@@ -1,6 +1,6 @@
 # Sources
 
-These sources produce version **1.022**: 289 glyphs, 434 encoded characters.
+These sources produce version **1.023**: 289 glyphs, 434 encoded characters.
 
 | File | What it is |
 | --- | --- |

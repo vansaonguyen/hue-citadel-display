@@ -31,9 +31,9 @@
       <point x="31" y="46" type="line"/>
     </contour>
     <contour>
-      <point x="155" y="237" type="line"/>
-      <point x="230" y="563" type="line"/>
-      <point x="256" y="563" type="line"/>
+      <point x="149" y="237" type="line"/>
+      <point x="228" y="590" type="line"/>
+      <point x="256" y="590" type="line"/>
       <point x="256" y="237" type="line"/>
     </contour>
   </outline>

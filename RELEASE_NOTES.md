@@ -1,3 +1,14 @@
+# Version 1.023
+
+Refines letters with diagonals, after a new drawing of A and M in Light.
+
+- A, V, Y, X and Æ: in Light the arms got thicker toward the joint. They are now even or a little thinner there, with a higher opening in A and Æ and deeper ones in V, Y and X. The change is strongest in Light and fades out toward Bold, which did not have this.
+- M and N: the stem ends where a diagonal begins now flare like the other ends, by 7 units in Light and 10 in Bold.
+- The accented letters and ¥ follow. 41 glyphs change, 6 of them in Bold.
+- All outer shapes except the ends of M and N, and all widths, spacing and kerning, are those of 1.022, so text keeps its line breaks.
+
+Replace older installed font files and restart design apps to use 1.023.
+
 # Version 1.022
 
 - Adds Medium (500) and SemiBold (600), as font files and as named weights of the variable font.

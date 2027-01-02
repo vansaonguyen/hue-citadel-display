@@ -1,4 +1,4 @@
-# Version 1.022 QA
+# Version 1.023 QA
 
 Fontbakery 1.1.0, `googlefonts` profile, run on the files in `fonts/`. Checks that need a network connection were off.
 
@@ -8,7 +8,7 @@ Fontbakery 1.1.0, `googlefonts` profile, run on the files in `fonts/`. Checks th
 | Static TTF, five weights | 0 | 44 | 489 |
 | Static OTF, five weights | 0 | 35 | 447 |
 
-[All warnings](fontbakery-1.022.json) are listed in JSON. Skipped checks are not.
+[All warnings](fontbakery-1.023.json) are listed in JSON. Skipped checks are not. Counts and warnings are the same as for 1.022.
 
 ## Failures reported before
 
@@ -20,6 +20,6 @@ Versions 1.015 to 1.020 were checked with Fontspector 1.9.3, which reported five
 - `opentype/hmtx_cff_num_glyphs`, in three files: fixed. The width table now has an entry for each of the 289 glyphs. `tools/check_release.py` tests this.
 - `googlefonts/repo/dirname_matches_nameid_1`: no change needed. It expects the folder layout of the Google Fonts catalog, not of this repository.
 
-Fontspector has not been run on 1.021 or 1.022 yet. The [Google Fonts QA](../.github/workflows/google-fonts-qa.yml) workflow runs it. The earlier reports stay here as a record.
+Fontspector ran on 1.022 in the [Google Fonts QA](../.github/workflows/google-fonts-qa.yml) workflow: 0 FAIL and 16 WARN for the variable font, and 1 FAIL for each static font, the folder name check above. It has not been run on 1.023 yet. The earlier reports stay here as a record.
 
 These checks do not replace a review by Google Fonts. See [what is left before submission](../GOOGLE_FONTS.md).

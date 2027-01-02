@@ -79,7 +79,7 @@ W_=lambda b:V(b,80,136); H_=lambda b:V(b,75,127); RS=lambda b:V(b,(64,21),(70,23
 def AE(b,_=None):
     if b: X,r,h=262,136,127; o=[(17,0),(189,0),(180,46),(184,102),(X,102),(X,46),(X-15,0)]; d=X-70; ends=(158,655),(155,700); ho=[(194,252),(236,540),(X,540),(X,252)]; E=[(350,0),(350,152),(322,129),(206,129),(206,275),(283,275),(306,259),(306,441),(283,425),(206,425),(206,570),(322,570),(350,547),(350,700)]; low=(38,46)
     else: X=240; o=[(0,0),(108.4,0),(98.6,46),(122,164),(X,164),(X,46),(X-14,0)]; d=X; ends=(150,654),(147,700); ho=[(143,239),(214,560),(X,560),(X,239)]; E=[(258,0),(258,101),(234,75),(80,75),(80,312.5),(194,312.5),(212,300.5),(212,399.5),(194,387.5),(80,387.5),(80,625),(234,625),(258,599),(258,700)]; low=(14.6,46)
-    return poly(o+[(x+d,y) for x,y in E]+[ends[1],ends[0],low],ho)
+    return arms("AE",poly(o+[(x+d,y) for x,y in E]+[ends[1],ends[0],low],ho),b)
 def _arms(b,X):
     s=W_(b); h=H_(b); E=[(350,0),(350,152),(322,129),(206,129),(206,275),(283,275),(306,259),(306,441),(283,425),(206,425),(206,570),(322,570),(350,547),(350,700)] if b else [(258,0),(258,101),(234,75),(80,75),(80,312.5),(194,312.5),(212,300.5),(212,399.5),(194,387.5),(80,387.5),(80,625),(234,625),(258,599),(258,700)]
     return [(x-V(b,0,70)+X,y) for x,y in E]
@@ -191,5 +191,6 @@ LOWER.update({0xDF:'Germandbls',0xD0:'Dcroat',0xF0:'Dcroat',0x131:'I',0x237:'J',
 SYM['i']=lambda b,_=None:PAIR('I')[b]; ALL.append('i')      # i is the I once more: only so can Turkish turn it into İ
 # which letter a new one follows in kerning: (as the left one of a pair, as the right one)
 KERN={n:(b,a) for n,a,b in(('AE','A','E'),('OE','O','E'),('Oslash','O','O'),('Lslash',None,'L'),('uni013D','L',None),('Thorn',None,'D'))}
+from arms import arms
 import unicodedata as _u
 for ch in UPPER: KERN.setdefault(NAME(ch),(_u.normalize('NFD',ch)[0],)*2)

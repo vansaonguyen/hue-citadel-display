@@ -8,7 +8,7 @@ import family as F, tabular as TB
 import ufoLib2
 from ufoLib2.objects import Anchor,Component
 from fontTools.designspaceLib import DesignSpaceDocument
-VERSION=(1,22); NAME='Hue Citadel Display'; STYLES=(('Light',300,72),('Regular',400,88),('Medium',500,104),('SemiBold',600,120),('Bold',700,136))      # style, weight, wall of I in units: even steps of 16 (Sao, 2027-01-02)
+VERSION=(1,23); NAME='Hue Citadel Display'; STYLES=(('Light',300,72),('Regular',400,88),('Medium',500,104),('SemiBold',600,120),('Bold',700,136))      # style, weight, wall of I in units: even steps of 16 (Sao, 2027-01-02)
 DRAWN_LIGHT=80      # the Light is drawn with this wall; lighter() takes it on to 72 along the line from Bold to Light
 # The last glyph must not be as wide as the one before it: compilers shorten the table of widths then, which OpenType does not allow for CFF fonts.
 TAB=[n for n in F.ORDER if n.endswith('.tf')]+['uni2007']; ORDER=[n for n in F.ORDER if n not in TAB]; i=ORDER.index('nine')+1; ORDER=ORDER[:i]+TAB+ORDER[i:]
