@@ -24,7 +24,7 @@ The result is in `build/fonts/`: OTF, TTF, WOFF2 and the variable fonts. With th
 
 Hue Citadel Display is designed by Sao Nguyen. It began as Sao's vector drawings of the capitals and the Vietnamese accents, which are in `generator/drawings`. The direction and the choice of every form, weight and spacing principle are Sao's, made by drawing and by reviewing options side by side.
 
-Production was AI-assisted: AI wrote the code in `generator/`, which builds the masters from the drawings, and drafted shapes for review, among them the figures, signs and additional Latin letters. The comments in the code record the design decisions.
+Production was AI-assisted: AI wrote the code in `generator/`, which builds the masters from the drawings, and generated rough versions of the missing letters, the figures, the signs and the additional Latin letters, all reviewed and many revised by Sao. The comments in the code record the design decisions.
 
 ```sh
 python3 sources/generator/make_masters.py

@@ -15,7 +15,7 @@
 
 ## How the typeface was made
 
-Designed by Sao Nguyen, from Sao's own drawings, with AI-assisted production. AI wrote the generating code and drafted shapes for review; the direction and the design decisions are Sao's. The drawings and the code are in [`sources/generator`](sources/generator).
+Designed by Sao Nguyen, with AI-assisted production. Sao sketched the idea and drew the first letters and the marks in Figma. AI generated rough versions of the missing letters, figures and signs, all reviewed and many revised by Sao, and wrote the code that builds the fonts. The direction and the design decisions are Sao's. The drawings and the code are in [`sources/generator`](sources/generator).
 
 [How the typeface was made](PROCESS.md) shows the pencil sketches, the vector drawings and the revisions, letter by letter.
 

@@ -16,7 +16,7 @@ The second one carries the same construction to S, G and the horn of Ư and Ơ. 
 
 ## 2. Vector drawings
 
-Sao drew 23 capitals, 7 Vietnamese letters and 8 marks as vectors. The files are in [`sources/generator/drawings`](sources/generator/drawings).
+Sao drew 23 capitals, 7 Vietnamese letters and 8 marks as vectors in Figma. The files are in [`sources/generator/drawings`](sources/generator/drawings).
 
 ![Sao's vector drawings: A C D E F G H I J L M N O P Q R S T U V X Y Z, Ă Â Đ Ê Ô Ơ Ư and the eight marks](images/process/drawings.png)
 
@@ -62,7 +62,7 @@ The figures as built above, and Sao's version below: the 1 stands on a plain foo
 
 ### Joints of Y, M, W and V, 2 January 2027
 
-Sao lined up the points where the strokes meet. W and V now meet level with the floor of the opening in the A. This drawing was the reference for version 1.019.
+The letters beside the A, with level guides through the points where the strokes meet.
 
 ![Y, A, M, W and V with level guides through their joints](images/process/canvas-joints.png)
 
@@ -105,8 +105,9 @@ Sao replaced a barbed foot with a plain bar and then made its ends less slanted.
 In Light, Sao raised the opening of the A, so that its arms no longer get thicker toward the top, and flared the inner ends of the M. V, Y, X, Æ and N follow the same idea.
 
 ![A and M in Light: Sao's drawing, version 1.022 and version 1.023](images/process/revision-a-m.png)
+
 ## What AI did
 
-Production was AI-assisted. AI wrote the code that builds the fonts, and drafted shapes for Sao to review, correct or reject: B, K and W, the figures, punctuation and signs, and the additional Latin letters. The direction and the design decisions are Sao's.
+Sao sketched the idea and drew the first letters and the marks. AI then did the manual work of extending the set: the additional Latin letters, built from the shapes of Sao's letters. It also generated rough versions of B, K and W, the figures, punctuation and signs, in the same style. Sao reviewed all of them and revised many. AI also wrote the code that builds the fonts. The direction and the design decisions are Sao's.
 
 More in [the source notes](sources/README.md) and [release notes](RELEASE_NOTES.md).
